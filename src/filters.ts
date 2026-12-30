@@ -31,7 +31,7 @@ function options(filters:Filters):Record<Key,Record<string,string>>{
     category: Object.fromEntries(data.categories.map(c=>[c.id,c.name])),
     subcategory:Object.fromEntries(topics.flatMap(c=>c.subcategories).map(s=>[s.id,s.name])),
     access,login:{no:'Uden login',yes:'Kræver konto'},creditCard:{no:'Uden betalingskort'},
-    commercial:{yes:'Tilladt',no:'Begrænset'},kind:kinds,
+    commercial:{yes:'Tilladt på vilkår',no:'Begrænset',unknown:'Uafklaret'},kind:kinds,
     lang:all(data.entries.flatMap(r=>r.languages??[]),v=>upper(lang.of(v)??v)),
     platform:all(data.entries.flatMap(r=>r.platforms??[])),
     difficulty:{begynder:'Begynder',mellem:'Mellem',avanceret:'Avanceret'},
@@ -72,6 +72,11 @@ export function explore(p:URLSearchParams,expanded:boolean){
   const alphabetical=order==='az'||order==='za'
   const start=!q.trim()&&!active.length&&!p.has('all')&&!alphabetical
   const result=!search||start?{results:meta.start,guides:[]}:search(text,filters)
+  const words=q.toLocaleLowerCase('da').trim().split(/\s+/)
+  const kits=q.trim().length>=3&&!active.length?data.professions.filter(k=>{
+    const title=[k.title,...k.keywords].join(' ').toLocaleLowerCase('da')
+    return words.every(w=>title.includes(w))
+  }).slice(0,2):[]
   const count=result.results.length
   const sorted=alphabetical?result.results.slice().sort((a,b)=>
     (order==='za'?-1:1)*danish.compare(a.name,b.name)):result.results
@@ -127,6 +132,7 @@ export function explore(p:URLSearchParams,expanded:boolean){
   ${filters.category||filters.subcategory?`<div class="sub">${select('subcategory','Alle underemner')}</div>`:''}
   <div id="advanced" ${expanded?'':'hidden'}>
     ${expanded?`${group('Adgang og vilkår',['login','creditCard','commercial','terms'])}
+    <a class="link" data-go href="?view=business">Sådan vurderer vi erhvervsbrug ${icon('ArrowRight')}</a>
     ${group('Indhold og brug',['lang','difficulty','platform','kind','api','offline','download','hideTables'])}
     ${group('Kilder og kontrol',['proof','read'])}
     <div class="row"><label class="check"><input type="checkbox" id="filter-hideCode" data-filter="hideCode" ${filters.hideCode?'checked':''}> Skjul kodebiblioteker</label>
@@ -138,7 +144,8 @@ export function explore(p:URLSearchParams,expanded:boolean){
     <div class="row">${count?`<button class="link" id="random" data-action="random">${icon('Shuffle')} Tilfældig</button>`:''}${share()}</div>
   </div>`:''}
   ${q.trim()&&data.extras?data.extras.rights.filter(x=>result.results.slice(0,4).some(c=>c.id===x.resourceId)).slice(0,2).map(x=>`<a class="guide-hit" data-go href="?view=rights&amp;right=${x.id}">${icon('Landmark')}<span><small>Kend dine rettigheder</small>${e(x.title)}</span>${icon('ArrowRight')}</a>`).join(''):''}
-  ${result.guides.map(guideHit).join('')}${empty}`
+  ${kits.map(k=>`<a class="guide-hit" data-go href="?profession=${k.id}">${icon('BriefcaseBusiness')}<span><small>Værktøjskasse · ${k.guideIds.length} guides</small>${e(k.title)}</span>${icon('ArrowRight')}</a>`).join('')}
+  ${result.guides.map(guideHit).join('')}${kits.length?'':empty}`
   return {heading,controls,results:sorted as Card[],start}
 }
 const danish=new Intl.Collator('da',{numeric:true,sensitivity:'base'})

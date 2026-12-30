@@ -1,5 +1,5 @@
 import './style.css'
-import { initialize, byId, data, detail, search, offline, meta } from './catalog.ts'
+import { initialize, bundled, byId, data, detail, search, offline, meta } from './catalog.ts'
 import { choices, read, toggle, persist, download, merge, temporary } from './local.ts'
 import { explore, setFilter } from './filters.ts'
 import type { Filters } from './search.ts'
@@ -13,8 +13,8 @@ import { folderAction, restoreFolderFocus } from './folders.ts'
 const el=<T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as T
 const modal=el<HTMLDialogElement>('modal')
 const query=()=>el<HTMLInputElement>('query')
-const params=()=>new URLSearchParams(location.search)
-const route=(p:URLSearchParams)=>location.pathname+(p.size?'?'+p:'')
+const params=()=>new URLSearchParams(bundled&&location.hash.startsWith('#?')?location.hash.slice(2):location.search)
+const route=(p:URLSearchParams)=>bundled?'#?'+p:location.pathname+(p.size?'?'+p:'')
 const batch=18
 const defaultTitle=document.title
 let results:Card[]=[]
@@ -41,7 +41,7 @@ function warn(){
     <button class="basic" data-action="retry">Prøv igen</button></div>`:''}`
 }
 function page(p:URLSearchParams){
-  return p.has('guide')?'guides':p.has('set')?(p.get('from')==='kits'?'kits':'sets'):p.get('view')??''
+  return p.has('guide')?'guides':p.has('profession')?'professions':p.has('set')?(p.get('from')==='kits'?'kits':'sets'):p.get('view')??''
 }
 function remember(){
   const focused=document.activeElement as HTMLElement
@@ -158,8 +158,10 @@ function showPage(p:URLSearchParams){
   catalog.dataset.starter=start&&!expanded&&!search&&!offline?'yes':'no'
   catalog.innerHTML=((start||view)&&!offline?shortcuts(view):'')+html+(results.length?'<div class="grid" id="cards"></div><div id="tail"></div>':'')
   const list=el<HTMLInputElement>('list-search')
-  if(list&&history.state?.listQuery){
-    list.value=history.state.listQuery
+  const sector=el<HTMLSelectElement>('sector')
+  if(sector&&history.state?.sector)sector.value=history.state.sector
+  if(list&&(sector||history.state?.listQuery)){
+    list.value=history.state?.listQuery??''
     filterList()
   }
   drawCards()
@@ -323,7 +325,7 @@ function action(name:string){
     case 'clearCompare':compared.length=0;updateButtons();break
     case 'close':closeModal();break
     case 'about':case 'reportHelp':openModal('about','1');break
-    case 'share':void copy(location.href);break
+    case 'share':void copy(bundled?'#?'+params():location.href);break
     case 'copyReport':void copy(el<HTMLTextAreaElement>('draft').value);break
     case 'reset':undo=choices.saved.slice();choices.saved=[];persist();render();el('heading').focus();break
     case 'undo':choices.saved=[...new Set([...(undo??[]),...choices.saved])];undo=undefined;persist();render();el('heading').focus();break
@@ -403,6 +405,11 @@ document.addEventListener('submit',event=>{
 document.addEventListener('change',async event=>{
   const input=event.target as HTMLInputElement
   const p=params()
+  if(input.id==='sector'){
+    history.replaceState({...history.state,sector:input.value},'')
+    filterList()
+    return
+  }
   if(input.id==='municipality'||input.dataset.profile){
     if(input.id==='municipality') accessState.municipality=input.value
     else if(input.checked)activeProfiles.add(input.value)

@@ -17,7 +17,7 @@ const quick=[
  ['Scale','Dine rettigheder','Frister og klageveje','violet'],
  ['Lightbulb','Vidste du?','Gode råd til hverdagen','peach'],
  ['KeyRound','Din adgang','Find tilbud til dig','mint'],
- ['BriefcaseBusiness','Værktøjskasser','Samlinger til din opgave','sky']
+ ['BriefcaseBusiness','Værktøjskasser','Efter fag eller opgave','sky']
 ] as const
 export const shortcuts=(current:string)=>`<nav class="shortcuts" aria-label="Genveje">
   ${Object.entries(pages).map(([v,s],i)=>{
@@ -30,10 +30,11 @@ export const listSearch=(label:string)=>`<div class="row section-heading"><label
   <span id="list-total" role="status"></span></div>`
 export function filterList(){
   const q=(document.getElementById('list-search') as HTMLInputElement).value.toLowerCase().trim().split(/\s+/)
+  const sector=(document.getElementById('sector') as HTMLSelectElement|null)?.value
   let n=0
   for(const node of document.querySelectorAll<HTMLElement>('#list-items > *')){
     const text=[node.textContent,node.dataset.keywords].join(' ').toLowerCase()
-    node.hidden=!q.every(x=>text.includes(x))
+    node.hidden=!!(sector&&node.dataset.sector!==sector)||!q.every(x=>text.includes(x))
     if(!node.hidden)n++
   }
   document.getElementById('list-total')!.textContent=n?n+' fundet':'Ingen fund. Prøv et andet ord.'
@@ -105,7 +106,7 @@ export function morePages(p:URLSearchParams,extra:Extras,title:Title){
     cards=x.cards
   }else if(view==='kits'){
     html=title(pages.kits,'Her finder du samlinger til bestemte opgaver. Du kan også lave dine egne mapper under Gemte.')+
-      `<div class="row section-heading"><a data-go class="basic" href="?view=saved">Mine mapper ${icon('ArrowRight')}</a></div>
+      `<div class="row section-heading"><a data-go href="?view=professions" class="primary">${data.professions.length} fag og professioner ${icon('ArrowRight')}</a><a data-go class="basic" href="?view=saved">Mine mapper ${icon('ArrowRight')}</a></div>
       <div class="grid">${data.collections.filter(c=>c.id.startsWith('kit-')).map(c=>`<a class="card group" data-go href="?set=${c.id}&amp;from=kits"><h2>${e(c.title)}</h2><p>${e(c.summary)}</p><small>${c.resourceIds.length} ressourcer ${icon('ArrowRight')}</small></a>`).join('')}</div>`
   }else return
   return {html,cards}

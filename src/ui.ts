@@ -6,7 +6,7 @@ import {
   Clapperboard, CodeXml, Landmark, BriefcaseBusiness, Library, Layers, ListOrdered,
   TriangleAlert, Info, Flag, Copy, CheckCircle2, LockKeyhole, RotateCcw
 } from 'lucide'
-import { meta } from './catalog.ts'
+import { meta, bundled } from './catalog.ts'
 import { choices } from './local.ts'
 import type { Card, LinkStatus, ManualReview } from './types.ts'
 const icons={Compass, Scale, Lightbulb, KeyRound, ChevronRight, BookHeadphones, Wallet, NotebookTabs, GraduationCap, Boxes, Map, PenTool, Table2, ReceiptText,
@@ -47,7 +47,7 @@ export const selected=(b:boolean)=>b?' selected':''
 export const lang=new Intl.DisplayNames(['da'],{type:'language'})
 export const upper=(s:string)=>s[0]?.toUpperCase()+s.slice(1)
 export const date=(iso:string)=>new Date(iso+'T00:00:00Z').toLocaleDateString('da-DK',{dateStyle:'long',timeZone:'UTC'})
-export const share=()=>`<button data-action="share" class="link">${icon('Link2')} Kopiér link</button>`
+export const share=()=>`<button data-action="share" class="link">${icon('Link2')} ${bundled?'Kopiér sti':'Kopiér link'}</button>`
 export function external(url:string,name:string,cls='link'){
   if(!URL.canParse(url))return ''
   const dest=new URL(url)
@@ -57,6 +57,7 @@ export function external(url:string,name:string,cls='link'){
 export const access:Record<string,string>={A:'Gratis kernefunktion',B:'Gratis konto',C:'Begrænset adgang',D:'Studiekrav',E:'Begrænset brug',F:'Åben kildekode'}
 export const kinds:Record<string,string>={tool:'Værktøj',learning:'Læring',catalog:'Katalog',data:'Data',software_package:'Kodebibliotek'}
 export const statusLabel:Record<LinkStatus,string>={
+  dataset:'Dataudtræk bekræftet hos udgiveren',
   listed:'Fundet i udgiverens register · direkte link ikke afprøvet',source:'Dokumenteret hos udgiveren · direkte link ikke afprøvet',
   unconfirmed:'Direkte link ikke bekræftet',app_shell:'Begrænset svar ved linkkontrollen',
   readable:'Tekst kunne læses ved kontrollen',web_read:'Tekst fundet ved supplerende opslag'
@@ -82,6 +83,12 @@ export function compareButton(c:Card){
   const added=compared.includes(c.id)
   return `<button class="compare link" data-compare="${c.id}" aria-pressed="${added}" aria-label="${added?'Valgt til sammenligning, ':'Sammenlign '}${e(c.name)}" title="${added?'Fjern fra sammenligning':'Sammenlign'}">${icon(added?'CheckCircle2':'Columns2')} ${added?'Valgt':'Sammenlign'}</button>`
 }
+export function usageLabel(c:Pick<Card,'commercial'>){
+  return c.commercial===null?'Erhvervsbrug uafklaret':c.commercial?'Erhvervsbrug på vilkår':'Erhvervsbrug begrænset'
+}
+export function usageBadge(c:Card){
+  return `<span class="tag business ${c.commercial===null?'unknown':c.commercial?'allowed':'restricted'}">${usageLabel(c)}</span>`
+}
 export function card(c:Card,published?:string){
   const tags=c.access.filter(a=>a!=='A'||c.login!==false).map(a=>access[a])
   if(c.login===false) tags.unshift('Uden login')
@@ -93,7 +100,7 @@ export function card(c:Card,published?:string){
     </div>
     ${published?`<p class="note">Udgivet ${date(published)}</p>`:''}
     <p class="description">${e(c.description)}</p>
-    <div class="badges">${tags.map(t=>`<span class="tag${[access.C,access.D,access.E].includes(t)?' restricted':''}">${t==='Uden login'?icon('Check'):''}${e(t)}</span>`).join('')}</div>
+    <div class="badges">${tags.map(t=>`<span class="tag${[access.C,access.D,access.E].includes(t)?' restricted':''}">${t==='Uden login'?icon('Check'):''}${e(t)}</span>`).join('')}${usageBadge(c)}</div>
     ${limit?`<p class="terms">${e(c.limitations)}</p>`:''}
     ${warning(c)}
     <div class="actions">

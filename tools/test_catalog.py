@@ -104,11 +104,12 @@ class CatalogTests(unittest.TestCase):
             folder.mkdir(parents=True)
         for name in ("index.html", "assets/site.js", "assets/site.css"):
             (dist / name).write_text("sample", encoding="utf-8")
-        card = {"id": "a", "directUrl": "https://example.org", "sources": ["https://example.org"]}
+        card = {"id": "a", "commercial": None, "directUrl": "https://example.org", "sources": ["https://example.org"]}
         data = {"categories": {"categories": []}, "workflows": [], "collections": [], "resources": [card]}
         for fname in ("extras", "audit"):
             catalog.write_json(self.root / f"{fname}.json", {})
-        index = {"categories": [], "guides": [], "collections": [], "published": {}, "extras": {}, "audit": {},
+        catalog.write_json(self.root / "professions.json", [])
+        index = {"professions": [], "categories": [], "guides": [], "collections": [], "published": {}, "extras": {}, "audit": {},
                  "entries": [{**card, "source": card["sources"][0]}]}
 
         def emit(key, doc):

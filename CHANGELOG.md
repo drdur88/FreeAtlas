@@ -1,5 +1,13 @@
 # Ændringslog
 
+## 30. december 2026 · FreeAtlas 2.0
+
+- Tilføjet 2.351 opslag til 5.000 i alt og bevaret tidligere id’er.
+- Tilføjet 50 fagkasser i 10 fagområder og 150 guides med 458 trin.
+- Tilføjet vurdering, kilde, dato og filter for erhvervsbrug.
+- Udvidet datavalidering og browsertest. En lokal HTML-fil kan bygges med `node tools/standalone.mjs`.
+- [Se kontrol og kildegrundlag](research/KONTROL.md).
+
 ## 30. december 2026 · første udgivelse
 
 ### Søgning og brug

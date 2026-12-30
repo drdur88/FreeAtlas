@@ -31,6 +31,7 @@ export function syntheticCatalog(count = 10_000): Catalog {
     for (const key of [card.category, card.subcategory]) totals.set(key, (totals.get(key) ?? 0) + 1)
   }
   return {
+    professions: [],
     categories: categories.map(c => ({
       ...c, count: totals.get(c.id)!,
       subcategories: c.subcategories.map(s => ({ ...s, count: totals.get(s.id)! })),

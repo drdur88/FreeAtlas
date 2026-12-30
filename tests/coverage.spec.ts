@@ -105,6 +105,8 @@ for (const [mode, total] of Object.entries(checks)) {
           check(text(modal.querySelector('.lead')) === r.description, 'description')
           check(modal.querySelector('.conditions')?.textContent?.includes(r.limitations), 'limitations')
           check(modal.textContent?.includes(r.value), 'value')
+          check(modal.querySelector('.use-scope')?.textContent?.includes(r.usage.scope), 'commercial scope')
+          link(modal.querySelector('.use-scope a'),r.usage.source)
           check(modal.textContent?.includes(date.format(new Date(r.verification.checkedAt))), 'source date')
           check(modal.textContent?.includes(date.format(new Date(r.verification.link.checkedAt))), 'link date')
           check((r.paidAlternatives ?? []).every(name => modal.textContent?.includes(name)), 'alternatives')

@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "projektleder",
+    "title": "Projektleder",
+    "sector": "Projektledelse og erhvervsstøtte",
+    "description": "Gør en forsinket leverance til en beslutning om omfang, tid eller bemanding. Tag både konsekvenser og aftaler med til styregruppen.",
+    "resourceIds": [
+      "draw-io",
+      "ganttproject",
+      "libreoffice",
+      "excalidraw",
+      "joplin",
+      "thunderbird"
+    ],
+    "guideIds": [
+      "vis-hvad-en-forsinket-godkendelse-koster-i-tid",
+      "afklar-hvem-der-maa-godkende-en-leverance",
+      "fang-aendringer-foer-de-forsvinder-i-referater"
+    ],
+    "keywords": [
+      "project manager",
+      "interessenter",
+      "leverancer",
+      "risikostyring"
+    ]
+  },
+  {
+    "id": "forretningsudvikler",
+    "title": "Forretningsudvikler",
+    "sector": "Projektledelse og erhvervsstøtte",
+    "description": "Afdæk hvor et nyt tilbud passer ind hos en partner. Skeln mellem dokumenterede behov og antagelser før I sætter et pilotprojekt i gang.",
+    "resourceIds": [
+      "udbud-dk",
+      "tenders-electronic-daily",
+      "libreoffice",
+      "cvr-virk",
+      "business-model-canvas",
+      "obsidian",
+      "joplin",
+      "ganttproject"
+    ],
+    "guideIds": [
+      "find-et-problem-fra-kundernes-egne-udbud",
+      "forbered-en-samtale-med-en-mulig-distributionspartner",
+      "saet-et-stopkriterium-for-en-pilot"
+    ],
+    "keywords": [
+      "business development",
+      "mulighedsanalyse",
+      "pilotprojekt",
+      "partnerskab"
+    ]
+  },
+  {
+    "id": "ivaerksaetter",
+    "title": "Iværksætter",
+    "sector": "Projektledelse og erhvervsstøtte",
+    "description": "Før en idé fra navneundersøgelse til en afprøvet præsentation og et overblik over, hvad der mangler før opstart.",
+    "resourceIds": [
+      "cvr-virk",
+      "tmview",
+      "libreoffice",
+      "business-model-canvas",
+      "penpot",
+      "virksomhedsguiden",
+      "virk-start",
+      "erhvervshusene",
+      "joplin"
+    ],
+    "guideIds": [
+      "undersoeg-om-dit-arbejdsnavn-allerede-bruges",
+      "test-om-kunder-forstaar-en-ny-service",
+      "saml-de-aabne-spoergsmaal-foer-virksomhedsstart"
+    ],
+    "keywords": [
+      "startup",
+      "stifter",
+      "virksomhedsstart",
+      "produktidé"
+    ]
+  },
+  {
+    "id": "fundraiser",
+    "title": "Fundraiser",
+    "sector": "Projektledelse og erhvervsstøtte",
+    "description": "Sortér støttemuligheder, dokumentér kravene i det aktuelle opslag og saml et materiale, der kan gennemlæses uden at åbne ansøgningssystemet.",
+    "resourceIds": [
+      "eu-funding-tenders",
+      "virksomhedsprogrammet",
+      "libreoffice",
+      "draw-io",
+      "ganttproject",
+      "borger-stoette-til-foreninger",
+      "pdfsam-basic"
+    ],
+    "guideIds": [
+      "sorter-puljer-efter-hvem-der-kan-soege",
+      "goer-en-aktivitetsplan-klar-til-en-eu-ansoegning",
+      "saml-bilag-til-en-lokal-foreningspulje"
+    ],
+    "keywords": [
+      "fondsansøgning",
+      "legater",
+      "tilskud",
+      "puljer",
+      "EU-midler"
+    ]
+  },
+  {
+    "id": "foreningskoordinator",
+    "title": "Foreningskoordinator",
+    "sector": "Projektledelse og erhvervsstøtte",
+    "description": "Skab overblik over deltagerflow, opgaver og den viden nye tovholdere skal kunne finde efter et arrangement.",
+    "resourceIds": [
+      "borger-lokaler-og-baner-for-foreninger-og-borgere",
+      "excalidraw",
+      "libreoffice",
+      "thunderbird",
+      "joplin",
+      "openrefine",
+      "rawgraphs"
+    ],
+    "guideIds": [
+      "afproev-modtagelsen-til-en-aaben-foreningsdag",
+      "lav-en-overdragelse-til-en-ny-frivillig-tovholder",
+      "maal-om-nye-deltagere-kommer-igen"
+    ],
+    "keywords": [
+      "frivillighed",
+      "NGO",
+      "foreningsdrift",
+      "arrangement"
+    ]
+  },
+  {
+    "id": "key-account-manager",
+    "title": "Key Account Manager",
+    "sector": "Salg og markedsanalyse",
+    "description": "Forbered en samtale med en kosmetikkæde. Brug L’Oréal som eksempel og øvelsestal til at skelne mellem salg til kæden og salg fra hylden.",
+    "resourceIds": [
+      "hubspot-free-crm",
+      "libreoffice",
+      "marp",
+      "openrefine",
+      "rawgraphs",
+      "draw-io",
+      "ganttproject",
+      "thunderbird"
+    ],
+    "guideIds": [
+      "byg-en-kundegennemgang-for-en-kosmetikkaede",
+      "vurder-en-hyldekampagne-paa-sammenlignelige-butikker",
+      "forbered-en-lancering-med-en-detailkunde"
+    ],
+    "keywords": [
+      "L’Oréal",
+      "salg",
+      "detailhandel",
+      "kædeansvarlig",
+      "beauty",
+      "nøglekunder",
+      "KAM"
+    ]
+  },
+  {
+    "id": "markedsanalytiker",
+    "title": "Markedsanalytiker",
+    "sector": "Salg og markedsanalyse",
+    "description": "Undersøg konkurrenternes synlige budskaber og søgeinteresse i markedet. Hold offentlige observationer adskilt fra antagelser om salg og annoncebudget.",
+    "resourceIds": [
+      "meta-ad-library",
+      "google-ads-transparency",
+      "libreoffice",
+      "google-trends",
+      "rawgraphs",
+      "cvr-virk",
+      "tmview",
+      "joplin"
+    ],
+    "guideIds": [
+      "sammenlign-tre-konkurrenters-annoncebudskaber",
+      "skeln-saesonudsving-fra-voksende-soegeinteresse",
+      "byg-et-register-over-nye-konkurrentobservationer"
+    ],
+    "keywords": [
+      "konkurrentovervågning",
+      "markedsanalyse",
+      "market intelligence",
+      "forbrugsmønstre"
+    ]
+  },
+  {
+    "id": "butikschef",
+    "title": "Butikschef",
+    "sector": "Salg og markedsanalyse",
+    "description": "Kobl observationer fra butikken med simple salgstal. Undersøg vareplacering, udsolgte varer og forskelle i kundetrafik før du ændrer indretningen.",
+    "resourceIds": [
+      "libreoffice",
+      "librecad",
+      "inkscape",
+      "odoo-community",
+      "joplin",
+      "excalidraw",
+      "rawgraphs"
+    ],
+    "guideIds": [
+      "tegn-en-vareplacering-til-naeste-sortimentsskift",
+      "fang-varer-der-mangler-paa-hylden-trods-lagerbeholdning",
+      "find-tidspunkter-med-pres-paa-kassen"
+    ],
+    "keywords": [
+      "retail",
+      "butiksdrift",
+      "vareplacering",
+      "udstilling"
+    ]
+  },
+  {
+    "id": "salgschef",
+    "title": "Salgschef",
+    "sector": "Salg og markedsanalyse",
+    "description": "Gennemgå en lille salgstragt med realistiske aftaler, mål for fremdrift og klare kriterier for hvornår en sag skifter fase.",
+    "resourceIds": [
+      "hubspot-free-crm",
+      "libreoffice",
+      "super-productivity",
+      "openrefine",
+      "rawgraphs",
+      "hubspot-academy",
+      "joplin"
+    ],
+    "guideIds": [
+      "find-fastlaaste-salgsmuligheder",
+      "maal-hvor-salgssamtaler-falder-fra",
+      "goer-et-salgsmoede-til-en-traeningsoevelse"
+    ],
+    "keywords": [
+      "sales manager",
+      "salgsledelse",
+      "salgstragt",
+      "kundeopfølgning"
+    ]
+  },
+  {
+    "id": "eksportkoordinator",
+    "title": "Eksportkoordinator",
+    "sector": "Salg og markedsanalyse",
+    "description": "Sammenlign lande og skriv et kort forhandleroplæg med tydelige kilder til handelsvolumen, produktgruppe og lokal terminologi.",
+    "resourceIds": [
+      "oec",
+      "eurostat",
+      "libreoffice",
+      "openrefine",
+      "cambridge-dictionary",
+      "linguee"
+    ],
+    "guideIds": [
+      "udvaelg-to-markeder-til-naermere-undersoegelse",
+      "kontroller-en-handelstabel-mod-modpartens-tal",
+      "skriv-et-entydigt-produktark-til-en-engelsk-forhandler"
+    ],
+    "keywords": [
+      "international handel",
+      "eksportmarkeder",
+      "handelsstatistik",
+      "distribution"
+    ]
+  },
+  {
+    "id": "projektudvikler-inden-for-vind-og-sol",
+    "title": "Projektudvikler inden for vind og sol",
+    "sector": "Energi og infrastruktur",
+    "description": "Øv tidlig projektudvikling i en tænkt HOFOR-case. Sammenhold vindressourcer, solpotentiale og planforhold, og vis hvilke afklaringer der stadig mangler før et sted kan vurderes.",
+    "resourceIds": [
+      "qgis",
+      "global-wind-atlas",
+      "libreoffice",
+      "pvgis",
+      "rawgraphs",
+      "plandata-visplaner",
+      "danmarks-arealinformation",
+      "joplin"
+    ],
+    "guideIds": [
+      "sammenlign-vindressourcen-paa-tre-mulige-lokaliteter",
+      "undersoeg-om-to-solorienteringer-aendrer-saesonprofilen",
+      "saml-aabne-planforhold-til-et-moede-om-et-energiprojekt"
+    ],
+    "keywords": [
+      "HOFOR",
+      "vedvarende energi",
+      "screening",
+      "vindmøller",
+      "solceller",
+      "energiudvikler"
+    ]
+  },
+  {
+    "id": "energianalytiker",
+    "title": "Energianalytiker",
+    "sector": "Energi og infrastruktur",
+    "description": "Gør tidsserier fra energisektoren sammenlignelige. Undersøg tidszoner, måleenheder og manglende observationer før du fortolker en spids eller en sæson.",
+    "resourceIds": [
+      "energi-data-service",
+      "pandas",
+      "jupyterlab",
+      "libreoffice",
+      "rawgraphs",
+      "dmi-frie-data",
+      "seaborn"
+    ],
+    "guideIds": [
+      "kontroller-en-elmaaleserie-ved-skift-til-sommertid",
+      "beskriv-forskellen-mellem-to-elomraaders-produktionsprofil",
+      "sammenhold-varmeforbrug-med-udetemperatur"
+    ],
+    "keywords": [
+      "elforbrug",
+      "energiproduktion",
+      "energianalyse",
+      "klima",
+      "eldata"
+    ]
+  },
+  {
+    "id": "ingenioer",
+    "title": "Ingeniør",
+    "sector": "Energi og infrastruktur",
+    "description": "Arbejd med ufarlige digitale prototyper. Gør krav målbare, hold styr på målenheder, og efterprøv at en fil stadig stemmer med arbejdstegningen efter eksport.",
+    "resourceIds": [
+      "freecad",
+      "libreoffice",
+      "solvespace",
+      "librecad",
+      "kde-okular",
+      "sympy",
+      "python",
+      "pytest"
+    ],
+    "guideIds": [
+      "sammenlign-to-udgaver-af-en-skrivebordsindsats",
+      "afstem-en-stykliste-med-en-tegning",
+      "test-en-dimensionsformel-mod-kendte-graensetilfaelde"
+    ],
+    "keywords": [
+      "mekanik",
+      "produktudvikling",
+      "teknisk dokumentation",
+      "konstruktion"
+    ]
+  },
+  {
+    "id": "gis-specialist",
+    "title": "GIS-specialist",
+    "sector": "Energi og infrastruktur",
+    "description": "Dokumentér præcisionen i et kort, kontrollér geografiske sammenkoblinger, og vis hvor kildedækningen kan påvirke en geografisk konklusion.",
+    "resourceIds": [
+      "qgis",
+      "geopandas",
+      "shapely",
+      "open-data-dk",
+      "overpass-turbo",
+      "openstreetmap",
+      "pyproj"
+    ],
+    "guideIds": [
+      "find-arealer-der-taelles-to-gange-i-et-distriktskort",
+      "dokumenter-daekningen-af-offentlige-drikkefontaener",
+      "opdag-om-bredde-og-laengdegrad-er-byttet-om"
+    ],
+    "keywords": [
+      "geodata",
+      "kort",
+      "geografisk analyse",
+      "koordinater"
+    ]
+  },
+  {
+    "id": "trafikplanlaegger",
+    "title": "Trafikplanlægger",
+    "sector": "Energi og infrastruktur",
+    "description": "Undersøg hvordan konkrete rejser fungerer i praksis. Lav dokumenterbare stikprøver af skift, adgang til stoppesteder og cykelforbindelser.",
+    "resourceIds": [
+      "rejseplanen",
+      "libreoffice",
+      "openstreetmap",
+      "dataforsyningen",
+      "qgis",
+      "overpass-turbo"
+    ],
+    "guideIds": [
+      "sammenlign-tre-rejser-til-samme-moedetid",
+      "vis-hvilke-adresser-der-ligger-naer-et-stoppested-i-luftlinje",
+      "kortlaeg-mulige-huller-i-en-cykelrute"
+    ],
+    "keywords": [
+      "mobilitet",
+      "kollektiv trafik",
+      "cykeltrafik",
+      "byplanlægning"
+    ]
+  },
+  {
+    "id": "revisor",
+    "title": "Revisor",
+    "sector": "Regnskab, indkøb og kontrakter",
+    "description": "Arbejd med opdigtede posteringer og lokale kopier. Dokumentér hvordan en stikprøve blev valgt, og hvor bilag, registrering og kontroltal eventuelt afviger.",
+    "resourceIds": [
+      "gnucash",
+      "openrefine",
+      "libreoffice",
+      "pandas",
+      "numpy",
+      "jupyterlab",
+      "naps2",
+      "kde-okular"
+    ],
+    "guideIds": [
+      "afstem-en-fiktiv-bankkonto-mod-bogfoeringen",
+      "udtag-en-stikproeve-der-kan-genskabes",
+      "foelg-et-bilag-fra-skanning-til-kontrolark"
+    ],
+    "keywords": [
+      "revision",
+      "afstemning",
+      "stikprøver",
+      "bilag",
+      "audit"
+    ]
+  },
+  {
+    "id": "controller",
+    "title": "Controller",
+    "sector": "Regnskab, indkøb og kontrakter",
+    "description": "Forklar driftsafvigelser med mængde, pris og aktivitet. Brug egne øvelsestal, og hold antagelserne synlige når et tal præsenteres for ledelsen.",
+    "resourceIds": [
+      "libreoffice",
+      "rawgraphs",
+      "clockify",
+      "marp",
+      "duckdb",
+      "pandas",
+      "xlsxwriter"
+    ],
+    "guideIds": [
+      "opdel-en-omkostningsafvigelse-i-pris-og-maengde",
+      "fordel-faelles-arbejdstid-paa-tre-projekter",
+      "afproev-en-maanedsrapport-med-et-manglende-omraade"
+    ],
+    "keywords": [
+      "økonomistyring",
+      "afvigelsesanalyse",
+      "controlling",
+      "rapportering"
+    ]
+  },
+  {
+    "id": "bogholder",
+    "title": "Bogholder",
+    "sector": "Regnskab, indkøb og kontrakter",
+    "description": "Ryd op i eksempelfakturaer og øv kontrol af åbne poster lokalt. Brug bilagsnumre og fiktive modparter som gennemgående spor.",
+    "resourceIds": [
+      "gnucash",
+      "openrefine",
+      "libreoffice",
+      "onlyoffice-desktop-editors",
+      "joplin",
+      "naps2",
+      "7-zip"
+    ],
+    "guideIds": [
+      "find-mulige-dobbeltregistreringer-af-fakturaer",
+      "hold-styr-paa-delbetalinger-paa-en-proevekonto",
+      "lav-et-maanedsarkiv-med-genfindelige-bilag"
+    ],
+    "keywords": [
+      "bilag",
+      "leverandører",
+      "fakturering",
+      "debitorer"
+    ]
+  },
+  {
+    "id": "indkoeber",
+    "title": "Indkøber",
+    "sector": "Regnskab, indkøb og kontrakter",
+    "description": "Sammenhold tilbud på samme grundlag, skeln mellem købskrav og ønsker, og forbind en vareprøve med den leverandør der sendte den.",
+    "resourceIds": [
+      "joplin",
+      "libreoffice",
+      "onlyoffice-desktop-editors",
+      "udbud-dk",
+      "tenders-electronic-daily",
+      "cvr-virk",
+      "digikam"
+    ],
+    "guideIds": [
+      "goer-tre-emballagetilbud-sammenlignelige",
+      "lav-et-soegekort-til-kommende-offentlige-indkoeb",
+      "foelg-en-vareproeve-fra-modtagelse-til-vurdering"
+    ],
+    "keywords": [
+      "procurement",
+      "leverandørsøgning",
+      "tilbud",
+      "indkøb"
+    ]
+  },
+  {
+    "id": "kontraktkoordinator",
+    "title": "Kontraktkoordinator",
+    "sector": "Regnskab, indkøb og kontrakter",
+    "description": "Få styr på versioner, bilag og frister i en eksempelkontrakt. Sæt ubesvarede fortolkningsspørgsmål på en særskilt liste i stedet for at gætte.",
+    "resourceIds": [
+      "virksomhedsguiden",
+      "libreoffice",
+      "kde-okular",
+      "joplin",
+      "thunderbird"
+    ],
+    "guideIds": [
+      "sammenhold-et-kontraktudkast-med-dets-bilag",
+      "spor-aendringer-mellem-to-aftaleudkast",
+      "goer-aftalte-leverancedatoer-synlige-i-en-kalender"
+    ],
+    "keywords": [
+      "jura",
+      "kontrakter",
+      "skabeloner",
+      "aftalestyring",
+      "dokumentkontrol"
+    ]
+  },
+  {
+    "id": "produktionsplanlaegger",
+    "title": "Produktionsplanlægger",
+    "sector": "Produktion og forsyningskæder",
+    "description": "Omsæt en fiktiv ordrebog til kapacitetsbehov, og find den del af en proces der forsinker færdige ordrer. Afprøv ændringer i en model før de drøftes på tavlemødet.",
+    "resourceIds": [
+      "erpnext",
+      "libreoffice",
+      "projectlibre-desktop",
+      "draw-io",
+      "simpy",
+      "seaborn",
+      "odoo-community",
+      "onlyoffice-desktop-editors"
+    ],
+    "guideIds": [
+      "vis-hvilke-ordrer-der-kolliderer-paa-samme-arbejdscenter",
+      "undersoeg-hvor-en-produktionskoe-bygger-sig-op",
+      "beregn-materialebehovet-til-en-serie-gaveaesker"
+    ],
+    "keywords": [
+      "produktion",
+      "kapacitet",
+      "ordreplan",
+      "flaskehals"
+    ]
+  },
+  {
+    "id": "lageransvarlig",
+    "title": "Lageransvarlig",
+    "sector": "Produktion og forsyningskæder",
+    "description": "Hold varenummer, placering og fysisk optælling adskilt. Brug øvelsesdata til at undersøge hvor beholdninger eller plukruter kan forbedres.",
+    "resourceIds": [
+      "erpnext",
+      "libreoffice",
+      "joplin",
+      "librecad",
+      "draw-io",
+      "odoo-community",
+      "openrefine"
+    ],
+    "guideIds": [
+      "lav-en-blind-lageroptaelling-for-en-reol",
+      "sammenlign-to-plukruter-i-en-digital-lagerplan",
+      "opdag-naar-pakker-og-styk-blandes-i-lagerlisten"
+    ],
+    "keywords": [
+      "lagerstyring",
+      "plukning",
+      "beholdning",
+      "ERP"
+    ]
+  },
+  {
+    "id": "logistikkoordinator",
+    "title": "Logistikkoordinator",
+    "sector": "Produktion og forsyningskæder",
+    "description": "Adskil det lovede fra det leverede. Find forsinkelser på tværs af en distributionskæde, og test hvad der sker når tidsvinduer ændres.",
+    "resourceIds": [
+      "openrefine",
+      "libreoffice",
+      "rawgraphs",
+      "numpy",
+      "google-or-tools",
+      "matplotlib",
+      "erpnext",
+      "draw-io"
+    ],
+    "guideIds": [
+      "maal-hvor-mange-ordrer-der-kommer-rettidigt-og-komplet",
+      "test-en-leveringsplan-med-to-tidsvinduer",
+      "find-hvor-en-delleverance-mistede-tid"
+    ],
+    "keywords": [
+      "transport",
+      "supply chain",
+      "leveringsservice",
+      "forsyningskæde"
+    ]
+  },
+  {
+    "id": "kvalitetsingenioer",
+    "title": "Kvalitetsingeniør",
+    "sector": "Produktion og forsyningskæder",
+    "description": "Brug ufarlige prøver som tryksager og emballage til at skelne mellem registreringsfejl, uenige bedømmere og ændringer over tid.",
+    "resourceIds": [
+      "openrefine",
+      "libreoffice",
+      "inkscape",
+      "digikam",
+      "pandas",
+      "scikit-learn",
+      "jamovi",
+      "matplotlib"
+    ],
+    "guideIds": [
+      "find-de-hyppigste-fejl-paa-en-serie-tryksager",
+      "maal-om-to-bedoemmere-ser-den-samme-trykfejl",
+      "undersoeg-et-skift-i-bredden-paa-papaesker"
+    ],
+    "keywords": [
+      "kvalitetsstyring",
+      "proceskontrol",
+      "målesystem",
+      "afvigelser"
+    ]
+  },
+  {
+    "id": "produktdesigner",
+    "title": "Produktdesigner",
+    "sector": "Produktion og forsyningskæder",
+    "description": "Udforsk en hverdagsgenstand fra brugerobservation til variant og materialebillede. Gem både fravalg og de observationer der begrunder dem.",
+    "resourceIds": [
+      "joplin",
+      "krita",
+      "libreoffice",
+      "patent-espacenet",
+      "obsidian",
+      "excalidraw",
+      "ambientcg",
+      "blender",
+      "inkscape"
+    ],
+    "guideIds": [
+      "oversaet-skrivebordsrod-til-et-designkrav",
+      "gennemgaa-eksisterende-loesninger-foer-konceptvalg",
+      "vis-to-overflader-under-identisk-lys"
+    ],
+    "keywords": [
+      "industrielt design",
+      "prototype",
+      "produktudvikling",
+      "designproces"
+    ]
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "sector": "Data, AI og cloud",
+    "description": "Afprøv en model på det den skal bruges til. Undersøg datalækage, valg af beslutningsgrænse og om resultaterne er stabile på nye grupper af data.",
+    "resourceIds": [
+      "pandas",
+      "scikit-learn",
+      "seaborn",
+      "numpy",
+      "matplotlib"
+    ],
+    "guideIds": [
+      "afsloer-om-en-model-genkender-butikker-frem-for-salgsmoenstre",
+      "vaelg-en-alarmgraense-til-en-begraenset-kontrolkoe",
+      "undersoeg-hvor-foelsom-en-kundeopdeling-er-for-skalering"
+    ],
+    "keywords": [
+      "data science",
+      "eksperimenter",
+      "maskinlæring",
+      "analyse",
+      "datavidenskab"
+    ]
+  },
+  {
+    "id": "dataingenioer",
+    "title": "Dataingeniør",
+    "sector": "Data, AI og cloud",
+    "description": "Byg en lille lokal datapipeline hvor du kan afvise mangelfulde input, tåle genkørsel og afstemme rækker uden at miste originale værdier.",
+    "resourceIds": [
+      "sqlite",
+      "sqlalchemy",
+      "pytest",
+      "pydantic",
+      "python",
+      "duckdb",
+      "polars",
+      "apache-arrow",
+      "quarto"
+    ],
+    "guideIds": [
+      "lav-en-import-der-taaler-samme-fil-to-gange",
+      "send-ugyldige-ordrer-til-en-lokal-fejlfil",
+      "kontroller-at-en-csv-konvertering-bevarer-vaerdier"
+    ],
+    "keywords": [
+      "data engineering",
+      "ETL",
+      "datakvalitet",
+      "SQL"
+    ]
+  },
+  {
+    "id": "machine-learning-engineer",
+    "title": "Machine Learning Engineer",
+    "sector": "Data, AI og cloud",
+    "description": "Gør en model klar til gentagne forsøg og kontrolleret lokal afprøvning. Fang forskelle mellem træning og brug, før de rammer en produktionsløsning.",
+    "resourceIds": [
+      "dvc",
+      "scikit-learn",
+      "mlflow",
+      "fastapi",
+      "pytest",
+      "pandas",
+      "evidently"
+    ],
+    "guideIds": [
+      "sammenhold-to-modelversioner-paa-samme-proeve",
+      "test-at-en-lokal-modelservice-svarer-som-traeningskoden",
+      "opdag-aendringer-i-produktdata-efter-et-sortimentsskift"
+    ],
+    "keywords": [
+      "MLOps",
+      "modeldrift",
+      "maskinlæring",
+      "modeltest"
+    ]
+  },
+  {
+    "id": "automatiseringskonsulent",
+    "title": "Automatiseringskonsulent",
+    "sector": "Data, AI og cloud",
+    "description": "Byg små interne forsøg med syntetisk materiale. Afprøv styring af fejl og gentagelser, og lad handlinger med konsekvenser blive ved et lokalt udkast.",
+    "resourceIds": [
+      "libreoffice",
+      "ollama",
+      "n8n-community",
+      "hugging-face-agents-course",
+      "python",
+      "pytest",
+      "draw-io",
+      "postgresql"
+    ],
+    "guideIds": [
+      "sorter-fiktive-henvendelser-med-en-lokal-sprogmodel",
+      "giv-en-proeveagent-et-afgraenset-opslag",
+      "forhindr-dobbeltopgaver-i-et-internt-bestillingsflow"
+    ],
+    "keywords": [
+      "AI-agenter",
+      "intern automatisering",
+      "arbejdsgange",
+      "n8n",
+      "agentdesign"
+    ]
+  },
+  {
+    "id": "cloududvikler",
+    "title": "Cloududvikler",
+    "sector": "Data, AI og cloud",
+    "description": "Udvikl mod små lokale testmiljøer, og planlæg hvordan en tjeneste skal opføre sig ved et tomt resultat eller en opbrugt gratiskvote.",
+    "resourceIds": [
+      "typescript",
+      "cloudflare-workers",
+      "vitest",
+      "supabase",
+      "postgresql",
+      "dbeaver-community",
+      "mdn-web-docs"
+    ],
+    "guideIds": [
+      "lav-en-laese-api-til-et-lokalt-produktkatalog",
+      "afproev-en-databaseaendring-i-en-lokal-kopi",
+      "simuler-hvad-der-sker-naar-en-api-kvote-slipper-op"
+    ],
+    "keywords": [
+      "cloud computing",
+      "gratis API",
+      "serverless",
+      "database",
+      "webservice"
+    ]
+  },
+  {
+    "id": "ejendomsanalytiker",
+    "title": "Ejendomsanalytiker",
+    "sector": "Ejendomme og byggeri",
+    "description": "Gør prisindeks, omsætning og byggeaktivitet læselige uden at blande boligtyper eller kalde et områdes gennemsnit for værdien af en konkret bolig.",
+    "resourceIds": [
+      "dst-ej56",
+      "dst-ejen77",
+      "libreoffice",
+      "dst-hus1",
+      "dst-ej99",
+      "rawgraphs",
+      "dst-bygv33",
+      "marp"
+    ],
+    "guideIds": [
+      "vis-om-pris-og-handelsaktivitet-foelges-ad",
+      "sammenhold-udviklingen-i-husleje-og-ejerboligpriser",
+      "foelg-forskellen-mellem-paabegyndt-og-fuldfoert-boligbyggeri"
+    ],
+    "keywords": [
+      "fast ejendom",
+      "boligmarked",
+      "ejendomsdata",
+      "boligstatistik"
+    ]
+  },
+  {
+    "id": "ejendomsadministrator",
+    "title": "Ejendomsadministrator",
+    "sector": "Ejendomme og byggeri",
+    "description": "Gennemgå åbne ejendomsoplysninger, sortér henvendelser og lav beskeder til beboere. Hold personoplysninger væk fra eksempler og delte arbejdsark.",
+    "resourceIds": [
+      "boligejer",
+      "bbr-opslag",
+      "tingbogen",
+      "libreoffice",
+      "thunderbird",
+      "openrefine",
+      "joplin",
+      "kde-kwrite"
+    ],
+    "guideIds": [
+      "saml-et-stamkort-for-en-oevelsesejendom",
+      "sorter-driftsmeldinger-efter-sted-og-gentagelse",
+      "skriv-en-beboerbesked-om-lukket-vaskeri"
+    ],
+    "keywords": [
+      "ejendomsdrift",
+      "BBR",
+      "boligadministration",
+      "beboerkommunikation"
+    ]
+  },
+  {
+    "id": "arkitekt",
+    "title": "Arkitekt",
+    "sector": "Ejendomme og byggeri",
+    "description": "Omsæt et rumprogram til alternative skitser og en kontrolleret modeloversigt. Brug eksemplerne til idéudvikling og faglig dialog.",
+    "resourceIds": [
+      "libreoffice",
+      "sweet-home-3d",
+      "inkscape",
+      "plandata-visplaner",
+      "kulturarvskortet",
+      "excalidraw",
+      "bonsai",
+      "blender"
+    ],
+    "guideIds": [
+      "afproev-to-rumprogrammer-til-et-lille-kulturhus",
+      "kortlaeg-stedets-planrammer-foer-foerste-skitse",
+      "kontroller-en-ifc-models-rumliste"
+    ],
+    "keywords": [
+      "arkitektur",
+      "rumprogram",
+      "BIM",
+      "skitseprojekt"
+    ]
+  },
+  {
+    "id": "byggeprojektleder",
+    "title": "Byggeprojektleder",
+    "sector": "Ejendomme og byggeri",
+    "description": "Hold digitale revisioner, ændringsønsker og aflevering samlet. Spor aftaler tilbage til en bestemt tegning og et konkret rum.",
+    "resourceIds": [
+      "kde-okular",
+      "libreoffice",
+      "pdfsam-basic",
+      "draw-io",
+      "ganttproject",
+      "joplin",
+      "digikam"
+    ],
+    "guideIds": [
+      "find-foraeldede-tegninger-i-en-afleveringsmappe",
+      "vis-foelgevirkningen-af-et-aendret-rumoenske",
+      "foelg-kosmetiske-mangler-fra-foto-til-genkontrol"
+    ],
+    "keywords": [
+      "byggeri",
+      "projektstyring",
+      "tegningsliste",
+      "aflevering"
+    ]
+  },
+  {
+    "id": "facility-manager",
+    "title": "Facility manager",
+    "sector": "Ejendomme og byggeri",
+    "description": "Se hvordan lokaler bruges, og hvor serviceopgaver gentager sig. Brug observationer af rum og opgaver frem for oplysninger om personer.",
+    "resourceIds": [
+      "thunderbird",
+      "libreoffice",
+      "rawgraphs",
+      "joplin",
+      "ganttproject",
+      "openrefine",
+      "jamovi"
+    ],
+    "guideIds": [
+      "sammenhold-bookede-moederum-med-faktisk-brug",
+      "fordel-periodiske-serviceopgaver-over-et-kvartal",
+      "sammenlign-vandforbrug-pr-aabningsdag"
+    ],
+    "keywords": [
+      "facility management",
+      "lokaleudnyttelse",
+      "serviceplan",
+      "bygninger"
+    ]
+  },
+  {
+    "id": "underviser",
+    "title": "Underviser",
+    "sector": "Uddannelse og familier",
+    "description": "Find ud af hvad eleverne forstår, før du gentager en forklaring. Brug egne spørgsmål, konkrete modbeviser og korte svar til at vælge næste aktivitet.",
+    "resourceIds": [
+      "excalidraw",
+      "kde-kbruch",
+      "libreoffice",
+      "joplin",
+      "the-conversation",
+      "openalex"
+    ],
+    "guideIds": [
+      "undersoeg-om-elever-forstaar-lige-store-broeker",
+      "lav-et-forsoeg-med-gennemsnit-og-en-ekstremvaerdi",
+      "goer-en-faglig-paastand-til-en-kildeoevelse"
+    ],
+    "keywords": [
+      "lærer",
+      "didaktik",
+      "læring",
+      "evaluering",
+      "klasseundervisning"
+    ]
+  },
+  {
+    "id": "studerende",
+    "title": "Studerende",
+    "sector": "Uddannelse og familier",
+    "description": "Træn et mundtligt forsvar, undersøg en forskningspåstand og planlæg en læseuge ud fra hvad du selv kan forklare uden noter.",
+    "resourceIds": [
+      "au-studypedia",
+      "audacity",
+      "obsidian",
+      "zotero",
+      "kde-okular",
+      "zettlr",
+      "joplin",
+      "libreoffice",
+      "thunderbird"
+    ],
+    "guideIds": [
+      "oev-et-mundtligt-forsvar-paa-to-minutter",
+      "undersoeg-om-en-artikel-faktisk-stoetter-din-paastand",
+      "fordel-laesetiden-efter-det-du-kan-genkalde"
+    ],
+    "keywords": [
+      "universitetsstuderende",
+      "eksamen",
+      "kandidat",
+      "speciale",
+      "aktiv genkaldelse"
+    ]
+  },
+  {
+    "id": "paedagog",
+    "title": "Pædagog",
+    "sector": "Uddannelse og familier",
+    "description": "Forbered små aktiviteter med flere måder at deltage på. Brug tegninger, genstande og anonyme observationer til at forbedre næste gennemførelse.",
+    "resourceIds": [
+      "krita",
+      "inkscape",
+      "webaim-contrast-checker",
+      "bibliotek-dk",
+      "joplin",
+      "libreoffice",
+      "audacity",
+      "vlc"
+    ],
+    "guideIds": [
+      "tegn-en-billedraekkefoelge-til-garderoben",
+      "planlaeg-en-fortaellestund-hvor-flere-kan-deltage",
+      "lav-en-lokal-lydjagt-uden-at-optage-boern"
+    ],
+    "keywords": [
+      "dagtilbud",
+      "børnehave",
+      "SFO",
+      "børn",
+      "pædagogik"
+    ]
+  },
+  {
+    "id": "skoleleder",
+    "title": "Skoleleder",
+    "sector": "Uddannelse og familier",
+    "description": "Saml praktisk information til nye familier, og omsæt samarbejde med lærere og lokale tilbud til planer med tydeligt ansvar.",
+    "resourceIds": [
+      "borger-indskrivning-til-skolestart",
+      "borger-skolefritidsordning-og-fritidshjem",
+      "libreoffice",
+      "borger-skole-hjem-samarbejde",
+      "borger-test-og-meddelelsesbog",
+      "joplin",
+      "dst-skolm10",
+      "dst-skolm01"
+    ],
+    "guideIds": [
+      "samordn-beskeder-om-skolestart-og-fritidstilbud",
+      "forbered-en-faelles-ramme-for-skole-hjem-samtaler",
+      "forbered-et-samarbejde-med-den-lokale-musikskole"
+    ],
+    "keywords": [
+      "skoleledelse",
+      "forældresamarbejde",
+      "grundskole",
+      "skolestart"
+    ]
+  },
+  {
+    "id": "familiekoordinator",
+    "title": "Familiekoordinator",
+    "sector": "Uddannelse og familier",
+    "description": "Lav enkle oversigter til familier, som de selv kan udfylde. Brug fiktive eksempler i forberedelsen, og lad personlige valg og oplysninger blive hos familien.",
+    "resourceIds": [
+      "borger-barsel",
+      "borger-dagpleje-vuggestue-boernehave-og-privat-pasning",
+      "libreoffice",
+      "for-aeldre",
+      "joplin",
+      "rejseplanen",
+      "thunderbird"
+    ],
+    "guideIds": [
+      "lav-et-tomt-ugeark-til-den-foerste-tid-efter-barsel",
+      "forbered-et-samtalekort-for-foraeldre-med-en-bekymring",
+      "saml-en-ugeplan-for-afhentning-med-offentlig-transport"
+    ],
+    "keywords": [
+      "forældreskab",
+      "børnefamilier",
+      "barsel",
+      "familievejledning",
+      "daginstitution"
+    ]
+  },
+  {
+    "id": "journalist",
+    "title": "Journalist",
+    "sector": "Medier og kreativ produktion",
+    "description": "Efterprøv et citat, adskil vedtagne ændringer fra politiske forslag og undersøg om en påstand om udviklingen i Danmark holder efter korrektion for indbyggertal.",
+    "resourceIds": [
+      "folketingstidende",
+      "folketingets-aabne-data",
+      "joplin",
+      "retsinformation",
+      "libreoffice",
+      "dst-bio5",
+      "dst-folk1a"
+    ],
+    "guideIds": [
+      "spor-et-politisk-citat-til-den-fulde-debat",
+      "skeln-mellem-fremsat-lovforslag-og-offentliggjort-tekst",
+      "tjek-en-paastand-om-flere-biografbesoeg-i-danmark"
+    ],
+    "keywords": [
+      "journalistik",
+      "faktatjek",
+      "research",
+      "kilder",
+      "interview",
+      "nyheder"
+    ]
+  },
+  {
+    "id": "animator",
+    "title": "Animator",
+    "sector": "Medier og kreativ produktion",
+    "description": "Udvikl en original bevægelse og test om figurens handling kan aflæses uden dialog. Arbejd fra nøglepositurer til en lille scene med kontrolleret timing.",
+    "resourceIds": [
+      "krita",
+      "pencil2d",
+      "kdenlive",
+      "story-architect",
+      "blender",
+      "ffmpeg",
+      "mpv"
+    ],
+    "guideIds": [
+      "giv-en-tegnet-figur-vaegt-i-et-hop",
+      "test-om-en-ordloes-scene-kan-forstaas",
+      "fjern-synlige-spring-i-en-gentaget-bevaegelse"
+    ],
+    "keywords": [
+      "animation",
+      "figurdesign",
+      "2D",
+      "3D",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "grafisk-designer",
+    "title": "Grafisk designer",
+    "sector": "Medier og kreativ produktion",
+    "description": "Byg en lille visuel identitet fra egne former og kontrollerede skrifter. Test om udtrykket overlever små størrelser, gråtoner og en anden skærm.",
+    "resourceIds": [
+      "krita",
+      "google-fonts",
+      "inkscape",
+      "paletton",
+      "penpot",
+      "webaim-contrast-checker",
+      "excalidraw"
+    ],
+    "guideIds": [
+      "byg-et-logomaerke-der-kan-laeses-i-24-pixel",
+      "test-en-farvepalet-i-lyse-og-moerke-visninger",
+      "lever-seks-ikoner-i-et-visuelt-system"
+    ],
+    "keywords": [
+      "grafik",
+      "visuel identitet",
+      "brand",
+      "typografi",
+      "ikoner"
+    ]
+  },
+  {
+    "id": "videoproducer",
+    "title": "Videoproducer",
+    "sector": "Medier og kreativ produktion",
+    "description": "Planlæg optagelser efter sted, kontrollér kontinuiteten og lever flere billedformater fra samme eget materiale med tydelig versionsstyring.",
+    "resourceIds": [
+      "story-architect",
+      "libreoffice",
+      "ganttproject",
+      "kdenlive",
+      "gimp",
+      "ffmpeg",
+      "vlc"
+    ],
+    "guideIds": [
+      "planlaeg-en-optagedag-efter-sted-og-rekvisitter",
+      "opdag-kontinuitetsfejl-mellem-to-kameravinkler",
+      "lever-samme-film-i-bredformat-og-hoejformat"
+    ],
+    "keywords": [
+      "filmproduktion",
+      "produktion",
+      "videooptagelse",
+      "leverancer",
+      "klip"
+    ]
+  },
+  {
+    "id": "kommunikationsraadgiver",
+    "title": "Kommunikationsrådgiver",
+    "sector": "Medier og kreativ produktion",
+    "description": "Oversæt en faglig ændring til konkrete beskeder, og efterprøv at modtageren kan finde handling, afsender og dokumentation.",
+    "resourceIds": [
+      "joplin",
+      "libreoffice",
+      "kde-kwrite",
+      "statistikbanken",
+      "thunderbird",
+      "excalidraw",
+      "plandata-visplaner"
+    ],
+    "guideIds": [
+      "skriv-en-driftsaendring-til-tre-forskellige-maalgrupper",
+      "efterproev-et-tal-i-en-pressemeddelelse",
+      "lav-et-svarark-til-svaere-spoergsmaal-ved-et-borgermoede"
+    ],
+    "keywords": [
+      "kommunikation",
+      "presse",
+      "klarsprog",
+      "formidling",
+      "intern kommunikation"
+    ]
+  },
+  {
+    "id": "ux-designer",
+    "title": "UX-designer",
+    "sector": "Digitale tjenester og organisation",
+    "description": "Undersøg hvor brugerne mister overblikket i et digitalt produkt. Beskriv observeret adfærd, afprøv et alternativ og dokumentér hvilke opgaver der stadig volder problemer.",
+    "resourceIds": [
+      "excalidraw",
+      "libreoffice",
+      "penpot",
+      "joplin",
+      "mdn-web-docs",
+      "obs-studio"
+    ],
+    "guideIds": [
+      "test-om-menunavnene-matcher-brugernes-ord",
+      "undersoeg-hvordan-en-bruger-vender-tilbage-fra-en-detaljeside",
+      "gennemgaa-en-dialogboks-med-tastatur-alene"
+    ],
+    "keywords": [
+      "brugeroplevelse",
+      "UX research",
+      "brugertest",
+      "interaktionsdesign"
+    ]
+  },
+  {
+    "id": "webudvikler",
+    "title": "Webudvikler",
+    "sector": "Digitale tjenester og organisation",
+    "description": "Gør en katalogside robust over for store billeder, manglende data og delte links. Brug syntetisk indhold og lokale browserprøver under udviklingen.",
+    "resourceIds": [
+      "mdn-web-docs",
+      "vite",
+      "playwright",
+      "sharp",
+      "zod",
+      "typescript",
+      "vitest"
+    ],
+    "guideIds": [
+      "bevar-soegefiltre-naar-et-link-deles",
+      "tilpas-billedfiler-til-mobil-og-stor-skaerm",
+      "fang-ugyldige-katalogkort-foer-en-side-bygges"
+    ],
+    "keywords": [
+      "frontend",
+      "webudvikling",
+      "HTML",
+      "JavaScript",
+      "test"
+    ]
+  },
+  {
+    "id": "bibliotekar",
+    "title": "Bibliotekar",
+    "sector": "Digitale tjenester og organisation",
+    "description": "Hjælp lånere med at finde forskellige formater, og gør katalogoplysninger mere præcise. Følg en læsevej fra et emne til en konkret tilgængelig titel.",
+    "resourceIds": [
+      "lex",
+      "bibliotek-dk",
+      "directory-of-open-access-books",
+      "libreoffice",
+      "openrefine",
+      "open-library",
+      "project-gutenberg",
+      "librivox",
+      "joplin"
+    ],
+    "guideIds": [
+      "lav-en-laesesti-med-tre-svaerhedsgrader",
+      "ryd-op-i-dubletter-uden-at-blande-bogudgaver",
+      "find-samme-klassiker-som-tekst-og-oplaesning"
+    ],
+    "keywords": [
+      "bibliotek",
+      "litteraturformidling",
+      "metadata",
+      "kultur"
+    ]
+  },
+  {
+    "id": "hr-konsulent",
+    "title": "HR-konsulent",
+    "sector": "Digitale tjenester og organisation",
+    "description": "Byg klare rollebeskrivelser og en struktureret opstart. Tag udgangspunkt i arbejdsopgaver og observerbare færdigheder frem for at bedømme personer automatisk.",
+    "resourceIds": [
+      "o-net-online",
+      "jobnet",
+      "libreoffice",
+      "draw-io",
+      "super-productivity",
+      "joplin",
+      "openintro",
+      "class-central",
+      "thunderbird"
+    ],
+    "guideIds": [
+      "omsaet-en-jobtitel-til-fem-observerbare-arbejdsopgaver",
+      "giv-en-ny-kollega-en-afproevelig-foerste-uge",
+      "planlaeg-efteruddannelse-med-en-praktisk-afslutning"
+    ],
+    "keywords": [
+      "HR",
+      "kompetenceudvikling",
+      "onboarding",
+      "jobanalyse"
+    ]
+  },
+  {
+    "id": "forsker",
+    "title": "Forsker",
+    "sector": "Digitale tjenester og organisation",
+    "description": "Spor introducerede ændringer fra manuskript til publikation, afprøv et åbent datasæt og dokumentér en figur, så en kollega kan efterprøve den.",
+    "resourceIds": [
+      "arxiv",
+      "crossref-metadata-search",
+      "unpaywall",
+      "libreoffice",
+      "zenodo",
+      "pandas",
+      "quarto",
+      "zotero",
+      "joplin"
+    ],
+    "guideIds": [
+      "sammenhold-et-manuskript-med-den-publicerede-artikel",
+      "genskab-en-tabel-fra-et-aabent-forskningsdatasaet",
+      "lav-et-kodeark-til-to-uafhaengige-litteraturlaesere"
+    ],
+    "keywords": [
+      "forskning",
+      "videnskab",
+      "replikation",
+      "metode",
+      "forskningsdata"
+    ]
+  }
+]

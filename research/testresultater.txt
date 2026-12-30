@@ -1,0 +1,131 @@
+FreeAtlas 2.0 | 30.12.2026
+
+JSON Schema 2020-12 OK
+Professions OK: 50
+Supplements OK: 16 rights, 40 tips, {'publisher': 662, 'registry': 135, 'reference': 2}
+dist OK: 220 files, 5000 entries, 5000 details.
+OK: 5000 resources, 18 categories, 148 subcategories, 29 collections, 302 workflows.
+Private candidate list absent. Run again locally to check it.
+First publication dates: 5000/5000
+Direct links: {'readable': 2161, 'web_read': 317, 'app_shell': 6, 'source': 3, 'listed': 1582, 'dataset': 931}
+Manual reviews OK: 254 {'readable': 253, 'restricted': 1}
+dist OK: 220 files, 5000 entries, 5000 details.
+Built links OK: 254
+JavaScript and CSS: 42.6 / 96 KiB gzip
+Catalog: 672.5 / 768 KiB gzip
+HTML, all assets and catalog: 801.8 / 960 KiB gzip
+
+JavaScript and CSS: 42.6 / 96 KiB gzip
+Catalog: 672.5 / 768 KiB gzip
+HTML, all assets and catalog: 801.8 / 960 KiB gzip
+Matched 220 files, homepage and direct link on lokal testserver
+
+Preview 210 identical data files and checked script hash
+Credit ['dm-sans.txt', 'fraunces.txt', 'lucide.txt']
+resources 5000
+research/fag 458
+research/nye-links 1268
+research/erhvervsbrug 5000
+Legacy/frozen 5000
+
+✔ term scores survive filter changes without caching results, guides or hosting rules (2819.791262ms)
+✔ local editing works with Danish and transliterated spelling and removable filters (6.340025ms)
+✔ office alternatives match complete requests and preserve access and platform filters (3.035464ms)
+✔ incremental index matches the synchronous index and yields to other tasks (2157.801812ms)
+✔ invalid input does not leave a partial index in a subsequent attempt (3.312554ms)
+✔ QGIS (7.481616ms)
+✔ Blender (2.51938ms)
+✔ R (6.81559ms)
+✔ OpenAlex (1.810791ms)
+✔ Jeg vil lave en animationsfilm (5.975717ms)
+✔ Find historiske satellitbilleder (2.762209ms)
+✔ satellite imagery (1.789629ms)
+✔ kort over ladestandere (1.661179ms)
+✔ Jeg vil lære astrofysik (1.421575ms)
+✔ train an AI model (2.122432ms)
+✔ Jeg vil analysere verdensøkonomien (0.914794ms)
+✔ Photoshop (0.537736ms)
+✔ XAI (8.001916ms)
+✔ SPSS (1.250952ms)
+✔ CSV uden login (1.793265ms)
+✔ uden betalingskort (5.546881ms)
+✔ offline (5.946594ms)
+✔ xzzzxq123456789 (11.876893ms)
+✔ lån en lydbog (1.51942ms)
+✔ stream film med bibliotekskort (13.987197ms)
+✔ reklamationsret (6.688781ms)
+✔ fortrydelsesret (73.941774ms)
+✔ gratis billeder til min virksomhed (6.624557ms)
+✔ gratis retshjælp (6.791894ms)
+✔ gratis gældsrådgivning (5.546581ms)
+✔ ordblind (7.395688ms)
+✔ boligstøtte (1.362027ms)
+✔ studierabat (8.107192ms)
+✔ Jeg vil gerne lære engelsk uden at betale (2.184855ms)
+✔ jeg har ikke råd til Photoshop (1.988574ms)
+✔ min udlejer beholder mit depositum (33.165313ms)
+✔ mit fly er forsinket (8.225216ms)
+✔ every exact catalog name comes before any other match or workflow (15175.876254ms)
+✔ case, accents, punctuation, transliteration, prefixes and minor spelling errors (14.342212ms)
+✔ one detected filter can be removed without deleting other requirements (0.485939ms)
+✔ English and Danish tasks, paid alternatives, and limits on code packages (9.937922ms)
+✔ a missing field never meets a positive or negative condition (0.455294ms)
+✔ facets combine by intersection and preserve editorial category totals (73.645867ms)
+✔ multistep tasks always respect active filters (2206.411299ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 44
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20178.018674
+
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 9.703s
+
+OK
+
+tests/extra.spec.ts:7:1 › Licensvisning skelner mellem kommerciel og begrænset brug (7.8s)
+tests/journeys.spec.ts:17:1 › published output at root, project path, deep link, protected external tab (9.0s)
+tests/journeys.spec.ts:45:1 › all supplied search journeys and suggestion buttons (6.4s)
+tests/journeys.spec.ts:71:1 › intersect filters, remove constraints, random result, share and restore (5.7s)
+tests/journeys.spec.ts:112:1 › keyboard, modal focus, scrolling, report draft and nested back (4.4s)
+tests/extra.spec.ts:15:1 › Kilder, frister, breve og alle praktiske råd (20.9s)
+tests/journeys.spec.ts:149:1 › compare two and three, differences only and unknowns (6.0s)
+tests/journeys.spec.ts:174:1 › saved, guide progress, export, undo, invalid import, restore choices (4.8s)
+tests/journeys.spec.ts:207:1 › blocked storage, index and detail network retries (3.2s)
+tests/journeys.spec.ts:223:1 › news only uses real release metadata and handles undated catalogs (6.7s)
+tests/extra.spec.ts:50:1 › 11 private valg, alle kommuner, nulstil og genindlæs (19.8s)
+tests/extra.spec.ts:81:1 › Opret, gem, flyt, fjern, fortryd, eksportér og importér en liste (7.1s)
+tests/layout.spec.ts:8:1 › layouts, light + dark, zoom and reduced motion (10.7s)
+tests/coverage.spec.ts:21:3 › 360 px · catalog · 5000 rendered records (1.0m)
+tests/extra.spec.ts:106:1 › Kilde- og adgangsfiltre, guides og små skærme (21.7s)
+tests/layout.spec.ts:52:3 › axe WCAG A/AA light (34.0s)
+tests/professions.spec.ts:12:1 › Alle fag viser de rigtige guider og værktøjer i mobilvisning (16.9s)
+tests/professions.spec.ts:29:1 › Fagområde, fritekst, præcist trin og retur til faget (7.0s)
+tests/professions.spec.ts:47:1 › Erhvervsbrug sorterer særskilt og viser den konkrete kilde til hvert eksempel (7.9s)
+tests/professions.spec.ts:63:1 › Nye oversigter på smal mobil i mørkt tema (16.7s)
+tests/resilience.spec.ts:16:1 › Dansk sortering bevarer søgning, browserhistorik og delbart link (10.5s)
+tests/resilience.spec.ts:51:1 › Tilbage fra et guidetrin gendanner søgetekst og synlige guides (4.3s)
+tests/layout.spec.ts:52:3 › axe WCAG A/AA dark (53.1s)
+tests/resilience.spec.ts:70:1 › Mappevalget forbliver åbent med tastaturfokus og gemmer sidste valg (6.1s)
+tests/resilience.spec.ts:91:1 › En søgning skrevet under langsom indlæsning anvendes, når kataloget er klar (2.2s)
+tests/resilience.spec.ts:110:3 › Katalogfejl 404 viser reserveudvalg og håndterer gentagne klik på Prøv igen (2.4s)
+tests/resilience.spec.ts:110:3 › Katalogfejl 429 viser reserveudvalg og håndterer gentagne klik på Prøv igen (2.8s)
+tests/resilience.spec.ts:110:3 › Katalogfejl 500 viser reserveudvalg og håndterer gentagne klik på Prøv igen (2.4s)
+tests/resilience.spec.ts:110:3 › Katalogfejl offline viser reserveudvalg og håndterer gentagne klik på Prøv igen (6.4s)
+tests/resilience.spec.ts:110:3 › Katalogfejl empty viser reserveudvalg og håndterer gentagne klik på Prøv igen (923ms)
+tests/resilience.spec.ts:110:3 › Katalogfejl missing-field viser reserveudvalg og håndterer gentagne klik på Prøv igen (3.6s)
+tests/resilience.spec.ts:139:1 › Et mangelfuldt detaljesvar kan hentes igen fra samme link (5.5s)
+tests/resilience.spec.ts:152:1 › Lange og ugyldige links gengives sikkert ved skift mellem smalle og brede skærme (6.0s)
+tests/resilience.spec.ts:170:1 › Reserveudvalget må ikke tælle som fund for en søgning (3.3s)
+tests/resilience.spec.ts:179:1 › Et delt link til en værktøjskasse bevarer vejen tilbage (4.7s)
+tests/resilience.spec.ts:187:1 › På en smal skærm bliver det valgte filter i billedet (1.5s)
+tests/resilience.spec.ts:200:1 › Loginvilkår for tre værktøjer kan læses uden sidelæns rulning (1.7s)
+tests/resilience.spec.ts:213:1 › Søgning og detaljer virker, selv om forsideillustrationen mangler (2.2s)
+tests/coverage.spec.ts:21:3 › 360 px · details · 5000 rendered records (3.0m)
+tests/coverage.spec.ts:21:3 › 360 px · collections · 29 rendered records (10.3s)
+tests/coverage.spec.ts:21:3 › 360 px · steps · 944 rendered records (17.4s)
+  41 passed (4.6m)

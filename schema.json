@@ -266,7 +266,8 @@
                     "app_shell",
                     "unconfirmed",
                     "listed",
-                    "source"
+                    "source",
+                    "dataset"
                   ]
                 },
                 "http": {
@@ -430,6 +431,38 @@
               "type": "null"
             }
           ]
+        },
+        "usage": {
+          "type": "object",
+          "required": [
+            "checkedAt",
+            "scope",
+            "basis",
+            "source"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "scope": {
+              "type": "string",
+              "minLength": 12
+            },
+            "basis": {
+              "enum": [
+                "license",
+                "terms",
+                "unresolved"
+              ]
+            },
+            "checkedAt": {
+              "type": "string",
+              "format": "date"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^https://[^\\s]+$",
+              "format": "uri"
+            }
+          }
         }
       },
       "additionalProperties": false,
@@ -464,7 +497,8 @@
         "package",
         "editorialRating",
         "scoreBreakdown",
-        "score"
+        "score",
+        "usage"
       ]
     },
     "collections": {
@@ -812,6 +846,68 @@
         ]
       },
       "uniqueItems": true
+    },
+    "professions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sector": {
+            "type": "string",
+            "minLength": 1
+          },
+          "guideIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 3
+          },
+          "resourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 3
+          },
+          "keywords": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "description",
+          "sector",
+          "guideIds",
+          "resourceIds",
+          "keywords"
+        ],
+        "additionalProperties": false
+      }
     }
   }
 }

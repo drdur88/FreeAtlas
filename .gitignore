@@ -10,6 +10,7 @@ __pycache__/
 src/manifest.json
 candidates.json
 PREVIEW.html
+FreeAtlas-2.0.html
 CODEX_PROMPT.md
 DESIGN.md
 ARCHITECTURE.md

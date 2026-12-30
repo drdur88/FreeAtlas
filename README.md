@@ -1,4 +1,8 @@
-# FreeAtlas
+# FreeAtlas 2.0
+
+Se [katalogkontrollen](research/KONTROL.md) for kilder, licenser og afprøvning. De ældre rapporter beskriver tidligere versioner.
+
+**Fag** samler 50 fagkasser med hver tre guides. **Erhvervsbrug** nederst på siden forklarer, hvordan du læser vilkårene på alle 5.000 kort.
 
 [Åbn FreeAtlas](https://drdur88.github.io/FreeAtlas/) · [Følg udgivelser](https://github.com/drdur88/FreeAtlas/actions/workflows/pages.yml)
 
@@ -27,6 +31,8 @@ npm run preview
 ```
 
 Åbn [FreeAtlas](http://127.0.0.1:4173/FreeAtlas/), [en guide](http://127.0.0.1:4173/FreeAtlas/?guide=lav-et-kort-over-ladestandere-i-danmark&step=2) eller [en sammenligning](http://127.0.0.1:4173/FreeAtlas/?compare=gimp,photopea). Afslut med Ctrl+C. Serveren lytter kun på 127.0.0.1 og viser kun filer fra `dist`. Porten kan vælges med miljøvariablen `PORT`.
+
+Byg en selvstændig offlineudgave med `node tools/standalone.mjs` efter `npm run build`. Åbn derefter `FreeAtlas-2.0.html` i en browser. Eksterne tjenester kræver internet.
 
 Brug `npm run dev` ved ændringer i brugerfladen. Genstart efter ændringer i JSON. Vite er kun beregnet til lokal udvikling. Del aldrig udviklingsserveren eller hele arbejdsmappen.
 

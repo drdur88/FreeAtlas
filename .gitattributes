@@ -1,2 +1,3 @@
 * text=auto eol=lf
 resources.csv -text whitespace=cr-at-eol
+research/*.csv -text whitespace=cr-at-eol

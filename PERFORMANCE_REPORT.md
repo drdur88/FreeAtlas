@@ -1,5 +1,7 @@
 # Ydelse på mobil
 
+> Historisk rapport for den tidligere udgave. [Se kontrollen af version 2.0](research/KONTROL.md).
+
 **Forsiden flytter sig nu markant mindre under indlæsning.** Den lokale median for layoutforskydning faldt fra 0,909 til 0. Den største indholdskomponent blev synlig 566 ms tidligere. Den første udgivelseskandidat fik 82 af 100. Efter justering af fokusrammen fik en ny lokal serie 97 af 100. Målet var 95.
 
 ## Målinger den 30. december 2026

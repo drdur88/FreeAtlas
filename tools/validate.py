@@ -83,6 +83,22 @@ def check_workflows(workflows, ids):
                     for j, x in enumerate(w["steps"], 1)), w["title"])
 
 
+def check_professions(kits, guides, ids):
+    unique((k["id"] for k in kits), "profession ID")
+    unique((product(k["title"]) for k in kits), "profession")
+    by_id = {g["id"]: g for g in guides}
+    for kit in kits:
+        key = kit["id"]
+        require(re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", key), key)
+        tools = unique(kit["resourceIds"], key + " resource")
+        tasks = unique(kit["guideIds"], key + " guide")
+        require(len(tools) >= 3 and tools <= ids, key + " resources")
+        require(len(tasks) >= 3 and tasks <= by_id.keys(), key + " guides")
+        for task in tasks:
+            require({s["resourceId"] for s in by_id[task]["steps"]} <= tools, key + " / " + task)
+    print(f"Professions OK: {len(kits)}")
+
+
 def check_extras(root, ids):
     extra, audit = read("extras", root), read("audit", root)
     require(set(extra) == {"rights", "tips", "municipalities", "tags", "profiles"}, "Unexpected supplement data")
@@ -138,11 +154,11 @@ def check_dist(data, publication, root=ROOT):
     require(any(f.endswith(".js") for f in files) and any(f.endswith(".css") for f in files),
             "Missing application assets")
     catalog = read(manifest["index"][:-5], dist)
-    require(set(catalog) == {"entries", "published", "categories", "collections", "guides", "extras", "audit"},
+    require(set(catalog) == {"entries", "published", "professions", "categories", "collections", "guides", "extras", "audit"},
             "Unexpected index content")
     require(catalog["extras"] == read("extras", root) and catalog["audit"] == read("audit", root),
             "Stale supplement")
-    require(catalog["published"] == publication and catalog["guides"] == data["workflows"]
+    require(catalog["professions"] == read("professions", root) and catalog["published"] == publication and catalog["guides"] == data["workflows"]
             and catalog["collections"] == data["collections"]
             and catalog["categories"] == data["categories"]["categories"], "Stale catalog data")
     cards = {r["id"]: r for r in data["resources"]}
@@ -150,7 +166,7 @@ def check_dist(data, publication, root=ROOT):
     require(unique((e["id"] for e in entries), "index ID") == cards.keys(), "Index IDs")
     for e in entries:
         source = cards[e["id"]]
-        require(e["directUrl"] == source["directUrl"] and e["source"] == source["sources"][0],
+        require(e["commercial"] == source["commercial"] and e["directUrl"] == source["directUrl"] and e["source"] == source["sources"][0],
                 e["id"] + " index URLs")
     details = [r for part in manifest["parts"] for r in read(part[:-5], dist)]
     require(len(details) == len(cards) and {r["id"]: r for r in details} == cards, "Detail data")
@@ -159,6 +175,8 @@ def check_dist(data, publication, root=ROOT):
 
 def run(schema=False, release=False, root=ROOT, dist=False):
     data = {n: read(n, root) for n in ("resources", "categories", "collections", "workflows")}
+    if (root / "professions.json").exists() or root == ROOT:
+        data["professions"] = read("professions", root)
     # The private review queue is intentionally absent from a public checkout.
     if (root / "candidates.json").exists():
         data["candidates"] = read("candidates", root)
@@ -188,6 +206,11 @@ def run(schema=False, release=False, root=ROOT, dist=False):
     for r in resources:
         i = r["id"]
         require(set(r) == set(fields), i + " fields")
+        note = r["usage"]
+        require((note["basis"] == "unresolved") == (r["commercial"] is None), i + " commercial evidence")
+        require(len(note["scope"].strip()) >= 12, i + " missing usage scope")
+        url_key(note["source"])
+        date.fromisoformat(note["checkedAt"])
         require(r["access"] and set(r["access"]) <= set("ABCDEF"), i + " access")
         require(("B" in r["access"]) == (r["login"] is True), i + " account")
         require("E" not in r["access"] or r["commercial"] is False, i + " scope")
@@ -207,6 +230,8 @@ def run(schema=False, release=False, root=ROOT, dist=False):
 
     check_collections(data["collections"], {r["id"]: r for r in resources})
     check_workflows(data["workflows"], ids)
+    if "professions" in data:
+        check_professions(data["professions"], data["workflows"], ids)
     if (root / "extras.json").exists() or root == ROOT:
         check_extras(root, ids)
     for candidate in data.get("candidates", []):

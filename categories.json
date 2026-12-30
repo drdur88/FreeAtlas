@@ -123,7 +123,7 @@
         {
           "id": "forskningslitteratur",
           "name": "Forskningslitteratur",
-          "count": 29,
+          "count": 30,
           "keywords": [
             "artikler",
             "journals",
@@ -155,7 +155,7 @@
           ]
         }
       ],
-      "count": 42
+      "count": 43
     },
     {
       "id": "boeger-og-kultur",
@@ -340,7 +340,7 @@
         {
           "id": "oekonomi-og-handel",
           "name": "Økonomi og handel",
-          "count": 32,
+          "count": 36,
           "keywords": [
             "API",
             "verdensøkonomien",
@@ -389,7 +389,7 @@
           ]
         }
       ],
-      "count": 77
+      "count": 81
     },
     {
       "id": "aabne-data",
@@ -422,7 +422,7 @@
         {
           "id": "danske-data",
           "name": "Danske data",
-          "count": 18,
+          "count": 19,
           "keywords": [
             "API",
             "politik",
@@ -454,7 +454,7 @@
           ]
         }
       ],
-      "count": 41
+      "count": 42
     },
     {
       "id": "jorden-og-klimaet",
@@ -489,7 +489,7 @@
         {
           "id": "energi",
           "name": "Energi",
-          "count": 6,
+          "count": 8,
           "keywords": [
             "energi",
             "energy",
@@ -523,7 +523,7 @@
         {
           "id": "kort-og-geodata",
           "name": "Kort og geodata",
-          "count": 10,
+          "count": 11,
           "keywords": [
             "kort",
             "API",
@@ -572,7 +572,7 @@
           ]
         }
       ],
-      "count": 64
+      "count": 67
     },
     {
       "id": "analyse-og-visualisering",
@@ -674,7 +674,7 @@
         {
           "id": "databaser",
           "name": "Databaser",
-          "count": 6,
+          "count": 7,
           "keywords": [
             "database",
             "SQL",
@@ -686,9 +686,81 @@
             "queries",
             "kursus"
           ]
+        },
+        {
+          "id": "r-rensning-og-tabeller",
+          "name": "R · Rensning og tabeller",
+          "count": 40,
+          "keywords": [
+            "R · Rensning og tabeller"
+          ]
+        },
+        {
+          "id": "r-filer-og-datakilder",
+          "name": "R · Filer og datakilder",
+          "count": 33,
+          "keywords": [
+            "R · Filer og datakilder"
+          ]
+        },
+        {
+          "id": "r-visualisering-og-rapporter",
+          "name": "R · Visualisering og rapporter",
+          "count": 62,
+          "keywords": [
+            "R · Visualisering og rapporter"
+          ]
+        },
+        {
+          "id": "r-maskinlring",
+          "name": "R · Maskinlæring",
+          "count": 62,
+          "keywords": [
+            "R · Maskinlæring"
+          ]
+        },
+        {
+          "id": "r-konomi-og-prognoser",
+          "name": "R · Økonomi og prognoser",
+          "count": 47,
+          "keywords": [
+            "R · Økonomi og prognoser"
+          ]
+        },
+        {
+          "id": "r-statistik-og-forsg",
+          "name": "R · Statistik og forsøg",
+          "count": 73,
+          "keywords": [
+            "R · Statistik og forsøg"
+          ]
+        },
+        {
+          "id": "r-klima-og-geodata",
+          "name": "R · Klima og geodata",
+          "count": 39,
+          "keywords": [
+            "R · Klima og geodata"
+          ]
+        },
+        {
+          "id": "r-tekst-og-sprog",
+          "name": "R · Tekst og sprog",
+          "count": 20,
+          "keywords": [
+            "R · Tekst og sprog"
+          ]
+        },
+        {
+          "id": "r-reproducerbar-analyse",
+          "name": "R · Reproducerbar analyse",
+          "count": 43,
+          "keywords": [
+            "R · Reproducerbar analyse"
+          ]
         }
       ],
-      "count": 73
+      "count": 493
     },
     {
       "id": "ai-og-maskinlaering",
@@ -756,7 +828,7 @@
         {
           "id": "sprogteknologi",
           "name": "Sprogteknologi",
-          "count": 10,
+          "count": 11,
           "keywords": [
             "NLP",
             "Python",
@@ -805,7 +877,7 @@
           ]
         }
       ],
-      "count": 48
+      "count": 49
     },
     {
       "id": "kode-og-web",
@@ -822,7 +894,7 @@
         {
           "id": "webudvikling",
           "name": "Webudvikling",
-          "count": 32,
+          "count": 33,
           "keywords": [
             "kode",
             "JavaScript",
@@ -839,7 +911,7 @@
         {
           "id": "udviklervaerktoejer",
           "name": "Udviklerværktøjer",
-          "count": 16,
+          "count": 17,
           "keywords": [
             "kode",
             "Python",
@@ -888,7 +960,7 @@
           ]
         }
       ],
-      "count": 62
+      "count": 64
     },
     {
       "id": "grafik-og-design",
@@ -1070,7 +1142,7 @@
         {
           "id": "projektstyring",
           "name": "Projektstyring",
-          "count": 16,
+          "count": 18,
           "keywords": [
             "opgaver",
             "projekt",
@@ -1138,7 +1210,7 @@
         {
           "id": "karriere-og-ivaerksaetteri",
           "name": "Karriere og iværksætteri",
-          "count": 19,
+          "count": 24,
           "keywords": [
             "job",
             "bogføring",
@@ -1170,7 +1242,7 @@
           ]
         }
       ],
-      "count": 85
+      "count": 92
     },
     {
       "id": "hverdag",
@@ -1178,7 +1250,7 @@
       "keywords": [
         "Forbruger og jura"
       ],
-      "count": 56,
+      "count": 63,
       "subcategories": [
         {
           "id": "hverdag-jura",
@@ -1191,7 +1263,7 @@
         {
           "id": "hverdag-penge",
           "name": "Privatøkonomi",
-          "count": 4,
+          "count": 6,
           "keywords": [
             "Privatøkonomi"
           ]
@@ -1199,7 +1271,7 @@
         {
           "id": "hverdag-rejse",
           "name": "Rejser og transport",
-          "count": 2,
+          "count": 3,
           "keywords": [
             "Rejser og transport"
           ]
@@ -1223,7 +1295,7 @@
         {
           "id": "hverdag-bolig",
           "name": "Bolig og leje",
-          "count": 4,
+          "count": 6,
           "keywords": [
             "Bolig og leje"
           ]
@@ -1263,7 +1335,7 @@
         {
           "id": "hverdag-familie",
           "name": "Familieliv",
-          "count": 3,
+          "count": 5,
           "keywords": [
             "Familieliv"
           ]
@@ -1300,7 +1372,7 @@
       "keywords": [
         "KDE-programmer"
       ],
-      "count": 450,
+      "count": 748,
       "subcategories": [
         {
           "id": "programmer-kde",
@@ -1317,6 +1389,54 @@
           "keywords": [
             "Android · F-Droid"
           ]
+        },
+        {
+          "id": "linux-web",
+          "name": "Linux · Web og kommunikation",
+          "count": 14,
+          "keywords": [
+            "Linux · Web og kommunikation"
+          ]
+        },
+        {
+          "id": "linux-system",
+          "name": "Linux · System og filer",
+          "count": 49,
+          "keywords": [
+            "Linux · System og filer"
+          ]
+        },
+        {
+          "id": "linux-office",
+          "name": "Linux · Dokumenter og planlægning",
+          "count": 81,
+          "keywords": [
+            "Linux · Dokumenter og planlægning"
+          ]
+        },
+        {
+          "id": "linux-grafik",
+          "name": "Linux · Design og 3D",
+          "count": 55,
+          "keywords": [
+            "Linux · Design og 3D"
+          ]
+        },
+        {
+          "id": "linux-medier",
+          "name": "Linux · Lyd og video",
+          "count": 49,
+          "keywords": [
+            "Linux · Lyd og video"
+          ]
+        },
+        {
+          "id": "linux-teknik",
+          "name": "Linux · Udvikling og fagværktøjer",
+          "count": 50,
+          "keywords": [
+            "Linux · Udvikling og fagværktøjer"
+          ]
         }
       ]
     },
@@ -1326,7 +1446,7 @@
       "keywords": [
         "Åbne lærebøger"
       ],
-      "count": 672,
+      "count": 1196,
       "subcategories": [
         {
           "id": "aaben-laering-otl",
@@ -1342,6 +1462,246 @@
           "count": 112,
           "keywords": [
             "Interaktive forsøg"
+          ]
+        },
+        {
+          "id": "mit-datalogi-og-elektroteknik",
+          "name": "MIT · Datalogi og elektroteknik",
+          "count": 25,
+          "keywords": [
+            "MIT · Datalogi og elektroteknik"
+          ]
+        },
+        {
+          "id": "mit-fysik",
+          "name": "MIT · Fysik",
+          "count": 25,
+          "keywords": [
+            "MIT · Fysik"
+          ]
+        },
+        {
+          "id": "mit-kognition-og-psykologi",
+          "name": "MIT · Kognition og psykologi",
+          "count": 25,
+          "keywords": [
+            "MIT · Kognition og psykologi"
+          ]
+        },
+        {
+          "id": "mit-konomi",
+          "name": "MIT · Økonomi",
+          "count": 25,
+          "keywords": [
+            "MIT · Økonomi"
+          ]
+        },
+        {
+          "id": "mit-matematik",
+          "name": "MIT · Matematik",
+          "count": 25,
+          "keywords": [
+            "MIT · Matematik"
+          ]
+        },
+        {
+          "id": "mit-ledelse-og-forretning",
+          "name": "MIT · Ledelse og forretning",
+          "count": 25,
+          "keywords": [
+            "MIT · Ledelse og forretning"
+          ]
+        },
+        {
+          "id": "mit-byggeri-og-milj",
+          "name": "MIT · Byggeri og miljø",
+          "count": 25,
+          "keywords": [
+            "MIT · Byggeri og miljø"
+          ]
+        },
+        {
+          "id": "mit-maskinteknik",
+          "name": "MIT · Maskinteknik",
+          "count": 25,
+          "keywords": [
+            "MIT · Maskinteknik"
+          ]
+        },
+        {
+          "id": "mit-materialer",
+          "name": "MIT · Materialer",
+          "count": 25,
+          "keywords": [
+            "MIT · Materialer"
+          ]
+        },
+        {
+          "id": "mit-geologi-og-klima",
+          "name": "MIT · Geologi og klima",
+          "count": 25,
+          "keywords": [
+            "MIT · Geologi og klima"
+          ]
+        },
+        {
+          "id": "mit-luftfart-og-rumteknik",
+          "name": "MIT · Luftfart og rumteknik",
+          "count": 25,
+          "keywords": [
+            "MIT · Luftfart og rumteknik"
+          ]
+        },
+        {
+          "id": "mit-medier-og-formidling",
+          "name": "MIT · Medier og formidling",
+          "count": 21,
+          "keywords": [
+            "MIT · Medier og formidling"
+          ]
+        },
+        {
+          "id": "mit-musik",
+          "name": "MIT · Musik",
+          "count": 14,
+          "keywords": [
+            "MIT · Musik"
+          ]
+        },
+        {
+          "id": "mit-filosofi-og-sprog",
+          "name": "MIT · Filosofi og sprog",
+          "count": 25,
+          "keywords": [
+            "MIT · Filosofi og sprog"
+          ]
+        },
+        {
+          "id": "mit-arkitektur",
+          "name": "MIT · Arkitektur",
+          "count": 23,
+          "keywords": [
+            "MIT · Arkitektur"
+          ]
+        },
+        {
+          "id": "mit-antropologi",
+          "name": "MIT · Antropologi",
+          "count": 14,
+          "keywords": [
+            "MIT · Antropologi"
+          ]
+        },
+        {
+          "id": "mit-systemdesign",
+          "name": "MIT · Systemdesign",
+          "count": 9,
+          "keywords": [
+            "MIT · Systemdesign"
+          ]
+        },
+        {
+          "id": "mit-data-og-samfund",
+          "name": "MIT · Data og samfund",
+          "count": 4,
+          "keywords": [
+            "MIT · Data og samfund"
+          ]
+        },
+        {
+          "id": "mit-tvrfaglige-studier",
+          "name": "MIT · Tværfaglige studier",
+          "count": 6,
+          "keywords": [
+            "MIT · Tværfaglige studier"
+          ]
+        },
+        {
+          "id": "mit-ingenirprojekter",
+          "name": "MIT · Ingeniørprojekter",
+          "count": 10,
+          "keywords": [
+            "MIT · Ingeniørprojekter"
+          ]
+        },
+        {
+          "id": "mit-statskundskab",
+          "name": "MIT · Statskundskab",
+          "count": 14,
+          "keywords": [
+            "MIT · Statskundskab"
+          ]
+        },
+        {
+          "id": "mit-byudvikling-og-planlgning",
+          "name": "MIT · Byudvikling og planlægning",
+          "count": 25,
+          "keywords": [
+            "MIT · Byudvikling og planlægning"
+          ]
+        },
+        {
+          "id": "mit-litteratur",
+          "name": "MIT · Litteratur",
+          "count": 16,
+          "keywords": [
+            "MIT · Litteratur"
+          ]
+        },
+        {
+          "id": "mit-sprog-og-kultur",
+          "name": "MIT · Sprog og kultur",
+          "count": 22,
+          "keywords": [
+            "MIT · Sprog og kultur"
+          ]
+        },
+        {
+          "id": "mit-teknologi-og-samfund",
+          "name": "MIT · Teknologi og samfund",
+          "count": 11,
+          "keywords": [
+            "MIT · Teknologi og samfund"
+          ]
+        },
+        {
+          "id": "mit-historie",
+          "name": "MIT · Historie",
+          "count": 21,
+          "keywords": [
+            "MIT · Historie"
+          ]
+        },
+        {
+          "id": "mit-medieteknologi",
+          "name": "MIT · Medieteknologi",
+          "count": 6,
+          "keywords": [
+            "MIT · Medieteknologi"
+          ]
+        },
+        {
+          "id": "mit-idrt",
+          "name": "MIT · Idræt",
+          "count": 1,
+          "keywords": [
+            "MIT · Idræt"
+          ]
+        },
+        {
+          "id": "mit-kn-og-samfund",
+          "name": "MIT · Køn og samfund",
+          "count": 2,
+          "keywords": [
+            "MIT · Køn og samfund"
+          ]
+        },
+        {
+          "id": "mit-teater",
+          "name": "MIT · Teater",
+          "count": 5,
+          "keywords": [
+            "MIT · Teater"
           ]
         }
       ]
@@ -1466,7 +1826,7 @@
       "keywords": [
         "Priser og privatøkonomi"
       ],
-      "count": 460,
+      "count": 1543,
       "subcategories": [
         {
           "id": "tal-priser",
@@ -1506,6 +1866,86 @@
           "count": 92,
           "keywords": [
             "Befolkning og samfund"
+          ]
+        },
+        {
+          "id": "datakilde-samfund-og-befolkning",
+          "name": "Samfund og befolkning · kildetabeller",
+          "count": 108,
+          "keywords": [
+            "Samfund og befolkning · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-uddannelse-og-innovation",
+          "name": "Uddannelse og innovation · kildetabeller",
+          "count": 124,
+          "keywords": [
+            "Uddannelse og innovation · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-virksomheder-og-konomi",
+          "name": "Virksomheder og økonomi · kildetabeller",
+          "count": 171,
+          "keywords": [
+            "Virksomheder og økonomi · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-landbrug-og-fdevarer",
+          "name": "Landbrug og fødevarer · kildetabeller",
+          "count": 75,
+          "keywords": [
+            "Landbrug og fødevarer · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-mobilitet-og-rejser",
+          "name": "Mobilitet og rejser · kildetabeller",
+          "count": 129,
+          "keywords": [
+            "Mobilitet og rejser · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-levevilkar-og-sundhed",
+          "name": "Levevilkår og sundhed · kildetabeller",
+          "count": 157,
+          "keywords": [
+            "Levevilkår og sundhed · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-byggeri-og-bolig",
+          "name": "Byggeri og bolig · kildetabeller",
+          "count": 77,
+          "keywords": [
+            "Byggeri og bolig · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-energi-og-forsyning",
+          "name": "Energi og forsyning · kildetabeller",
+          "count": 47,
+          "keywords": [
+            "Energi og forsyning · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-milj-og-arealer",
+          "name": "Miljø og arealer · kildetabeller",
+          "count": 104,
+          "keywords": [
+            "Miljø og arealer · kildetabeller"
+          ]
+        },
+        {
+          "id": "datakilde-job-og-arbejdsvilkar",
+          "name": "Job og arbejdsvilkår · kildetabeller",
+          "count": 91,
+          "keywords": [
+            "Job og arbejdsvilkår · kildetabeller"
           ]
         }
       ]

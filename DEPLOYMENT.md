@@ -44,7 +44,7 @@ node tools/verify-release.mjs http://127.0.0.1:4173/FreeAtlas/
 node tools/visual-qa.mjs after http://127.0.0.1:4173/FreeAtlas/ chromium,firefox,webkit --smoke
 ```
 
-De tre grænser i [verify-release.mjs](tools/verify-release.mjs) er henholdsvis 96 KiB for JavaScript og CSS, 512 KiB for katalogets søgeindeks og 864 KiB samlet for HTML, alle statiske aktiver og søgeindekset. Det er summen af separat gzip-komprimerede filer. Den medregner bl.a. alle skriftsnit, selv om browseren kun bruger nogle af dem. Detaljefiler hentes efter behov. Grænserne beskytter mod store ændringer i størrelsen. Se [ydelsesrapporten](PERFORMANCE_REPORT.md) for indlæsningstider.
+De tre grænser i [verify-release.mjs](tools/verify-release.mjs) er henholdsvis 96 KiB for JavaScript og CSS, 768 KiB for katalogets søgeindeks og 960 KiB samlet for HTML, alle statiske aktiver og søgeindekset. Det er summen af separat gzip-komprimerede filer. Den medregner bl.a. alle skriftsnit, selv om browseren kun bruger nogle af dem. Detaljefiler hentes efter behov. Grænserne beskytter mod store ændringer i størrelsen. Se [ydelsesrapporten](PERFORMANCE_REPORT.md) for indlæsningstider.
 
 ## Efterkontrol og fejlhåndtering
 

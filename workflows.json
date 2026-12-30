@@ -5531,5 +5531,5605 @@
         "action": "Genskab udtrækket fra FAM55N. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
       }
     ]
+  },
+  {
+    "id": "vis-hvad-en-forsinket-godkendelse-koster-i-tid",
+    "title": "Vis hvad en forsinket godkendelse koster i tid",
+    "level": "mellem",
+    "skills": [
+      "Tidsplaner",
+      "afhængigheder"
+    ],
+    "formats": [
+      "GAN",
+      "PDF"
+    ],
+    "outcome": "To tidsplaner med forskel i slutdato og et konkret valg til styregruppen.",
+    "keywords": [
+      "kritisk vej",
+      "forsinkelse",
+      "deadline",
+      "Projektleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "draw-io",
+        "action": "Tegn forløbet fra første udkast til lancering. Markér hvilke opgaver der faktisk kræver godkendelsen."
+      },
+      {
+        "step": 2,
+        "resourceId": "ganttproject",
+        "action": "Læg varigheder og afhængigheder ind. Gem en kopi, og forlæng godkendelsen med fem arbejdsdage i kopien."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Sammenstil slutdatoerne i Writer. Bekræft at uafhængige opgaver står stille, og forklar hvor eventuel tidsreserve blev brugt."
+      }
+    ]
+  },
+  {
+    "id": "afklar-hvem-der-maa-godkende-en-leverance",
+    "title": "Afklar hvem der må godkende en leverance",
+    "level": "begynder",
+    "skills": [
+      "Mødeledelse"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En ansvarsmatrix med navngivne roller og en procedure for fravær.",
+    "keywords": [
+      "RACI",
+      "mandat",
+      "beslutningsret",
+      "Projektleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Skriv tre konkrete beslutninger på en tavle. Lad deltagerne hver især placere ansvarlige roller ud for dem."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Opret en række pr. beslutning i Calc. Skeln mellem udførende, endelig godkender og personer der skal høres."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Beskriv hvordan en hasteændring håndteres ved fravær. Ret rækker med to konkurrerende godkendere, og notér stedfortræderen."
+      }
+    ]
+  },
+  {
+    "id": "fang-aendringer-foer-de-forsvinder-i-referater",
+    "title": "Fang ændringer før de forsvinder i referater",
+    "level": "mellem",
+    "skills": [
+      "Projektstyring"
+    ],
+    "formats": [
+      "EML",
+      "ODS"
+    ],
+    "outcome": "En ændringslog hvor hver beslutning kan spores til et ønske og en opgave.",
+    "keywords": [
+      "change request",
+      "ændringsstyring",
+      "scope",
+      "Projektleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "thunderbird",
+        "action": "Markér fem godkendte projektmails lokalt. Giv hvert ændringsønske en kode og behold mailen som kilde."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Registrér kode, berørt leverance, estimat, beslutning og beslutningsdato. Lad ubesvarede ønsker stå åbne."
+      },
+      {
+        "step": 3,
+        "resourceId": "ganttproject",
+        "action": "Sæt koden på de vedtagne aktiviteter i tidsplanen. Tjek begge veje at alle ændringer er vedtaget, og at ingen vedtagne mangler."
+      }
+    ]
+  },
+  {
+    "id": "find-et-problem-fra-kundernes-egne-udbud",
+    "title": "Find et problem fra kundernes egne udbud",
+    "level": "mellem",
+    "skills": [
+      "Tekstlæsning",
+      "regneark"
+    ],
+    "formats": [
+      "ODS",
+      "ODT"
+    ],
+    "outcome": "En behovsoversigt med kildebelæg for tre tilbagevendende opgaver.",
+    "keywords": [
+      "kundebehov",
+      "offentlige indkøb",
+      "marked",
+      "Forretningsudvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "udbud-dk",
+        "action": "Find fem offentlige udbud i samme branche. Notér køberens opgave med egne ord og gem hver bekendtgørelses id."
+      },
+      {
+        "step": 2,
+        "resourceId": "tenders-electronic-daily",
+        "action": "Slå EU-udbuddene op på bekendtgørelsesnummer. Saml rettelser under samme sag, så genopslag ikke tæller som ny efterspørgsel."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Gruppér opgaverne efter behov og optæl forskellige købere. Udpeg de tre mest udbredte, og vedlæg ét kildelink pr. behov."
+      }
+    ]
+  },
+  {
+    "id": "forbered-en-samtale-med-en-mulig-distributionspartner",
+    "title": "Forbered en samtale med en mulig distributionspartner",
+    "level": "begynder",
+    "skills": [
+      "Forretningsmodeller"
+    ],
+    "formats": [
+      "MD",
+      "PDF"
+    ],
+    "outcome": "Et mødeark med arbejdsdeling og tre spørgsmål om partnerens rolle.",
+    "keywords": [
+      "distributør",
+      "kanaler",
+      "samarbejde",
+      "Forretningsudvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "cvr-virk",
+        "action": "Kontrollér partnerens juridiske enhed og hovedaktivitet. Notér hvor dine forventninger endnu savner belæg."
+      },
+      {
+        "step": 2,
+        "resourceId": "business-model-canvas",
+        "action": "Tegn din egen oversigt over hvem der skaffer kunden, leverer varen og håndterer returvarer med inspiration fra kanal- og partnerfelterne."
+      },
+      {
+        "step": 3,
+        "resourceId": "obsidian",
+        "action": "Formulér ét spørgsmål for hvert led. Læs arket igennem fra partnerens side, og markér løfter der endnu kun er hypoteser."
+      }
+    ]
+  },
+  {
+    "id": "saet-et-stopkriterium-for-en-pilot",
+    "title": "Sæt et stopkriterium for en pilot",
+    "level": "mellem",
+    "skills": [
+      "Forsøgsdesign",
+      "procenter"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En forsøgsplan med kundetype, målepunkt og en aftalt beslutningsdato.",
+    "keywords": [
+      "pilot",
+      "konvertering",
+      "go no-go",
+      "Forretningsudvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Beskriv hvilken adfærd der ville modsige idéen om en ny bestillingskanal. Vælg eksempelvis genbestilling inden 30 dage."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Angiv antal fuldt observerede kunder i nævneren og genbestillere i tælleren. Afprøv tærsklen med tal lige over og under."
+      },
+      {
+        "step": 3,
+        "resourceId": "ganttproject",
+        "action": "Planlæg rekruttering, sidste observationsdag og evaluering. Giv også den sidste kunde 30 dage, før resultatet afgøres."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-om-dit-arbejdsnavn-allerede-bruges",
+    "title": "Undersøg om dit arbejdsnavn allerede bruges",
+    "level": "begynder",
+    "skills": [
+      "Informationssøgning"
+    ],
+    "formats": [
+      "ODS"
+    ],
+    "outcome": "En navneliste med fund, datoer og uafklarede sammenfald.",
+    "keywords": [
+      "virksomhedsnavn",
+      "varemærke",
+      "brand",
+      "Iværksætter"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "cvr-virk",
+        "action": "Søg på tre navneforslag med og uden mellemrum. Notér navneligheder og hvilke brancher de optræder i."
+      },
+      {
+        "step": 2,
+        "resourceId": "tmview",
+        "action": "Søg efter lignende stavemåder i de lande og varegrupper du overvejer. Gem numrene på relevante fund."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Saml alle søgevarianter i et ark. Gentag én søgning fra arket og markér manglende fund som uafklarede, aldrig som en rettighedsgodkendelse."
+      }
+    ]
+  },
+  {
+    "id": "test-om-kunder-forstaar-en-ny-service",
+    "title": "Test om kunder forstår en ny service",
+    "level": "begynder",
+    "skills": [
+      "Kundeinterview",
+      "skitser"
+    ],
+    "formats": [
+      "SVG",
+      "ODT"
+    ],
+    "outcome": "To versioner af en servicebeskrivelse med kommentarer fra en læsetest.",
+    "keywords": [
+      "værditilbud",
+      "prototype",
+      "idétest",
+      "Iværksætter"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "business-model-canvas",
+        "action": "Vælg én kundetype og ét problem. Skriv i én linje hvad kunden modtager, og hvornår det er leveret."
+      },
+      {
+        "step": 2,
+        "resourceId": "penpot",
+        "action": "Tegn to simple kort med samme pris og layout, men hver sin formulering af ydelsen. Brug fiktive eksempler."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Vis kun ét kort ad gangen. Skriv testlæsernes egne ord i Writer og sammenlign hvad de forventer med den faktiske leverance."
+      }
+    ]
+  },
+  {
+    "id": "saml-de-aabne-spoergsmaal-foer-virksomhedsstart",
+    "title": "Saml de åbne spørgsmål før virksomhedsstart",
+    "level": "begynder",
+    "skills": [
+      "Planlægning"
+    ],
+    "formats": [
+      "MD",
+      "PDF"
+    ],
+    "outcome": "En privat forberedelsesliste til opstartsmødet med links og ansvar.",
+    "keywords": [
+      "opstart",
+      "Virk",
+      "vejledning",
+      "Iværksætter"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "virksomhedsguiden",
+        "action": "Find startguiden til din aktivitet. Opdel punkterne i forudsætninger, dokumenter og spørgsmål om virksomhedsform."
+      },
+      {
+        "step": 2,
+        "resourceId": "virk-start",
+        "action": "Læs introduktionen til selvbetjeningen uden at indsende noget. Markér de oplysninger du endnu ikke har klar."
+      },
+      {
+        "step": 3,
+        "resourceId": "erhvervshusene",
+        "action": "Find den relevante regionale indgang og se hvilke opstartsemner den dækker."
+      },
+      {
+        "step": 4,
+        "resourceId": "joplin",
+        "action": "Skriv et mødeark med de to vigtigste afklaringer. Kontrollér hvert punkt mod den gemte kilde og fjern eventuelle personnumre."
+      }
+    ]
+  },
+  {
+    "id": "sorter-puljer-efter-hvem-der-kan-soege",
+    "title": "Sortér puljer efter hvem der kan søge",
+    "level": "mellem",
+    "skills": [
+      "Tekstforståelse"
+    ],
+    "formats": [
+      "ODS"
+    ],
+    "outcome": "En liste med begrundede tilvalg og fravalg for en konkret ansøger.",
+    "keywords": [
+      "støttemuligheder",
+      "ansøgerkreds",
+      "funding",
+      "Fundraiser"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "eu-funding-tenders",
+        "action": "Find et åbent opslag inden for projektets emne. Notér ansøgertype, geografisk område og eventuelle krav til partnere."
+      },
+      {
+        "step": 2,
+        "resourceId": "virksomhedsprogrammet",
+        "action": "Undersøg et relevant dansk tilbud og find de udtrykkelige betingelser for deltagelse. Notér hvis der mangler et åbent opslag."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Brug kolonnerne opfyldt, ikke opfyldt og uafklaret for hvert krav. Åbn kilderne igen og kontrollér frist samt tidszone for de tilbageværende muligheder."
+      }
+    ]
+  },
+  {
+    "id": "goer-en-aktivitetsplan-klar-til-en-eu-ansoegning",
+    "title": "Gør en aktivitetsplan klar til en EU-ansøgning",
+    "level": "mellem",
+    "skills": [
+      "Projektplanlægning",
+      "engelsk"
+    ],
+    "formats": [
+      "GAN",
+      "PDF"
+    ],
+    "outcome": "En plan der forbinder arbejdspakker med opslagets forventede resultater.",
+    "keywords": [
+      "work packages",
+      "partnerskab",
+      "ansøgningsfrist",
+      "Fundraiser"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "eu-funding-tenders",
+        "action": "Udvælg ét konkret forventet resultat fra opslaget. Gem versionsdato og henvisning til arbejdsprogrammet."
+      },
+      {
+        "step": 2,
+        "resourceId": "draw-io",
+        "action": "Arbejd baglæns fra resultatet til de leverancer og aktiviteter der skal til. Giv hver leverance en ansvarlig partnerrolle."
+      },
+      {
+        "step": 3,
+        "resourceId": "ganttproject",
+        "action": "Placér aktiviteter og gennemgang i kalenderen. Gå hver pil efter, så ingen godkendelse ligger før den tilhørende leverance."
+      }
+    ]
+  },
+  {
+    "id": "saml-bilag-til-en-lokal-foreningspulje",
+    "title": "Saml bilag til en lokal foreningspulje",
+    "level": "begynder",
+    "skills": [
+      "Filhåndtering"
+    ],
+    "formats": [
+      "PDF",
+      "ODS"
+    ],
+    "outcome": "En nummereret bilagspakke med en tjekliste til bestyrelsen.",
+    "keywords": [
+      "foreningsstøtte",
+      "kommunal pulje",
+      "bilag",
+      "Fundraiser"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "borger-stoette-til-foreninger",
+        "action": "Find kommunens indgang. Åbn den valgte puljes aktuelle opslag og skriv de efterspurgte bilag ned i den angivne rækkefølge."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Lav et indeks med bilagsnummer, filnavn, gyldighed og ansvarlig. Udelad personoplysninger der ikke efterspørges."
+      },
+      {
+        "step": 3,
+        "resourceId": "pdfsam-basic",
+        "action": "Saml lokale PDF-kopier hvis opslaget tillader én fil. Ellers behold dem adskilt og kontrollér første og sidste side i hvert bilag mod indekset."
+      }
+    ]
+  },
+  {
+    "id": "afproev-modtagelsen-til-en-aaben-foreningsdag",
+    "title": "Afprøv modtagelsen til en åben foreningsdag",
+    "level": "begynder",
+    "skills": [
+      "Planlægning"
+    ],
+    "formats": [
+      "SVG",
+      "ODS"
+    ],
+    "outcome": "Et modtagekort med placering af funktioner og en testet køløsning.",
+    "keywords": [
+      "frivillige",
+      "arrangement",
+      "modtagelse",
+      "Foreningskoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "borger-lokaler-og-baner-for-foreninger-og-borgere",
+        "action": "Find lokalets beskrivelse og afklar hvilke rum I faktisk råder over."
+      },
+      {
+        "step": 2,
+        "resourceId": "excalidraw",
+        "action": "Tegn velkomst, tilmelding og vej til første aktivitet. Gennemspil både en tilmeldt gæst og en uanmeldt gruppe."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Registrér ventetid for fem prøveankomster. Flyt en funktion, gentag med samme rækkefølge og notér den længste ventetid før og efter."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-overdragelse-til-en-ny-frivillig-tovholder",
+    "title": "Lav en overdragelse til en ny frivillig tovholder",
+    "level": "begynder",
+    "skills": [
+      "Dokumentation"
+    ],
+    "formats": [
+      "MD",
+      "PDF"
+    ],
+    "outcome": "En kort mappeguide med årshjul og stedfortræder.",
+    "keywords": [
+      "årshjul",
+      "overdragelse",
+      "frivillig",
+      "Foreningskoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "thunderbird",
+        "action": "Gennemgå sidste års arrangementsmails lokalt. Notér gentagne aftaler og frister uden at kopiere deltagernes navne."
+      },
+      {
+        "step": 2,
+        "resourceId": "joplin",
+        "action": "Skriv en side pr. måned med opgaver, rolle og sti til den skabelon der skal bruges."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Saml de næste tre opgaver på en forside. Lad en afløser finde den rigtige skabelon uden mundtlig hjælp, og ret stier der gav tvivl."
+      }
+    ]
+  },
+  {
+    "id": "maal-om-nye-deltagere-kommer-igen",
+    "title": "Mål om nye deltagere kommer igen",
+    "level": "mellem",
+    "skills": [
+      "Regneark",
+      "procenter"
+    ],
+    "formats": [
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "En fastholdelsesfigur for tre årgange med samme opfølgningsperiode.",
+    "keywords": [
+      "medlemmer",
+      "deltagelse",
+      "fastholdelse",
+      "Foreningskoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Brug et lokalt udtræk med tilfældige deltagerkoder og mødedatoer. Find første fremmøde og et eventuelt nyt fremmøde inden 60 dage."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Undersøg om navnevarianter på aktiviteter deler samme hold. Ret kun dokumenterede dubletter, og eksportér de rensede rækker."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Beregn andele på ny og udelad deltagere uden 60 dages observation. Sammenhold stikprøver med fremmødelisten."
+      },
+      {
+        "step": 4,
+        "resourceId": "rawgraphs",
+        "action": "Indlæs kun summer på årgangsniveau. Vis andelene på samme skala og tilføj gruppestørrelsen ved hver søjle."
+      }
+    ]
+  },
+  {
+    "id": "byg-en-kundegennemgang-for-en-kosmetikkaede",
+    "title": "Byg en kundegennemgang for en kosmetikkæde",
+    "level": "mellem",
+    "skills": [
+      "Regneark",
+      "detailhandel"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En mødeside med afsætning, slutlager og to spørgsmål til kædens indkøber.",
+    "keywords": [
+      "L’Oréal",
+      "kundemøde",
+      "sell-in",
+      "sell-out",
+      "Key Account Manager"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "hubspot-free-crm",
+        "action": "Opret en fiktiv kæde i et testmiljø, og notér sortiment, periode og den beslutning indkøberen skal tage."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Lav et prøveark med startlager, leverede enheder, butikssalg og slutlager pr. varenummer. Undersøg forskelle fra startlager plus leverancer minus salg, fx returvarer."
+      },
+      {
+        "step": 3,
+        "resourceId": "marp",
+        "action": "Fremhæv én vare med voksende lager og én med faldende lager. Angiv at tallene er simulerede, og kontrollér at salg og leverancer har forskellige etiketter."
+      }
+    ]
+  },
+  {
+    "id": "vurder-en-hyldekampagne-paa-sammenlignelige-butikker",
+    "title": "Vurdér en hyldekampagne på sammenlignelige butikker",
+    "level": "mellem",
+    "skills": [
+      "Procentregning",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "En pilotvurdering med salg pr. åben butiksdag og et forbehold om andre kampagner.",
+    "keywords": [
+      "L’Oréal",
+      "kampagne",
+      "beauty",
+      "kædesalg",
+      "Key Account Manager"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openrefine",
+        "action": "Rens fiktive ugetal fra pilot- og sammenligningsbutikker. Bevar butikskoder som tekst og adskil lukkedage fra nul salg."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Del solgte enheder med åbne butiksdage i hver gruppe før og under kampagnen. Træk sammenligningsgruppens ændring fra pilotgruppens i samme enhed."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Plot de fire gennemsnit med tydelig periode. Gentag beregningen uden uger med udsolgte varer, og beskriv hvor følsomt resultatet er."
+      }
+    ]
+  },
+  {
+    "id": "forbered-en-lancering-med-en-detailkunde",
+    "title": "Forbered en lancering med en detailkunde",
+    "level": "begynder",
+    "skills": [
+      "Kundearbejde",
+      "kalender"
+    ],
+    "formats": [
+      "PDF",
+      "ICS"
+    ],
+    "outcome": "En fælles milepælsplan for en fiktiv produktlancering med ansvar på begge sider.",
+    "keywords": [
+      "L’Oréal",
+      "produktlancering",
+      "salgsplan",
+      "disponering",
+      "Key Account Manager"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "draw-io",
+        "action": "Tegn forløbet fra kædens sortimentsbeslutning til lancering i butik. Markér hvem der godkender varedata, billeder og hyldeplacering."
+      },
+      {
+        "step": 2,
+        "resourceId": "ganttproject",
+        "action": "Læg indleveringsfrister og levering ind med lanceringen som slutmål. Test konsekvensen af at kæden udsætter billedgodkendelsen tre dage."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Lav et lokalt kalenderudkast med kundens og leverandørens frister. Kontrollér datoerne mod planen, og eksportér kalenderen uden at sende indkaldelser."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-tre-konkurrenters-annoncebudskaber",
+    "title": "Sammenlign tre konkurrenters annoncebudskaber",
+    "level": "begynder",
+    "skills": [
+      "Kategorisering"
+    ],
+    "formats": [
+      "ODS"
+    ],
+    "outcome": "En dateret budskabsmatrix med kildehenvisninger til annoncerne.",
+    "keywords": [
+      "konkurrenter",
+      "annoncer",
+      "positionering",
+      "Markedsanalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "meta-ad-library",
+        "action": "Søg efter tre mærker i samme land. Registrér fem synlige annoncer pr. mærke hvis muligt, med dato, annonce-id og budskab i egne ord."
+      },
+      {
+        "step": 2,
+        "resourceId": "google-ads-transparency",
+        "action": "Find de samme annoncører på Google og notér hvordan tilbud, argument og opfordring varierer mellem kanalerne."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Opdel budskaberne i pris, brugssituation og produktfordel. Lad en kollega klassificere et udsnit, og ret uklare kategorier før optælling."
+      }
+    ]
+  },
+  {
+    "id": "skeln-saesonudsving-fra-voksende-soegeinteresse",
+    "title": "Skeln sæsonudsving fra voksende søgeinteresse",
+    "level": "mellem",
+    "skills": [
+      "Tidsserier",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "En månedsfigur med sammenlignelige søgeindeks og en note om usikkerhed.",
+    "keywords": [
+      "Google Trends",
+      "sæson",
+      "efterspørgsel",
+      "Markedsanalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "google-trends",
+        "action": "Hent to beslægtede søgeord i samme forespørgsel for Danmark over flere hele år. Gem valgt kategori og søgetype."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn månedsmidler, og sammenlign januar med januar frem for med december. Udelad uafsluttede måneder og markér lave datamængder."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Vis begge serier med fælles skala. Bekræft at aksetitlen siger relativ søgeinteresse, og undlad at kalde forskellen markedsandel."
+      }
+    ]
+  },
+  {
+    "id": "byg-et-register-over-nye-konkurrentobservationer",
+    "title": "Byg et register over nye konkurrentobservationer",
+    "level": "mellem",
+    "skills": [
+      "Informationssøgning"
+    ],
+    "formats": [
+      "ODS",
+      "MD"
+    ],
+    "outcome": "Et ugentligt ændringsnotat med fund, tidligere status og opfølgningsdato.",
+    "keywords": [
+      "overvågning",
+      "konkurrentanalyse",
+      "varemærker",
+      "Markedsanalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "cvr-virk",
+        "action": "Notér virksomhedernes registrerede navne og id’er. Hold produktnavne, datterselskaber og juridiske enheder hver for sig."
+      },
+      {
+        "step": 2,
+        "resourceId": "tmview",
+        "action": "Søg på de udvalgte produktnavne og gem dato, status og registreringsnummer for relevante mærker."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Gentag opslaget ugen efter og vis kun ændringer med kilde til begge datoer. Markér nye registreringer som signaler, ikke bevis for lancering."
+      }
+    ]
+  },
+  {
+    "id": "tegn-en-vareplacering-til-naeste-sortimentsskift",
+    "title": "Tegn en vareplacering til næste sortimentsskift",
+    "level": "begynder",
+    "skills": [
+      "Måltagning"
+    ],
+    "formats": [
+      "SVG",
+      "PDF"
+    ],
+    "outcome": "En målfast hyldeskitse med plads pr. variant og overskydende bredde.",
+    "keywords": [
+      "planogram",
+      "hylde",
+      "sortiment",
+      "Butikschef"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Notér brugbar hyldebredde og hver emballages frontmål i millimeter. Gang frontbredden med antal synlige pakker."
+      },
+      {
+        "step": 2,
+        "resourceId": "librecad",
+        "action": "Tegn hylden i samme enhed, placér et rektangel pr. pakke og mål det resterende mellemrum."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Sæt varenavne og variantkoder på en kopi. Kontrollér én hel hylde mod de opmålte pakker, før skitsen deles."
+      }
+    ]
+  },
+  {
+    "id": "fang-varer-der-mangler-paa-hylden-trods-lagerbeholdning",
+    "title": "Fang varer der mangler på hylden trods lagerbeholdning",
+    "level": "begynder",
+    "skills": [
+      "Lageropslag"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En afvigelsesliste sorteret efter gentagne tomme hylder.",
+    "keywords": [
+      "udsolgt",
+      "hyldetjek",
+      "lagertal",
+      "Butikschef"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "odoo-community",
+        "action": "Hent et lokalt prøveudtræk fra lagerdelen i Community med varenummer, placering og fysisk beholdning på et fast tidspunkt."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sammenhold med en hyldeoptælling fra samme tidspunkt. Skeln mellem varer på baglager, manglende varer og varer reserveret til afhentning."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Beskriv de tre hyppigste afvigelser med dato. Gentag optællingen efter opfyldning, og luk kun de afvigelser der er væk."
+      }
+    ]
+  },
+  {
+    "id": "find-tidspunkter-med-pres-paa-kassen",
+    "title": "Find tidspunkter med pres på kassen",
+    "level": "mellem",
+    "skills": [
+      "Tællinger",
+      "procenter"
+    ],
+    "formats": [
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "Et tidskort over travle intervaller med observationstid pr. kasse.",
+    "keywords": [
+      "kassekø",
+      "daglig drift",
+      "kundetrafik",
+      "Butikschef"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Tegn et enkelt tælleskema over åbne kasser og kunder i kø. Vælg faste intervaller og en fælles definition af køens begyndelse."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Registrér kun antal, tidspunkt og åbne kasser. Beregn ventende pr. åben kasse og markér perioder helt uden åbne kasser separat."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Vis værdierne efter tidspunkt og ugedag. Tjek den højeste celle mod endnu en tilsvarende dag, før du kalder den et mønster."
+      }
+    ]
+  },
+  {
+    "id": "find-fastlaaste-salgsmuligheder",
+    "title": "Find fastlåste salgsmuligheder",
+    "level": "begynder",
+    "skills": [
+      "CRM",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En prioriteret opfølgningsliste med sidste kundesvar og konkret næste skridt.",
+    "keywords": [
+      "pipeline",
+      "salgsmuligheder",
+      "opfølgning",
+      "Salgschef"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "hubspot-free-crm",
+        "action": "Brug et prøveudtræk af åbne handler med fase, sidste kundesvar og aftalt opfølgning. Skeln mellem intern aktivitet og kontakt med køberen."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn dage siden svar på en fast skæringsdato. Vis handler med overskredet opfølgning og egne rækker for manglende datoer."
+      },
+      {
+        "step": 3,
+        "resourceId": "super-productivity",
+        "action": "Opret en lokal opgave for hver af de fem mest presserende sager. Kontrollér den bagvedliggende aftale, før en sag markeres som forsinket."
+      }
+    ]
+  },
+  {
+    "id": "maal-hvor-salgssamtaler-falder-fra",
+    "title": "Mål hvor salgssamtaler falder fra",
+    "level": "mellem",
+    "skills": [
+      "Regneark",
+      "gruppering"
+    ],
+    "formats": [
+      "CSV",
+      "SVG"
+    ],
+    "outcome": "En figur over overgange fra første samtale til aftale i en afsluttet periode.",
+    "keywords": [
+      "konvertering",
+      "CRM",
+      "salgstragt",
+      "Salgschef"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openrefine",
+        "action": "Rens en lokal testlog med ét id pr. salg og tidsstemplede faser. Find gentagne faser efter genåbning."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Tæl unikke sager der når hver fase inden for samme observationsvindue. Udregn andel af forrige fase og undersøg oversprungne trin separat."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Vis antal og andel for hvert trin. Følg en afsluttet, en tabt og en genåbnet sag gennem alle optællinger."
+      }
+    ]
+  },
+  {
+    "id": "goer-et-salgsmoede-til-en-traeningsoevelse",
+    "title": "Gør et salgsmøde til en træningsøvelse",
+    "level": "begynder",
+    "skills": [
+      "Facilitering"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "En rollespilsøvelse med køberkort, sælgerkort og observationspunkter.",
+    "keywords": [
+      "coaching",
+      "salgstræning",
+      "behovsafdækning",
+      "Salgschef"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "hubspot-academy",
+        "action": "Vælg en lektion om behovsafdækning. Omsæt princippet til et konkret spørgsmål om køberens nuværende arbejdsgang."
+      },
+      {
+        "step": 2,
+        "resourceId": "joplin",
+        "action": "Skriv et opdigtet kundescenarie, hvor leveringstid er vigtigere end rabat. Gem oplysningerne i to separate roller."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Lav et observationsark med plads til ordrette spørgsmål og kundens svar. Byt roller, og tjek om sælgeren fik køberens prioritet frem uden at kende kortet."
+      }
+    ]
+  },
+  {
+    "id": "udvaelg-to-markeder-til-naermere-undersoegelse",
+    "title": "Udvælg to markeder til nærmere undersøgelse",
+    "level": "mellem",
+    "skills": [
+      "Handelsstatistik",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En sammenligning af tre landes import med samme varekode og måleenhed.",
+    "keywords": [
+      "HS-kode",
+      "import",
+      "eksport",
+      "markedspotentiale",
+      "Eksportkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "oec",
+        "action": "Find produktgruppen for din vare. Notér HS-version, cifre i koden og to produkter der falder udenfor."
+      },
+      {
+        "step": 2,
+        "resourceId": "eurostat",
+        "action": "Åbn DS-045409. Vælg tre EU-lande som indberettere og verden som handelspartner. Hent import i euro for samme HS-kode og tre fælles år. Gem Eurostat og tabelkoden som kilde."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Beregn ændring for hvert land og udpeg to til opfølgning. Kontrollér om manglende år eller en ændret kode forklarer store udsving."
+      }
+    ]
+  },
+  {
+    "id": "kontroller-en-handelstabel-mod-modpartens-tal",
+    "title": "Kontrollér en handelstabel mod modpartens tal",
+    "level": "mellem",
+    "skills": [
+      "Statistik",
+      "valutaenheder"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En afstemning af to rapporterede handelsstrømme med mulige forklaringer på forskellen.",
+    "keywords": [
+      "spejlstatistik",
+      "eksportdata",
+      "handelsstrømme",
+      "Eksportkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "eurostat",
+        "action": "Hent fra Eurostat DS-045409 dansk eksport til Sverige og svensk import fra Danmark i euro for samme år og HS-kode. Gem kilden og læs metadata om værdiansættelse og registreringstidspunkt."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Importér CSV-filen med varekoder som tekst. Filtrér på land, partner og handelsretning, og behold én eksport- og én importrække uden subtotaler."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Beregn forskel i beløb og relativt til eksporten når den er positiv. Angiv mulige forklaringer som hypoteser og tjek om fortegnet er korrekt."
+      }
+    ]
+  },
+  {
+    "id": "skriv-et-entydigt-produktark-til-en-engelsk-forhandler",
+    "title": "Skriv et entydigt produktark til en engelsk forhandler",
+    "level": "begynder",
+    "skills": [
+      "Engelsk",
+      "produktdata"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "Et engelsk datablad med enheder, pakningsstørrelse og ordliste.",
+    "keywords": [
+      "produktblad",
+      "B2B",
+      "engelsk",
+      "Eksportkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "cambridge-dictionary",
+        "action": "Kontrollér forskellen mellem en salgsenhed, en pakke og en transportkasse i engelske brugseksempler."
+      },
+      {
+        "step": 2,
+        "resourceId": "linguee",
+        "action": "Sammenhold to oversættelser af et fagspecifikt ord i kontekst. Notér den betydning som passer til dit produkt uden at kopiere kildeteksten."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Angiv mål med enhed, antal pr. pakke og pakker pr. kasse. Lad en kollega beregne antal varer i to kasser alene ud fra PDF’en."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-vindressourcen-paa-tre-mulige-lokaliteter",
+    "title": "Sammenlign vindressourcen på tre mulige lokaliteter",
+    "level": "mellem",
+    "skills": [
+      "Kortlæsning",
+      "regneark"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et screeningsark med tre kortpunkter, middelvind og kildens begrænsninger.",
+    "keywords": [
+      "HOFOR",
+      "Global Wind Atlas",
+      "landvind",
+      "vindhastighed",
+      "Projektudvikler inden for vind og sol"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "qgis",
+        "action": "Vælg tre illustrative punkter i samme region. Gem dem som A, B og C med bredde- og længdegrad i WGS84."
+      },
+      {
+        "step": 2,
+        "resourceId": "global-wind-atlas",
+        "action": "Aflæs middelvind i samme højde, fx 100 meter, for hvert sted og et nærliggende punkt. Notér modelversion og kreditér DTU og datakilderne som angivet."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Vis værdier i m/s og spændet mellem nabopunkter. Gentag for en anden højde og se om rækkefølgen skifter. Beskriv forskellen uden at omregne middelvind til årsproduktion."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-om-to-solorienteringer-aendrer-saesonprofilen",
+    "title": "Undersøg om to solorienteringer ændrer sæsonprofilen",
+    "level": "mellem",
+    "skills": [
+      "Energienheder",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "En figur over månedsproduktion for to tænkte anlæg med samme installerede effekt.",
+    "keywords": [
+      "PVGIS",
+      "HOFOR",
+      "solenergi",
+      "kWh pr. kWp",
+      "Projektudvikler inden for vind og sol"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pvgis",
+        "action": "Brug samme placering og vælg nettilsluttet solanlæg. Beregn to orienteringer med 1 kWp, samme hældning, tabsprocent og strålingsdatabase. Gem begge månedsudtræk."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Saml månedlig energi i kWh efter månedsnummer. Del vintermånedernes sum med hele årets produktion og tjek årssummen mod PVGIS inden for afrunding."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Vis profilerne med ens y-akse og angiv orienteringerne. Skriv at der er tale om modellerede gennemsnit uden lokal kontrol af skygge eller netkapacitet."
+      }
+    ]
+  },
+  {
+    "id": "saml-aabne-planforhold-til-et-moede-om-et-energiprojekt",
+    "title": "Saml åbne planforhold til et møde om et energiprojekt",
+    "level": "mellem",
+    "skills": [
+      "GIS",
+      "planlæsning"
+    ],
+    "formats": [
+      "GPKG",
+      "PDF"
+    ],
+    "outcome": "Et oversigtskort og en afklaringsliste med kilde, dato og rolle pr. spørgsmål.",
+    "keywords": [
+      "HOFOR",
+      "lokalplaner",
+      "arealinteresser",
+      "solpark",
+      "Projektudvikler inden for vind og sol"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "plandata-visplaner",
+        "action": "Find planerne for en tænkt projektflade og notér plannummer, status og link. Hold forslag adskilt fra vedtagne planer."
+      },
+      {
+        "step": 2,
+        "resourceId": "danmarks-arealinformation",
+        "action": "Vis samme afgrænsning med relevante natur- og areallag. Notér dataejer, seneste opdatering og hvad et overlap faktisk viser."
+      },
+      {
+        "step": 3,
+        "resourceId": "qgis",
+        "action": "Markér undersøgelsesfladen og de spørgsmål et overlap rejser. Kontrollér placeringen mod et kendt kortpunkt og angiv rettigheder til hvert vist lag."
+      },
+      {
+        "step": 4,
+        "resourceId": "joplin",
+        "action": "Skriv et spørgsmål til kommunen, ét til netvirksomheden og ét til projektgruppen. Markér alle uafklarede forhold tydeligt på mødearket."
+      }
+    ]
+  },
+  {
+    "id": "kontroller-en-elmaaleserie-ved-skift-til-sommertid",
+    "title": "Kontrollér en elmåleserie ved skift til sommertid",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "tidszoner"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB"
+    ],
+    "outcome": "En fejlliste skelnet efter manglende måling, dublet og lovligt tidsskift.",
+    "keywords": [
+      "UTC",
+      "sommertid",
+      "vintertid",
+      "timeværdier",
+      "Energianalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "energi-data-service",
+        "action": "Find en serie med både UTC og dansk tid, og hent ugerne omkring årets to tidsskift. Notér måleinterval og område."
+      },
+      {
+        "step": 2,
+        "resourceId": "pandas",
+        "action": "Sortér ét område i UTC, opbyg en forventet tidsakse i den angivne frekvens og find manglende og gentagne tidsstempler."
+      },
+      {
+        "step": 3,
+        "resourceId": "jupyterlab",
+        "action": "Konvertér indekset til Europe/Copenhagen. Vis hvorfor samme lokale klokkeslæt kan optræde to gange, og tjek at totalen er uændret af konverteringen."
+      }
+    ]
+  },
+  {
+    "id": "beskriv-forskellen-mellem-to-elomraaders-produktionsprofil",
+    "title": "Beskriv forskellen mellem to elområders produktionsprofil",
+    "level": "mellem",
+    "skills": [
+      "Enheder",
+      "pivottabeller"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "To døgnprofiler med produktion pr. tidsinterval og antal observerede døgn.",
+    "keywords": [
+      "DK1",
+      "DK2",
+      "elproduktion",
+      "gennemsnitsdøgn",
+      "Energianalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "energi-data-service",
+        "action": "Vælg én produktionsform i DK1 og DK2 i samme måned. Hent et datasæt med energi pr. interval, og gem enheden fra beskrivelsen."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Summér til timer før du beregner gennemsnittet pr. klokkeslæt. Behold kun datoer med fuld dækning i begge områder og notér antal udeladte døgn."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Vis områderne på samme skala. Kontrollér at summen af timegennemsnittene svarer til gennemsnittet af de medtagne hele døgn."
+      }
+    ]
+  },
+  {
+    "id": "sammenhold-varmeforbrug-med-udetemperatur",
+    "title": "Sammenhold varmeforbrug med udetemperatur",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "gruppering"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB",
+      "PNG"
+    ],
+    "outcome": "Et punktdiagram med tidsmæssigt matchede døgn og en liste over frasorterede dage.",
+    "keywords": [
+      "temperatur",
+      "graddage",
+      "varmedata",
+      "vejrfølsomhed",
+      "Energianalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dmi-frie-data",
+        "action": "Find en målestation nær en eksempelbygning og hent temperaturer for den periode dit anonymiserede døgnudtræk dækker. Læs enhed og kvalitetsmarkeringer."
+      },
+      {
+        "step": 2,
+        "resourceId": "pandas",
+        "action": "Beregn døgnmiddel for dage med tilstrækkelig dækning, og forbind med målt varmeforbrug efter lokal dato. Gem datoer der falder udenfor sammenkoblingen."
+      },
+      {
+        "step": 3,
+        "resourceId": "seaborn",
+        "action": "Plot temperatur mod kWh med hverdag og weekend som særskilte grupper. Undersøg to afvigende døgn og beskriv hvad andre forhold end vejret kan forklare."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-to-udgaver-af-en-skrivebordsindsats",
+    "title": "Sammenlign to udgaver af en skrivebordsindsats",
+    "level": "mellem",
+    "skills": [
+      "Parametrisk CAD",
+      "måltagning"
+    ],
+    "formats": [
+      "FCStd",
+      "STEP",
+      "PDF"
+    ],
+    "outcome": "En måltegning og en ændringsoversigt til to bredder af samme indsats.",
+    "keywords": [
+      "CAD",
+      "parameter",
+      "designændring",
+      "Ingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "freecad",
+        "action": "Tegn en enkel bakke med navngivne mål for bredde, dybde og kant. Gem en smallere variant, hvor kun bredden ændres."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn den frie indvendige bredde som ydermål minus begge kanttykkelser. Sammenhold forventningen med målene i begge modeller."
+      },
+      {
+        "step": 3,
+        "resourceId": "solvespace",
+        "action": "Åbn eksporterede STEP-kopier og kontrollér ydre mål og frirum. Markér eventuelle forskelle på en måltegning fra FreeCAD."
+      }
+    ]
+  },
+  {
+    "id": "afstem-en-stykliste-med-en-tegning",
+    "title": "Afstem en stykliste med en tegning",
+    "level": "mellem",
+    "skills": [
+      "Tekniske tegninger",
+      "regneark"
+    ],
+    "formats": [
+      "DXF",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En stykliste med entydige positionsnumre og markering af manglende dele.",
+    "keywords": [
+      "BOM",
+      "stykliste",
+      "revision",
+      "Ingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "librecad",
+        "action": "Sæt positionsnumre på alle dele i en øvelsestegning af et borddisplay. Genbrug samme nummer ved identiske dele og angiv revision."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Opret én række pr. del med navn, antal og tegningsrevision. Summér gentagne positioner fra udtrækket."
+      },
+      {
+        "step": 3,
+        "resourceId": "kde-okular",
+        "action": "Gennemgå den eksporterede PDF ved at afkrydse hver synlig position. Tjek også den modsatte vej om alle rækker findes på tegningen."
+      }
+    ]
+  },
+  {
+    "id": "test-en-dimensionsformel-mod-kendte-graensetilfaelde",
+    "title": "Test en dimensionsformel mod kendte grænsetilfælde",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "enhedsregning"
+    ],
+    "formats": [
+      "PY",
+      "CSV"
+    ],
+    "outcome": "En lille testsamling for rumfangsberegning med dokumenterede inputenheder.",
+    "keywords": [
+      "teknisk beregning",
+      "enhedstest",
+      "volumen",
+      "Ingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "sympy",
+        "action": "Udled formlen for volumen af en åben rektangulær kasse med ens væg- og bundtykkelse. Definér tilladte ydre mål i millimeter."
+      },
+      {
+        "step": 2,
+        "resourceId": "python",
+        "action": "Implementér formlen med afvisning af umulige indre mål. Returnér kubikmillimeter og liter i adskilte felter."
+      },
+      {
+        "step": 3,
+        "resourceId": "pytest",
+        "action": "Test et kendt indvendigt mål på 100 mm i alle retninger, et tilfælde med nul vægtykkelse og en for stor tykkelse. Bekræft at det første giver én liter."
+      }
+    ]
+  },
+  {
+    "id": "find-arealer-der-taelles-to-gange-i-et-distriktskort",
+    "title": "Find arealer der tælles to gange i et distriktskort",
+    "level": "avanceret",
+    "skills": [
+      "GIS",
+      "Python"
+    ],
+    "formats": [
+      "GPKG",
+      "CSV"
+    ],
+    "outcome": "Et fejllag med overlappende distriktspar og et summeret overlap i m².",
+    "keywords": [
+      "polygoner",
+      "overlap",
+      "geometri",
+      "GIS-specialist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "qgis",
+        "action": "Åbn et lokalt øvelseslag i et projiceret koordinatsystem med meter. Gem en kopi med stabile distrikts-id’er og markér ugyldige geometrier."
+      },
+      {
+        "step": 2,
+        "resourceId": "geopandas",
+        "action": "Beregn skæringer mellem gyldige distrikter med forskellige id’er. Behold kun én rækkefølge pr. par og filtrér berøringer uden areal fra."
+      },
+      {
+        "step": 3,
+        "resourceId": "shapely",
+        "action": "Foren alle overlapflader før du måler samlet areal. Kontrollér med tre overlappende testfirkanter at fællesområdet kun tælles én gang."
+      }
+    ]
+  },
+  {
+    "id": "dokumenter-daekningen-af-offentlige-drikkefontaener",
+    "title": "Dokumentér dækningen af offentlige drikkefontæner",
+    "level": "mellem",
+    "skills": [
+      "Kort",
+      "stikprøvekontrol"
+    ],
+    "formats": [
+      "GeoJSON",
+      "GPKG",
+      "PDF"
+    ],
+    "outcome": "Et kort med kendte lokaliteter og en opgørelse af usikre sammenfald.",
+    "keywords": [
+      "OpenStreetMap",
+      "drikkevand",
+      "datadækning",
+      "GIS-specialist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "open-data-dk",
+        "action": "Find et kommunalt datasæt med drikkeposter. Gem afgrænsning, opdateringsdato og licens, eller afgræns opgaven til en kommune der udgiver et egnet lag."
+      },
+      {
+        "step": 2,
+        "resourceId": "overpass-turbo",
+        "action": "Zoom til samme område og brug guiden med amenity=drinking_water. Eksportér de synlige poster til GeoJSON."
+      },
+      {
+        "step": 3,
+        "resourceId": "qgis",
+        "action": "Find nærmeste nabo i det andet lag og gennemgå fem tvivlstilfælde manuelt. Vis kilderne separat med kreditering og kald manglende match for uafklarede."
+      }
+    ]
+  },
+  {
+    "id": "opdag-om-bredde-og-laengdegrad-er-byttet-om",
+    "title": "Opdag om bredde og længdegrad er byttet om",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "koordinatsystemer"
+    ],
+    "formats": [
+      "CSV",
+      "GeoJSON",
+      "PY"
+    ],
+    "outcome": "Et importtjek med et kendt referencepunkt og særskilt afvisningsfil.",
+    "keywords": [
+      "koordinatfejl",
+      "CRS",
+      "EPSG",
+      "GIS-specialist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openstreetmap",
+        "action": "Aflæs et offentligt torvs koordinater og notér rækkefølgen. Gem et korrekt prøveresultat sammen med en kopi hvor felterne er byttet."
+      },
+      {
+        "step": 2,
+        "resourceId": "pyproj",
+        "action": "Konvertér fra WGS84 til et lokalt metersystem med eksplicit x-y-rækkefølge. Sammenhold resultatet med områdets forventede udstrækning."
+      },
+      {
+        "step": 3,
+        "resourceId": "qgis",
+        "action": "Vis godkendte punkter over et kendt lag og kig efter forskydning. Bekræft at den ombyttede prøve lander i afvisningsfilen frem for at blive rettet i stilhed."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-tre-rejser-til-samme-moedetid",
+    "title": "Sammenlign tre rejser til samme mødetid",
+    "level": "begynder",
+    "skills": [
+      "Rejseplanlægning"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et rejseark med ankomstmargin, gangtid og skift fra tre udgangspunkter.",
+    "keywords": [
+      "Rejseplanen",
+      "pendling",
+      "ankomsttid",
+      "Trafikplanlægger"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "rejseplanen",
+        "action": "Vælg den samme hverdag og ankomst kl. 8.45 ved et rådhus. Find to muligheder fra hvert af tre offentlige udgangspunkter."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Opdel tiderne i gang, kørsel og ventetid. Beregn margin til mødestart kl. 9 og tjek om delene summer til hele rejsen."
+      },
+      {
+        "step": 3,
+        "resourceId": "openstreetmap",
+        "action": "Gennemse den sidste gangstrækning ved destinationen. Notér ukendte passager og hold planlagte tider adskilt fra faktisk punktlighed."
+      }
+    ]
+  },
+  {
+    "id": "vis-hvilke-adresser-der-ligger-naer-et-stoppested-i-luftlinje",
+    "title": "Vis hvilke adresser der ligger nær et stoppested i luftlinje",
+    "level": "mellem",
+    "skills": [
+      "GIS",
+      "afstandsmåling"
+    ],
+    "formats": [
+      "GPKG",
+      "PDF"
+    ],
+    "outcome": "Et nærhedskort med 400 meters radius og tre forklaringer på mulig overvurdering.",
+    "keywords": [
+      "bus",
+      "opland",
+      "tilgængelighed",
+      "Trafikplanlægger"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "rejseplanen",
+        "action": "Vælg ét betjent stoppested og bekræft stoppestedets navn og retning på undersøgelsesdagen."
+      },
+      {
+        "step": 2,
+        "resourceId": "dataforsyningen",
+        "action": "Hent et tilladt adresseudsnit for lokalområdet og notér om punkterne viser adgangsadresser eller enkelte boliger."
+      },
+      {
+        "step": 3,
+        "resourceId": "qgis",
+        "action": "Tegn en cirkel med radius 400 meter i et projiceret kort med meter. Tæl punkter i cirklen og gennemgå tre bag en barriere. Angiv tydeligt at radius måler luftlinje."
+      }
+    ]
+  },
+  {
+    "id": "kortlaeg-mulige-huller-i-en-cykelrute",
+    "title": "Kortlæg mulige huller i en cykelrute",
+    "level": "mellem",
+    "skills": [
+      "Kortlæsning",
+      "GIS"
+    ],
+    "formats": [
+      "GeoJSON",
+      "PDF"
+    ],
+    "outcome": "En nummereret feltliste over strækninger der kræver nærmere kortkontrol.",
+    "keywords": [
+      "cykelsti",
+      "kortfejl",
+      "rute",
+      "Trafikplanlægger"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openstreetmap",
+        "action": "Udpeg en kort cykelkorridor og markér de kryds hvor stiens forløb er uklart. Gem stednavne og dato."
+      },
+      {
+        "step": 2,
+        "resourceId": "overpass-turbo",
+        "action": "Afgræns til korridoren og kør guiden med highway=cycleway. Undersøg også veje med cykelsti registreret som egenskab på selve vejen."
+      },
+      {
+        "step": 3,
+        "resourceId": "qgis",
+        "action": "Kortlæg afbrydelser med kildeangivelse og en kode pr. kryds. Kontrollér om hullet skyldes skift i kortlægning, før det registreres som mulig mangel."
+      }
+    ]
+  },
+  {
+    "id": "afstem-en-fiktiv-bankkonto-mod-bogfoeringen",
+    "title": "Afstem en fiktiv bankkonto mod bogføringen",
+    "level": "mellem",
+    "skills": [
+      "Debet og kredit",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En afstemning med særskilte lister for tidsforskelle, manglende poster og mulige fejl.",
+    "keywords": [
+      "bankafstemning",
+      "bogføring",
+      "saldo",
+      "Revisor"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "gnucash",
+        "action": "Opret en øvelseskonto med ti indbetalinger og udbetalinger. Gem en transaktionseksport samt en separat fiktiv bankliste med én datoforskel og én manglende post."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Ensret datoer, referencer og beløb på kopier. Hold fortegn og oprindelige række-id’er intakte, og undgå automatisk sammenlægning af ens beløb."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Match entydige referencer og afstem startsaldo plus bevægelser med slutsaldo i begge lister. Vis hvilke åbne rækker der forklarer differencen."
+      }
+    ]
+  },
+  {
+    "id": "udtag-en-stikproeve-der-kan-genskabes",
+    "title": "Udtag en stikprøve der kan genskabes",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "tabeller"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB"
+    ],
+    "outcome": "En stikprøveliste med populationsstørrelse, kode, fast startværdi og udtræksdato.",
+    "keywords": [
+      "revision",
+      "random sampling",
+      "transaktioner",
+      "Revisor"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pandas",
+        "action": "Indlæs en syntetisk bilagsliste, kontrollér at id’er er entydige, og sortér efter id. Gem præcis den population der udtages fra."
+      },
+      {
+        "step": 2,
+        "resourceId": "numpy",
+        "action": "Træk 15 forskellige rækkeindeks uden tilbagelægning fra mindst 30 rækker med en dokumenteret startværdi. Gem de valgte bilags-id’er."
+      },
+      {
+        "step": 3,
+        "resourceId": "jupyterlab",
+        "action": "Kør fra ren kerne med samme fil og biblioteksversioner. Sammenlign id’erne og notér at øvelsen viser reproducerbarhed, ikke om 15 bilag er nok i en revision."
+      }
+    ]
+  },
+  {
+    "id": "foelg-et-bilag-fra-skanning-til-kontrolark",
+    "title": "Følg et bilag fra skanning til kontrolark",
+    "level": "mellem",
+    "skills": [
+      "Bilagsforståelse"
+    ],
+    "formats": [
+      "PDF",
+      "ODS"
+    ],
+    "outcome": "Et indeks med bilagsnummer, side, registreret beløb og afvigelse.",
+    "keywords": [
+      "revisionsspor",
+      "OCR",
+      "fejlkontrol",
+      "Revisor"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "naps2",
+        "action": "Skan fem opdigtede bilag lokalt, giv dem fortløbende id’er, og behold originalbilledet sammen med den genkendte tekst."
+      },
+      {
+        "step": 2,
+        "resourceId": "kde-okular",
+        "action": "Find beløb og dato i hvert billede. Markér usikre tegn i en arbejdskopi, især decimaltegn og kreditbeløb."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Sammenstil billedets beløb med en separat postering i Calc. Kontrollér både antal bilag og beløbssum, så to modsatrettede fejl ikke skjuler hinanden."
+      }
+    ]
+  },
+  {
+    "id": "opdel-en-omkostningsafvigelse-i-pris-og-maengde",
+    "title": "Opdel en omkostningsafvigelse i pris og mængde",
+    "level": "mellem",
+    "skills": [
+      "Regneark",
+      "grundlæggende algebra"
+    ],
+    "formats": [
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "En afvigelsesbro fra planlagt til faktisk råvareforbrug i kroner.",
+    "keywords": [
+      "variansanalyse",
+      "indkøbspris",
+      "forbrug",
+      "Controller"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Opret én række pr. materiale med planlagt og faktisk pris pr. kg samt planlagt og faktisk antal kg. Brug samme periode og valuta."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn mængdeeffekten som ændring i kg gange planpris og priseffekten som prisændring gange faktisk antal kg. Afstem summen mod faktisk minus planlagt udgift."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Eksportér de to effekter som søjler omkring nul. Gennemgå en besparelse og en merudgift, så fortegn og forklaring passer sammen."
+      }
+    ]
+  },
+  {
+    "id": "fordel-faelles-arbejdstid-paa-tre-projekter",
+    "title": "Fordel fælles arbejdstid på tre projekter",
+    "level": "mellem",
+    "skills": [
+      "Tidsregistrering",
+      "pivottabeller"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et fordelingsark med både direkte arbejde, fællestid og ufordelte timer.",
+    "keywords": [
+      "timefordeling",
+      "projektøkonomi",
+      "kapacitet",
+      "Controller"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "clockify",
+        "action": "Registrér en eksempeluge under tre projektkoder og én fælles kode i en testkonto. Tag periodens total med i eksporten."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Fordel fællestid efter projekternes andel af direkte timer. Lad timerne stå ufordelt hvis den samlede direkte tid er nul."
+      },
+      {
+        "step": 3,
+        "resourceId": "marp",
+        "action": "Vis timer før og efter fordeling, beskriv fordelingsnøglen og tjek at totalen er uændret, også når visningen afrundes."
+      }
+    ]
+  },
+  {
+    "id": "afproev-en-maanedsrapport-med-et-manglende-omraade",
+    "title": "Afprøv en månedsrapport med et manglende område",
+    "level": "avanceret",
+    "skills": [
+      "SQL",
+      "Python"
+    ],
+    "formats": [
+      "SQL",
+      "CSV",
+      "XLSX"
+    ],
+    "outcome": "Et rapportudtræk der tydeligt afslører ufuldstændig månedsdækning.",
+    "keywords": [
+      "rapportering",
+      "datakontrol",
+      "periodeafslutning",
+      "Controller"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "duckdb",
+        "action": "Opret en liste over forventede kombinationer af måned og afdeling. Forbind fiktive summer med et venstre join, så manglende rækker bevares."
+      },
+      {
+        "step": 2,
+        "resourceId": "pandas",
+        "action": "Markér områder uden data og skeln dem fra registrerede nulbeløb. Indsæt en kendt nulpost og fjern én afdeling i en testkopi."
+      },
+      {
+        "step": 3,
+        "resourceId": "xlsxwriter",
+        "action": "Skriv en kontrolfane med antal modtagne områder og status pr. måned. Kontrollér at rapporten kun viser den ufuldstændige måned som foreløbig."
+      }
+    ]
+  },
+  {
+    "id": "find-mulige-dobbeltregistreringer-af-fakturaer",
+    "title": "Find mulige dobbeltregistreringer af fakturaer",
+    "level": "begynder",
+    "skills": [
+      "Regneark",
+      "bilag"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En kontrolliste over potentielle dubletter med beslutning og begrundelse.",
+    "keywords": [
+      "leverandørfaktura",
+      "dubletter",
+      "registrering",
+      "Bogholder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "gnucash",
+        "action": "Bogfør et sæt prøvebilag i en separat øvelsesfil, herunder to identiske fakturanumre fra forskellige fiktive leverandører. Eksportér posteringerne."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Lav en ekstra kolonne til normaliserede leverandørkoder. Behold både den oprindelige reference og den rensede værdi."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Optæl kombinationer af leverandør og fakturanummer. Tjek beløb og dato mod prøvebilagene, og bekræft at forskellige leverandører stadig kan bruge samme nummer."
+      }
+    ]
+  },
+  {
+    "id": "hold-styr-paa-delbetalinger-paa-en-proevekonto",
+    "title": "Hold styr på delbetalinger på en prøvekonto",
+    "level": "begynder",
+    "skills": [
+      "Regneark",
+      "summer"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En oversigt over fakturabeløb, betalinger og resterende saldo pr. faktura.",
+    "keywords": [
+      "delbetaling",
+      "åbne poster",
+      "debitor",
+      "Bogholder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "onlyoffice-desktop-editors",
+        "action": "Lav tre øvelsesfakturaer med forskellige id’er. Registrér to delbetalinger på den første og en fuld betaling på den anden i et separat ark."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Summér betalingerne efter faktura-id og træk dem fra de oprindelige beløb. Vis ukendte referencer i en undtagelsesliste."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Gem kontrollen af at åbne saldi plus matchede betalinger svarer til fakturasummen. Undersøg hvad der sker hvis tredje faktura overbetales."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-maanedsarkiv-med-genfindelige-bilag",
+    "title": "Lav et månedsarkiv med genfindelige bilag",
+    "level": "begynder",
+    "skills": [
+      "Filhåndtering"
+    ],
+    "formats": [
+      "PDF",
+      "ODS",
+      "7Z"
+    ],
+    "outcome": "En lokal afleveringsmappe med nummereret indeks og kontrolleret arkivkopi.",
+    "keywords": [
+      "bilagsarkiv",
+      "periode",
+      "aflevering",
+      "Bogholder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "naps2",
+        "action": "Brug fiktive kvitteringer. Skan flersidede bilag i den rigtige rækkefølge og navngiv hver fil med måned og bilags-id."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Registrér id, sidetal og modpart i en indeksfil. Sammenhold mappen med listen, og markér huller i nummerserien."
+      },
+      {
+        "step": 3,
+        "resourceId": "7-zip",
+        "action": "Pak øvelsesmappen, udpak i en tom testmappe og genfind et tilfældigt bilag fra indekset. Tæl siderne i det genfundne dokument."
+      }
+    ]
+  },
+  {
+    "id": "goer-tre-emballagetilbud-sammenlignelige",
+    "title": "Gør tre emballagetilbud sammenlignelige",
+    "level": "mellem",
+    "skills": [
+      "Regneark",
+      "enhedspriser"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et tilbudsskema med leverede styk, overskud og samlet pris for samme behov.",
+    "keywords": [
+      "tilbudssammenligning",
+      "emballage",
+      "mindsteordre",
+      "Indkøber"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Uddrag fra tre fiktive tilbud antal pr. karton, mindste antal kartoner, pris, fragt og gyldighed. Skriv alle priser på samme grundlag."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Del behovet på 850 styk med kartonstørrelsen og rund op til hele kartoner. Brug den største værdi af dette antal og mindsteordren, og læg fragt til."
+      },
+      {
+        "step": 3,
+        "resourceId": "onlyoffice-desktop-editors",
+        "action": "Åbn en kopi af beregningen. Efterregn én ordre manuelt og tjek ved præcis én kartons grænse at ekstra kolli kun tilføjes efter behov."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-soegekort-til-kommende-offentlige-indkoeb",
+    "title": "Lav et søgekort til kommende offentlige indkøb",
+    "level": "mellem",
+    "skills": [
+      "Klassifikation",
+      "udbudslæsning"
+    ],
+    "formats": [
+      "MD"
+    ],
+    "outcome": "En søgeprofil med CPV-koder, alternative betegnelser og et fravalgt eksempel.",
+    "keywords": [
+      "CPV",
+      "udbudsmarked",
+      "TED",
+      "Indkøber"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "udbud-dk",
+        "action": "Find tre offentliggjorte indkøb inden for samme varefamilie. Gem ordregiverens betegnelse, kodning og leverancebeskrivelse."
+      },
+      {
+        "step": 2,
+        "resourceId": "tenders-electronic-daily",
+        "action": "Gentag søgningen i TED med koden og en anden gang med et engelsk søgeord. Find en relevant bekendtgørelse som kun én søgning fandt."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Notér hvilke ord der udvider søgningen, og hvilken type resultat du vil sortere fra. Gentag profilen med et kendt eksempel som kontrol."
+      }
+    ]
+  },
+  {
+    "id": "foelg-en-vareproeve-fra-modtagelse-til-vurdering",
+    "title": "Følg en vareprøve fra modtagelse til vurdering",
+    "level": "begynder",
+    "skills": [
+      "Varedata",
+      "fotodokumentation"
+    ],
+    "formats": [
+      "JPEG",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et prøvekort med leverandørkode, varenr., foto og vurdering mod samme krav.",
+    "keywords": [
+      "prøvevare",
+      "sourcing",
+      "leverandør",
+      "Indkøber"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "cvr-virk",
+        "action": "Verificér leverandørens virksomhedsnavn og identifikationsnummer. Opret et internt prøve-id uden personoplysninger."
+      },
+      {
+        "step": 2,
+        "resourceId": "digikam",
+        "action": "Gruppér egne fotos efter prøve-id. Vælg et oversigtsbillede og et nærbillede i fast belysning for hver prøve."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Indsæt billedreferencer og en målbar egenskab som bredde i en tjekliste. Skjul leverandørnavne og bed en anden person gentage vurderingen."
+      }
+    ]
+  },
+  {
+    "id": "sammenhold-et-kontraktudkast-med-dets-bilag",
+    "title": "Sammenhold et kontraktudkast med dets bilag",
+    "level": "mellem",
+    "skills": [
+      "Dokumentstruktur",
+      "tekstbehandling"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "Et bilagsregister med filversioner, sidehenvisninger og manglende referencer.",
+    "keywords": [
+      "kontraktskabelon",
+      "bilag",
+      "versionskontrol",
+      "Kontraktkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "virksomhedsguiden",
+        "action": "Find en relevant aftalevejledning. Brug overskrifterne som inspiration til en lokal tjekliste over emner, som en fiktiv leveranceaftale skal beskrive."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Gennemgå udkastets bilagshenvisninger. Registrér bilagets navn, version, afsnit og tilhørende fil ét sted."
+      },
+      {
+        "step": 3,
+        "resourceId": "kde-okular",
+        "action": "Åbn en samlet PDF-kopi og følg hver henvisning. Flag henvisninger uden dokument samt bilag der ikke omtales i udkastet."
+      }
+    ]
+  },
+  {
+    "id": "spor-aendringer-mellem-to-aftaleudkast",
+    "title": "Spor ændringer mellem to aftaleudkast",
+    "level": "begynder",
+    "skills": [
+      "Tekstbehandling"
+    ],
+    "formats": [
+      "ODT",
+      "MD"
+    ],
+    "outcome": "En ændringsoversigt hvor hvert åbent spørgsmål er knyttet til en konkret passage.",
+    "keywords": [
+      "redline",
+      "dokumentversioner",
+      "forhandling",
+      "Kontraktkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Gem to fiktive ODT-udkast uændret og brug Writers dokumentsammenligning på kopier. Registrér ændringer i dato, antal og leverance."
+      },
+      {
+        "step": 2,
+        "resourceId": "joplin",
+        "action": "Skriv et præcist afklaringsspørgsmål ud for hver ændring med henvisning til både gammel og ny tekst."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Saml referencerne i et lokalt mailudkast uden modtager. Kontrollér de ændrede tal direkte i begge originaler og fjern udsagn om uafklarede konsekvenser."
+      }
+    ]
+  },
+  {
+    "id": "goer-aftalte-leverancedatoer-synlige-i-en-kalender",
+    "title": "Gør aftalte leverancedatoer synlige i en kalender",
+    "level": "mellem",
+    "skills": [
+      "Kalender",
+      "regneark"
+    ],
+    "formats": [
+      "ODS",
+      "ICS"
+    ],
+    "outcome": "Et fristregister med ansvarlig rolle og en lokal kalender til gennemgang.",
+    "keywords": [
+      "aftaleopfølgning",
+      "leverance",
+      "frist",
+      "Kontraktkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "kde-okular",
+        "action": "Markér udtrykkeligt daterede milepæle i en fiktiv aftale. Registrér afsnit og ordlyd for relative frister uden at fastlægge tvetydige datoer."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Opret felter for milepæl, dato, ejer og dokumentationskrav. Sortér alle åbne fortolkningsspørgsmål på en separat fane."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Opret lokale kalenderposter for bekræftede datoer. Eksportér en prøvekalender, åbn den i en tom kalender og sammenhold månedsskift med originalen."
+      }
+    ]
+  },
+  {
+    "id": "vis-hvilke-ordrer-der-kolliderer-paa-samme-arbejdscenter",
+    "title": "Vis hvilke ordrer der kolliderer på samme arbejdscenter",
+    "level": "mellem",
+    "skills": [
+      "Regneark",
+      "planlægning"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En ugeplan med overbelastede dage og et alternativt leveranceforløb.",
+    "keywords": [
+      "ordreplan",
+      "maskintid",
+      "kapacitetsplanlægning",
+      "Produktionsplanlægger"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "erpnext",
+        "action": "Brug en lokal testinstallation og hent fiktive arbejdsordrer med arbejdscenter, antal, planlagt start og forventet varighed."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Summér minutter pr. arbejdscenter og dag. Fordel ordrer over flere dage efter faktisk planlagt tid og fratræk pauser fra kapaciteten én gang."
+      },
+      {
+        "step": 3,
+        "resourceId": "projectlibre-desktop",
+        "action": "Flyt én fleksibel ordre i en kopi af planen. Kontrollér både kapaciteten på den nye dag og leveringsfristen på efterfølgende aktiviteter."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-hvor-en-produktionskoe-bygger-sig-op",
+    "title": "Undersøg hvor en produktionskø bygger sig op",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "simulation"
+    ],
+    "formats": [
+      "IPYNB",
+      "CSV",
+      "PNG"
+    ],
+    "outcome": "En sammenligning af ventetid ved tre procestrin med en enkel kapacitetsændring.",
+    "keywords": [
+      "SimPy",
+      "produktion",
+      "flaskehals",
+      "Produktionsplanlægger"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "draw-io",
+        "action": "Tegn en model af tre stationer til papirvarer. Angiv hvor ordrer venter, og hvilket trin der frigiver dem."
+      },
+      {
+        "step": 2,
+        "resourceId": "simpy",
+        "action": "Giv hver station en ressource, og registrér tidspunkt for ankomst, start og afslutning pr. ordre. Gentag med ekstra kapacitet ved den langsomste station."
+      },
+      {
+        "step": 3,
+        "resourceId": "seaborn",
+        "action": "Vis fordelingen af ventetid pr. trin for begge scenarier med de samme ankomster. Afstem antal indkomne ordrer med færdige og resterende, så ophobning ikke skjules."
+      }
+    ]
+  },
+  {
+    "id": "beregn-materialebehovet-til-en-serie-gaveaesker",
+    "title": "Beregn materialebehovet til en serie gaveæsker",
+    "level": "mellem",
+    "skills": [
+      "Styklister",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En nettobehovsliste der viser hvilke komponenter der allerede er reserveret.",
+    "keywords": [
+      "MRP",
+      "komponenter",
+      "stykliste",
+      "Produktionsplanlægger"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "odoo-community",
+        "action": "Opret i en lokal Community-testdatabase en stykliste for en æske med bund, låg, bånd og kort. Hent antal pr. færdig enhed."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Gang med tre fiktive ordreantal. Fratræk kun fysisk lager der er frit efter reservationer, og angiv nettobehov på mindst nul."
+      },
+      {
+        "step": 3,
+        "resourceId": "onlyoffice-desktop-editors",
+        "action": "Åbn en kopi og gennemgå beregningen med en simpel enhedstest i regnearket. En ordre på én æske uden lager skal give præcis styklisteantallet."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-blind-lageroptaelling-for-en-reol",
+    "title": "Lav en blind lageroptælling for én reol",
+    "level": "begynder",
+    "skills": [
+      "Regneark",
+      "lagervarer"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et optællingsark uden forventede antal og et særskilt afvigelsesark.",
+    "keywords": [
+      "statusoptælling",
+      "cyklisk optælling",
+      "lager",
+      "Lageransvarlig"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "erpnext",
+        "action": "Hent en lokal testliste med varenummer, lokation og registreret antal på ét bestemt tidspunkt. Frys øvelsesdata under optællingen."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Udskriv kun lokation, varenummer, enhed og blank tællekolonne. Registrér optællingen i en kopi og beregn forskellen til det skjulte tal."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Notér genoptællingen af afvigelser separat. Test med både nul og et tomt felt, så en manglende optælling ikke tolkes som en tom hylde."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-to-plukruter-i-en-digital-lagerplan",
+    "title": "Sammenlign to plukruter i en digital lagerplan",
+    "level": "mellem",
+    "skills": [
+      "Afstande",
+      "regneark"
+    ],
+    "formats": [
+      "DXF",
+      "ODS"
+    ],
+    "outcome": "Et ruteark med målt ganglængde for to rækkefølger af samme plukliste.",
+    "keywords": [
+      "plukliste",
+      "lagerlayout",
+      "afstand",
+      "Lageransvarlig"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "librecad",
+        "action": "Tegn en fiktiv lagerplan med reoler, tilladte gange og en fælles pakkestation. Mål gangsegmenter langs gangene i meter."
+      },
+      {
+        "step": 2,
+        "resourceId": "draw-io",
+        "action": "Nummerér seks plukpunkter i to forskellige rækkefølger på kopier af skitsen. Medtag tilbagevejen til pakkestationen."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Summér segmenterne i begge ruter og angiv forskellen. Efterprøv at hver rute når alle seks punkter uden at gå gennem en reol."
+      }
+    ]
+  },
+  {
+    "id": "opdag-naar-pakker-og-styk-blandes-i-lagerlisten",
+    "title": "Opdag når pakker og styk blandes i lagerlisten",
+    "level": "mellem",
+    "skills": [
+      "Regneark",
+      "datarensning"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En enhedstabel med dokumenterede pakningsfaktorer og rækker til afklaring.",
+    "keywords": [
+      "enheder",
+      "masterdata",
+      "stamdata",
+      "Lageransvarlig"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "odoo-community",
+        "action": "Eksportér varekoder og måleenheder fra en lokal Community-sandkasse. Brug et eksempel med samme vare i styk og kartoner."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Gruppér stavemåder for måleenheder og tilføj en standardkolonne uden at overskrive kilden. Lad ukendte pakningsstørrelser stå åbne."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Omregn med en faktor pr. varenummer og enhed. Kontrollér med to kartoner à 12 plus tre løse styk, som skal give 27 styk."
+      }
+    ]
+  },
+  {
+    "id": "maal-hvor-mange-ordrer-der-kommer-rettidigt-og-komplet",
+    "title": "Mål hvor mange ordrer der kommer rettidigt og komplet",
+    "level": "mellem",
+    "skills": [
+      "Tabeller",
+      "procenter"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "En OTIF-opgørelse med særskilt antal forsinkede og ufuldstændige ordrer.",
+    "keywords": [
+      "OTIF",
+      "leveringspræcision",
+      "ordrer",
+      "Logistikkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openrefine",
+        "action": "Ensret ordre-id og linje-id i to lokale prøvefiler for aftaler og delleverancer. Bevar den oprindeligt aftalte dato."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Summér modtagne enheder pr. ordrelinje frem til fristen. Tæl en ordre som opfyldt når samtlige linjer er dækket rettidigt, og anvend kun forfaldne ordrer i nævneren."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Vis andelen og opdel fejlårsager uden dobbeltoptælling. Prøv en ordre hvor sidste enhed kommer en dag for sent."
+      }
+    ]
+  },
+  {
+    "id": "test-en-leveringsplan-med-to-tidsvinduer",
+    "title": "Test en leveringsplan med to tidsvinduer",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "optimering"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB",
+      "PNG"
+    ],
+    "outcome": "En illustrativ ruteplan med ventetid og forklaring på afviste scenarier.",
+    "keywords": [
+      "OR-Tools",
+      "ruteplanlægning",
+      "time windows",
+      "Logistikkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "numpy",
+        "action": "Opret en lille fiktiv køretidsmatrix for depot og fire stop. Angiv minutter til betjening og to tidsvinduer i samme tidsenhed."
+      },
+      {
+        "step": 2,
+        "resourceId": "google-or-tools",
+        "action": "Modellér depot, tidsvinduer og servicetid som et ruteproblem. Kør først med brede vinduer og derefter med et snævert vindue ved det sidste stop."
+      },
+      {
+        "step": 3,
+        "resourceId": "matplotlib",
+        "action": "Vis fundne planer som tidslinjer. Tjek alle ankomsttider mod vinduerne, og skeln mellem et udløbet tidsloft og dokumenteret umulighed."
+      }
+    ]
+  },
+  {
+    "id": "find-hvor-en-delleverance-mistede-tid",
+    "title": "Find hvor en delleverance mistede tid",
+    "level": "mellem",
+    "skills": [
+      "Proceskort",
+      "tidsregistrering"
+    ],
+    "formats": [
+      "CSV",
+      "PDF"
+    ],
+    "outcome": "Et forløb fra frigivelse til modtagelse med markerede perioder uden hændelser.",
+    "keywords": [
+      "sporing",
+      "leverance",
+      "hændelseslog",
+      "Logistikkoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "erpnext",
+        "action": "Brug fiktive oplysninger fra en testordre og dens leveringsbilag. Notér tidspunkt og kilde for frigivelse, pakning og afsendelse pr. delleverance."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Tilføj en fiktiv modtagelseslog. Ensret tidszone, sortér efter forsendelses-id og beregn varighed mellem registreringerne."
+      },
+      {
+        "step": 3,
+        "resourceId": "draw-io",
+        "action": "Tegn forløbet med tider ved hvert skift. Markér manglende scanninger som ubekendte, og tjek om summen af intervaller passer med den samlede tid."
+      }
+    ]
+  },
+  {
+    "id": "find-de-hyppigste-fejl-paa-en-serie-tryksager",
+    "title": "Find de hyppigste fejl på en serie tryksager",
+    "level": "mellem",
+    "skills": [
+      "Kategorisering",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "SVG",
+      "PDF"
+    ],
+    "outcome": "Et Paretodiagram med entydig definition af hvad der tælles.",
+    "keywords": [
+      "Pareto",
+      "fejlårsager",
+      "tryksager",
+      "Kvalitetsingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openrefine",
+        "action": "Rens en øvelseslog med prøve-id og fejlkode. Slå kun to koder sammen når fejlbeskrivelserne betyder det samme."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Tæl fejl efter kategori og sortér faldende. Beregn kumuleret andel af alle registrerede fejl, også når samme tryksag har flere."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Sæt det eksporterede kombinationsdiagram fra Calc op med to tydeligt mærkede akser. Kontrollér at den sidste andel er 100 %, og angiv både antal tryksager og fejl."
+      }
+    ]
+  },
+  {
+    "id": "maal-om-to-bedoemmere-ser-den-samme-trykfejl",
+    "title": "Mål om to bedømmere ser den samme trykfejl",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "klassifikation"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB",
+      "PNG"
+    ],
+    "outcome": "En krydstabel med rå enighed, kappa og eksempler på tvivlstilfælde.",
+    "keywords": [
+      "Cohens kappa",
+      "interrater",
+      "klassifikation",
+      "Kvalitetsingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "digikam",
+        "action": "Udvælg 30 egne eksempelfotos af etiketter og giv dem neutrale id’er. Lad to personer uafhængigt vælge ensartet eller skæv placering."
+      },
+      {
+        "step": 2,
+        "resourceId": "pandas",
+        "action": "Forbind de to bedømmelser entydigt på foto-id. Lav en krydstabel og angiv hvor mange billeder der blev bedømt af begge."
+      },
+      {
+        "step": 3,
+        "resourceId": "scikit-learn",
+        "action": "Beregn Cohen’s kappa sammen med rå enighed. Hvis begge kun bruger én kategori, så beskriv begrænsningen. Gennemgå tre uenigheder med billederne."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-et-skift-i-bredden-paa-papaesker",
+    "title": "Undersøg et skift i bredden på papæsker",
+    "level": "mellem",
+    "skills": [
+      "Statistik",
+      "tidsserier"
+    ],
+    "formats": [
+      "CSV",
+      "PNG"
+    ],
+    "outcome": "Et forløbsdiagram med et undersøgt skift og en liste over mulige forklaringer.",
+    "keywords": [
+      "kvalitet",
+      "måleserie",
+      "procesvariation",
+      "Kvalitetsingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Læg 40 fiktive målinger i rækkefølge med tidspunkt, batch og måleenhed. Kontrollér at skift fra cm til mm er håndteret korrekt."
+      },
+      {
+        "step": 2,
+        "resourceId": "jamovi",
+        "action": "Sammenlign median og spredning for to på forhånd valgte produktionsperioder. Notér antal målinger i hver gruppe."
+      },
+      {
+        "step": 3,
+        "resourceId": "matplotlib",
+        "action": "Plot alle målinger i tidsorden med en skillelinje ved periodeskiftet. Fjern en enkelt ekstremværdi i en kopi og tjek om det synlige mønster består."
+      }
+    ]
+  },
+  {
+    "id": "oversaet-skrivebordsrod-til-et-designkrav",
+    "title": "Oversæt skrivebordsrod til et designkrav",
+    "level": "begynder",
+    "skills": [
+      "Observation",
+      "skitser"
+    ],
+    "formats": [
+      "MD",
+      "PNG"
+    ],
+    "outcome": "Tre idétegninger til en penneholder og et målbart krav til hver.",
+    "keywords": [
+      "brugerbehov",
+      "konceptudvikling",
+      "produktkrav",
+      "Produktdesigner"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Notér tre situationer ved dit eget skrivebord. Skriv handlingen og problemet hver for sig, fx at blyanter ruller ind under skærmen."
+      },
+      {
+        "step": 2,
+        "resourceId": "krita",
+        "action": "Tegn tre forskellige måder at holde redskaber inden for rækkevidde. Vis håndens bevægelse i hver skitse."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Sammenstil idéerne med krav til fodaftryk og antal redskaber. Fjern kvalitetsord som praktisk, hvis du ikke kan beskrive hvordan de skal testes."
+      }
+    ]
+  },
+  {
+    "id": "gennemgaa-eksisterende-loesninger-foer-konceptvalg",
+    "title": "Gennemgå eksisterende løsninger før konceptvalg",
+    "level": "mellem",
+    "skills": [
+      "Engelsk",
+      "tekniske illustrationer"
+    ],
+    "formats": [
+      "MD",
+      "SVG"
+    ],
+    "outcome": "Et inspirationskort med funktionsprincipper og henvisninger til offentliggjorte dokumenter.",
+    "keywords": [
+      "Espacenet",
+      "patentsøgning",
+      "designresearch",
+      "Produktdesigner"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "patent-espacenet",
+        "action": "Søg på en enkel funktion som adjustable book stand. Find dokumenter med forskellige bevægelsesprincipper, og notér publikationsnummer og dato."
+      },
+      {
+        "step": 2,
+        "resourceId": "obsidian",
+        "action": "Skriv en selvstændig forklaring af hvert princip. Skeln mellem det en figur viser, og det du selv udleder."
+      },
+      {
+        "step": 3,
+        "resourceId": "excalidraw",
+        "action": "Tegn egne abstrakte funktionsskitser og forbind dem med kilderne. Tjek at hver skitse beskriver en forskel uden at konkludere noget om rettigheder."
+      }
+    ]
+  },
+  {
+    "id": "vis-to-overflader-under-identisk-lys",
+    "title": "Vis to overflader under identisk lys",
+    "level": "mellem",
+    "skills": [
+      "3D-modellering",
+      "materialer"
+    ],
+    "formats": [
+      "BLEND",
+      "PNG",
+      "PDF"
+    ],
+    "outcome": "Et sammenligningsark med faste kameravinkler og to materialeforslag.",
+    "keywords": [
+      "materialevalg",
+      "produktvisualisering",
+      "render",
+      "Produktdesigner"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "ambientcg",
+        "action": "Vælg to CC0-materialer med tydelig forskel i struktur. Gem kilder og oplysninger om teksturernes fysiske skala."
+      },
+      {
+        "step": 2,
+        "resourceId": "blender",
+        "action": "Byg en enkel bordholder. Gem samme kamera, geometri og lys i to gengivelser og skift kun materialet."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Placér billederne i samme størrelse med et udsnit af samme hjørne. Tjek skalaen mod modellens mål og mærk billederne som visualiseringer."
+      }
+    ]
+  },
+  {
+    "id": "afsloer-om-en-model-genkender-butikker-frem-for-salgsmoenstre",
+    "title": "Afslør om en model genkender butikker frem for salgsmønstre",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "krydsvalidering"
+    ],
+    "formats": [
+      "IPYNB",
+      "CSV",
+      "PNG"
+    ],
+    "outcome": "En sammenligning af modelpræcision ved tilfældig og butiksopdelt evaluering.",
+    "keywords": [
+      "datalækage",
+      "GroupKFold",
+      "generalisering",
+      "Data Scientist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pandas",
+        "action": "Indlæs fiktive butiksmåneder med butikskode og et salgsmål. Fjern kolonner der først kendes efter den måned der skal forudsiges."
+      },
+      {
+        "step": 2,
+        "resourceId": "scikit-learn",
+        "action": "Brug samme regressionspipeline med forbehandling inde i hvert fold. Sammenlign KFold med GroupKFold efter butik og beregn MAE pr. fold."
+      },
+      {
+        "step": 3,
+        "resourceId": "seaborn",
+        "action": "Vis fordelingen af fejl i kroner. Kontrollér at ingen butik findes i begge dele af et gruppefold, og beskriv hvilken evaluering der passer til en helt ny butik."
+      }
+    ]
+  },
+  {
+    "id": "vaelg-en-alarmgraense-til-en-begraenset-kontrolkoe",
+    "title": "Vælg en alarmgrænse til en begrænset kontrolkø",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "klassifikation"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB",
+      "SVG"
+    ],
+    "outcome": "En beslutningstabel for antal kontroller, fundne fejl og oversete fejl.",
+    "keywords": [
+      "precision",
+      "recall",
+      "threshold",
+      "kapacitet",
+      "Data Scientist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "numpy",
+        "action": "Opdel simulerede produktfejl med kendt facit og modelsandsynligheder i et valideringssæt og et urørt testsæt, begge med hele dage."
+      },
+      {
+        "step": 2,
+        "resourceId": "scikit-learn",
+        "action": "Afprøv tærskler på valideringsdata. Begræns hver dags kø til de 20 højeste scorer over tærsklen og vælg grænsen efter antal fundne fejl."
+      },
+      {
+        "step": 3,
+        "resourceId": "matplotlib",
+        "action": "Frys reglen og tegn fundne og oversete fejl pr. dag på testsættet. Bekræft at ingen dag kræver over 20 kontroller, heller ikke ved identiske scorer."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-hvor-foelsom-en-kundeopdeling-er-for-skalering",
+    "title": "Undersøg hvor følsom en kundeopdeling er for skalering",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "klyngeanalyse"
+    ],
+    "formats": [
+      "IPYNB",
+      "PNG"
+    ],
+    "outcome": "Et stabilitetsnotat med to inddelinger og en beskrivelse af de grupper der flytter sig.",
+    "keywords": [
+      "clustering",
+      "segmentering",
+      "KMeans",
+      "ARI",
+      "Data Scientist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pandas",
+        "action": "Lav en syntetisk tabel med antal besøg, ordrestørrelse og dage siden sidste besøg. Vis spændvidden for hvert felt og hold id’er udenfor."
+      },
+      {
+        "step": 2,
+        "resourceId": "scikit-learn",
+        "action": "Kør KMeans med samme antal grupper og startværdier på rå og standardiserede tal. Beregn adjusted Rand-indeks mellem opdelingerne."
+      },
+      {
+        "step": 3,
+        "resourceId": "seaborn",
+        "action": "Vis en krydstabel som farvekort og gennemgå fem ændrede placeringer. Tjek om forskellen består efter ombytning af klyngenumrene."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-import-der-taaler-samme-fil-to-gange",
+    "title": "Lav en import der tåler samme fil to gange",
+    "level": "avanceret",
+    "skills": [
+      "SQL",
+      "Python"
+    ],
+    "formats": [
+      "SQL",
+      "CSV",
+      "PY"
+    ],
+    "outcome": "Et lokalt importscript med en gentagelig kontrol af rækker og summer.",
+    "keywords": [
+      "idempotens",
+      "upsert",
+      "database",
+      "Dataingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "sqlite",
+        "action": "Opret en øvelsestabel med unik nøgle for ordre og linje. Gem den oprindelige kildereference sammen med beløbet i øre."
+      },
+      {
+        "step": 2,
+        "resourceId": "sqlalchemy",
+        "action": "Indlæs en lille CSV i en transaktion. Angiv eksplicit hvad der skal ske ved samme nøgle, og afvis modstridende dubletter i én fil."
+      },
+      {
+        "step": 3,
+        "resourceId": "pytest",
+        "action": "Kør importen to gange og sammenlign både rækketal og sum. Ret derefter én linje i en kopi og forvent præcis én opdateret række."
+      }
+    ]
+  },
+  {
+    "id": "send-ugyldige-ordrer-til-en-lokal-fejlfil",
+    "title": "Send ugyldige ordrer til en lokal fejlfil",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "filformater"
+    ],
+    "formats": [
+      "JSONL",
+      "CSV",
+      "PY"
+    ],
+    "outcome": "To filer med henholdsvis godkendte rækker og entydige fejlkoder.",
+    "keywords": [
+      "validering",
+      "skema",
+      "fejlhåndtering",
+      "Dataingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pydantic",
+        "action": "Definér strenge felter for ordre-id, positivt heltalsantal og en kendt enhed. Angiv hvordan ukendte felter skal behandles."
+      },
+      {
+        "step": 2,
+        "resourceId": "python",
+        "action": "Læs fiktive JSON-linjer enkeltvis. Skriv gældende ordrer til én fil og linjenummer samt fejltype til en anden, også hvis syntaksen er ugyldig."
+      },
+      {
+        "step": 3,
+        "resourceId": "duckdb",
+        "action": "Optæl de to filer og afstem mod inputtet. Prøv en ødelagt linje midt i filen, og tjek at linjen efter stadig importeres."
+      }
+    ]
+  },
+  {
+    "id": "kontroller-at-en-csv-konvertering-bevarer-vaerdier",
+    "title": "Kontrollér at en CSV-konvertering bevarer værdier",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "dataformater"
+    ],
+    "formats": [
+      "CSV",
+      "Parquet",
+      "HTML"
+    ],
+    "outcome": "En konverteringsrapport med typekontrol og dokumenterede forskelle.",
+    "keywords": [
+      "Apache Arrow",
+      "Parquet",
+      "datatyper",
+      "Dataingeniør"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "polars",
+        "action": "Læs et lille testudtræk med produktkoder som tekst, beløb i hele øre og eksplicitte manglende værdier. Medtag koden 0012 og et tomt felt."
+      },
+      {
+        "step": 2,
+        "resourceId": "apache-arrow",
+        "action": "Skriv tabellen til Parquet og læs den tilbage. Sammenhold feltnavne, datatyper og null-værdier med det aftalte skema."
+      },
+      {
+        "step": 3,
+        "resourceId": "quarto",
+        "action": "Vis resultaterne i en HTML-rapport. Match rækker på unik nøgle, og markér kodeændringer selv når totalbeløbet stadig er korrekt."
+      }
+    ]
+  },
+  {
+    "id": "sammenhold-to-modelversioner-paa-samme-proeve",
+    "title": "Sammenhold to modelversioner på samme prøve",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "modeltræning"
+    ],
+    "formats": [
+      "CSV",
+      "JSON"
+    ],
+    "outcome": "En lokal forsøgsoversigt med modelversion, dataversion og ens evalueringsgrundlag.",
+    "keywords": [
+      "MLflow",
+      "eksperimentstyring",
+      "benchmark",
+      "Machine Learning Engineer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dvc",
+        "action": "Versionsstyr et syntetisk træningsudtræk og et fast valideringsudtræk i et lokalt Git-projekt. Gem versionsreferencerne."
+      },
+      {
+        "step": 2,
+        "resourceId": "scikit-learn",
+        "action": "Træn to beslutningstræer med forskellig maksimal dybde på præcis samme rækker og mål F1 for samme positive klasse."
+      },
+      {
+        "step": 3,
+        "resourceId": "mlflow",
+        "action": "Log begge kørsler lokalt med datareferencer, parametre og metrikker. Eksportér oversigten som CSV og genskab én kørsel fra loggen for at sammenholde forudsigelserne."
+      }
+    ]
+  },
+  {
+    "id": "test-at-en-lokal-modelservice-svarer-som-traeningskoden",
+    "title": "Test at en lokal modelservice svarer som træningskoden",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "HTTP"
+    ],
+    "formats": [
+      "PY",
+      "JSON"
+    ],
+    "outcome": "En automatiseret sammenligning mellem modelkald i et script og i en lokal API.",
+    "keywords": [
+      "FastAPI",
+      "inference",
+      "modelservice",
+      "Machine Learning Engineer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "scikit-learn",
+        "action": "Saml kategorikodning og klassifikator i én tilpasset pipeline. Gem forventede scorer for tre syntetiske prøver i fast rækkefølge."
+      },
+      {
+        "step": 2,
+        "resourceId": "fastapi",
+        "action": "Opret en lokal rute med navngivne inputfelter og ét dokumenteret svarfelt pr. klasse. Brug samme pipeline som i scriptet."
+      },
+      {
+        "step": 3,
+        "resourceId": "pytest",
+        "action": "Send prøverne gennem testklienten med felterne i forskellig rækkefølge. Sammenlign scorer inden for en fast tolerance og afprøv et manglende felt."
+      }
+    ]
+  },
+  {
+    "id": "opdag-aendringer-i-produktdata-efter-et-sortimentsskift",
+    "title": "Opdag ændringer i produktdata efter et sortimentsskift",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "statistik"
+    ],
+    "formats": [
+      "CSV",
+      "HTML"
+    ],
+    "outcome": "En lokal overvågningsrapport med ændrede felter og særskilt kontrol af modelkvalitet.",
+    "keywords": [
+      "data drift",
+      "modellering",
+      "overvågning",
+      "Machine Learning Engineer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pandas",
+        "action": "Saml to lige lange fiktive perioder med samme måleenheder. Optæl nye produktkategorier og manglende værdier særskilt."
+      },
+      {
+        "step": 2,
+        "resourceId": "evidently",
+        "action": "Beregn en lokal sammenligning af inputfordelinger fra referenceuge og ny uge. Gem rapporten og notér hvilke tærskler analysen anvender."
+      },
+      {
+        "step": 3,
+        "resourceId": "scikit-learn",
+        "action": "Beregn fejl på et separat udvalg med facit fra hver uge. Vis et eksempel hvor en inputfordeling flytter sig uden tilsvarende fald i præcision."
+      }
+    ]
+  },
+  {
+    "id": "sorter-fiktive-henvendelser-med-en-lokal-sprogmodel",
+    "title": "Sortér fiktive henvendelser med en lokal sprogmodel",
+    "level": "mellem",
+    "skills": [
+      "JSON",
+      "lokal modelkørsel"
+    ],
+    "formats": [
+      "JSON",
+      "CSV"
+    ],
+    "outcome": "En intern sorteringsprøve med tre køer og et særskilt spor til usikre svar.",
+    "keywords": [
+      "AI-agent",
+      "Ollama",
+      "klassifikation",
+      "Automatiseringskonsulent"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Skriv 18 korte prøvesager om udstyr, møder og andet. Hold dine facitkategorier i en separat kolonne og medtag tre tvetydige eksempler."
+      },
+      {
+        "step": 2,
+        "resourceId": "ollama",
+        "action": "Vælg en lokal model med passende licens og hardwarekrav. Bed den returnere én af de tre kategorier eller ukendt i et JSON-felt."
+      },
+      {
+        "step": 3,
+        "resourceId": "n8n-community",
+        "action": "Brug Community-udgaven lokalt til intern test. Send kun teksten til den lokale model, og før ukendte eller ugyldige svar til særskilt kontrol uden ekstern afsendelse."
+      },
+      {
+        "step": 4,
+        "resourceId": "libreoffice",
+        "action": "Sammenlign med facit, tæl fejlsorteringer og registrér hvor ofte kontrollen blev brugt."
+      }
+    ]
+  },
+  {
+    "id": "giv-en-proeveagent-et-afgraenset-opslag",
+    "title": "Giv en prøveagent ét afgrænset opslag",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "JSON"
+    ],
+    "formats": [
+      "PY",
+      "JSONL"
+    ],
+    "outcome": "Et lokalt testsæt der viser hvornår agenten bør slå op, spørge eller stoppe.",
+    "keywords": [
+      "agent",
+      "tools",
+      "værktøjskald",
+      "Automatiseringskonsulent"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "hugging-face-agents-course",
+        "action": "Læs kursets afsnit af værktøjskald. Skitsér regler for et opslag i en fiktiv liste over mødelokaler."
+      },
+      {
+        "step": 2,
+        "resourceId": "python",
+        "action": "Byg en lokal funktion med et fast sæt lokale-id’er, og lad en enkel styring håndtere foreslåede JSON-kald. Afvis andre funktioner og begræns antallet af forsøg."
+      },
+      {
+        "step": 3,
+        "resourceId": "pytest",
+        "action": "Afprøv kendt lokale, manglende id, ukendt funktion og et gentaget kald. Tjek loggen for både det forventede svar og antallet af tilladte opslag."
+      }
+    ]
+  },
+  {
+    "id": "forhindr-dobbeltopgaver-i-et-internt-bestillingsflow",
+    "title": "Forhindr dobbeltopgaver i et internt bestillingsflow",
+    "level": "mellem",
+    "skills": [
+      "Arbejdsgange",
+      "SQL"
+    ],
+    "formats": [
+      "JSON",
+      "SQL"
+    ],
+    "outcome": "En lokal demokørsel med opgave-id, genkørsler og en liste over afviste bestillinger.",
+    "keywords": [
+      "n8n",
+      "automatisering",
+      "dubletter",
+      "Automatiseringskonsulent"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "draw-io",
+        "action": "Tegn forløbet fra ny bestilling til intern opgave. Sæt en særskilt gren af til manglende bestillingsnummer."
+      },
+      {
+        "step": 2,
+        "resourceId": "postgresql",
+        "action": "Opret en lokal testtabel med unik bestillingsnøgle. Definér at en gentagelse af samme bestilling ikke skal oprette en ny række."
+      },
+      {
+        "step": 3,
+        "resourceId": "n8n-community",
+        "action": "Kør Community lokalt til intern brug med en manuel start, en validering og et databasekald med parametre. Afprøv samme ordre to gange og en uden id. Tjek at kun én række findes."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-laese-api-til-et-lokalt-produktkatalog",
+    "title": "Lav en læse-API til et lokalt produktkatalog",
+    "level": "avanceret",
+    "skills": [
+      "TypeScript",
+      "HTTP"
+    ],
+    "formats": [
+      "TS",
+      "JSON"
+    ],
+    "outcome": "Et lokalt API med entydige svar for gyldige, ukendte og ufuldstændige opslag.",
+    "keywords": [
+      "Cloudflare Workers",
+      "REST",
+      "API",
+      "Cloududvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "typescript",
+        "action": "Beskriv et produkt med id, navn og enhed. Lav tre fiktive varer og beslut hvilke felter et offentligt svar må vise."
+      },
+      {
+        "step": 2,
+        "resourceId": "cloudflare-workers",
+        "action": "Kør en lokal Worker med Wrangler og et statisk testkatalog. Lad GET på et produktnummer returnere ét JSON-objekt og et ukendt nummer give 404."
+      },
+      {
+        "step": 3,
+        "resourceId": "vitest",
+        "action": "Afprøv gyldigt id, ukendt vare, ugyldigt format og forkert metode. Kontrollér både statuskode og fravær af interne felter i svaret."
+      }
+    ]
+  },
+  {
+    "id": "afproev-en-databaseaendring-i-en-lokal-kopi",
+    "title": "Afprøv en databaseændring i en lokal kopi",
+    "level": "avanceret",
+    "skills": [
+      "SQL",
+      "containere"
+    ],
+    "formats": [
+      "SQL",
+      "CSV"
+    ],
+    "outcome": "En versionsstyret migration med kontrol af data før og efter.",
+    "keywords": [
+      "Supabase",
+      "migration",
+      "PostgreSQL",
+      "Cloududvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "supabase",
+        "action": "Start en lokal teststak med CLI og en kompatibel containermotor. Opret et fiktivt varekatalog med tre poster og en gemt startfil."
+      },
+      {
+        "step": 2,
+        "resourceId": "postgresql",
+        "action": "Tilføj en enhedskolonne i en migration. Udfyld gamle rækker eksplicit, før det nye felt gøres obligatorisk."
+      },
+      {
+        "step": 3,
+        "resourceId": "dbeaver-community",
+        "action": "Sammenhold id’er, navne og antal med startfilen. Genskab ændringen fra en ny tom testdatabase og afprøv en række uden enhed."
+      }
+    ]
+  },
+  {
+    "id": "simuler-hvad-der-sker-naar-en-api-kvote-slipper-op",
+    "title": "Simulér hvad der sker når en API-kvote slipper op",
+    "level": "avanceret",
+    "skills": [
+      "TypeScript",
+      "HTTP-test"
+    ],
+    "formats": [
+      "TS",
+      "JSON"
+    ],
+    "outcome": "En testet plan for genforsøg og visning af seneste brugbare svar.",
+    "keywords": [
+      "rate limit",
+      "cloud",
+      "429",
+      "cache",
+      "Cloududvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "mdn-web-docs",
+        "action": "Læs om HTTP 429 og Retry-After. Beskriv hvornår din klient skal vente, og hvornår den skal stoppe."
+      },
+      {
+        "step": 2,
+        "resourceId": "cloudflare-workers",
+        "action": "Lav en lokal Worker der returnerer et prøvesvar, derefter 429 med en kort ventetid og til sidst et opdateret resultat. Brug ingen ekstern tjeneste."
+      },
+      {
+        "step": 3,
+        "resourceId": "vitest",
+        "action": "Brug en simuleret klokke til at efterprøve klienten. Ingen kald før ventetiden, et loft på to genforsøg og synlig alder på et eventuelt gemt svar."
+      }
+    ]
+  },
+  {
+    "id": "vis-om-pris-og-handelsaktivitet-foelges-ad",
+    "title": "Vis om pris og handelsaktivitet følges ad",
+    "level": "mellem",
+    "skills": [
+      "Indeks",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et markedsnotat med to kvartalsfigurer og dokumenteret afgrænsning.",
+    "keywords": [
+      "ejendomssalg",
+      "prisindeks",
+      "omsætning",
+      "Ejendomsanalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-ej56",
+        "action": "Vælg et prisindeks for én ejendomskategori og ét område over mindst otte kvartaler. Gem angivet basisperiode og tabelnoter."
+      },
+      {
+        "step": 2,
+        "resourceId": "dst-ejen77",
+        "action": "Find antallet af handler for samme kategori, geografi og periode. Kontrollér overdragelsesformerne før du sammenstiller tallene."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Vis prisindeks og antal handler i to adskilte diagrammer med fælles tidslinje. Fremhæv kvartaler med forskellig retning, og oplys hvis populationerne kun matcher delvist."
+      }
+    ]
+  },
+  {
+    "id": "sammenhold-udviklingen-i-husleje-og-ejerboligpriser",
+    "title": "Sammenhold udviklingen i husleje og ejerboligpriser",
+    "level": "mellem",
+    "skills": [
+      "Indekstal",
+      "procentregning"
+    ],
+    "formats": [
+      "CSV",
+      "SVG"
+    ],
+    "outcome": "En fælles indeksfigur med forklaring af to forskellige markedsmål.",
+    "keywords": [
+      "leje",
+      "ejerskab",
+      "ejendomspriser",
+      "Ejendomsanalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-hus1",
+        "action": "Hent det regionale huslejeindeks for én valgt ejendomskategori. Notér hvad udlejningsgrundlaget omfatter."
+      },
+      {
+        "step": 2,
+        "resourceId": "dst-ej99",
+        "action": "Vælg ejerboliger for det nærmest sammenlignelige område og fælles kvartaler. Gem definitionen fra den anden tabel særskilt."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Omregn hver serie til 100 gange værdien delt med værdien i samme første kvartal. Kontrollér at begge starter på 100."
+      },
+      {
+        "step": 4,
+        "resourceId": "rawgraphs",
+        "action": "Tegn to navngivne linjer. Skriv at samme indeksniveau hverken betyder ens omkostninger eller lige boligkvalitet."
+      }
+    ]
+  },
+  {
+    "id": "foelg-forskellen-mellem-paabegyndt-og-fuldfoert-boligbyggeri",
+    "title": "Følg forskellen mellem påbegyndt og fuldført boligbyggeri",
+    "level": "mellem",
+    "skills": [
+      "Tidsserier",
+      "tabeller"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et firekvartalers overblik med en note om forsinkede registreringer.",
+    "keywords": [
+      "byggefase",
+      "boligbyggeri",
+      "påbegyndt",
+      "Ejendomsanalytiker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bygv33",
+        "action": "Vælg påbegyndte og fuldførte boliger for samme område og anvendelse. Gem udtræksdato og advarsel om registreringsforsinkelser."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Summér de seneste fire hele kvartaler for hver fase. Undgå at sammenlægge en total med dens undergrupper."
+      },
+      {
+        "step": 3,
+        "resourceId": "marp",
+        "action": "Vis serierne sammen med den foregående firekvartalersperiode. Brug et regneeksempel til at forklare hvorfor forskellen mellem faserne ikke angiver en bestemt byggesags varighed."
+      }
+    ]
+  },
+  {
+    "id": "saml-et-stamkort-for-en-oevelsesejendom",
+    "title": "Saml et stamkort for en øvelsesejendom",
+    "level": "begynder",
+    "skills": [
+      "Dokumentlæsning"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et dateret stamkort med identifikatorer, kildelinks og uafklarede forskelle.",
+    "keywords": [
+      "BBR",
+      "matrikel",
+      "Tingbogen",
+      "ejendom",
+      "Ejendomsadministrator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "boligejer",
+        "action": "Brug den gratis vejledning til at skelne mellem bygning, boligenhed og grund. Vælg en ejendom du har lov til at arbejde med."
+      },
+      {
+        "step": 2,
+        "resourceId": "bbr-opslag",
+        "action": "Notér bygningsnummer, anvendelse og relevant arealtype fra det offentlige opslag. Hold enhedsareal adskilt fra hele bygningens areal."
+      },
+      {
+        "step": 3,
+        "resourceId": "tingbogen",
+        "action": "Kontrollér den tilgængelige ejendomsidentifikation uden at bestille dokumenter eller kopiere ejeroplysninger."
+      },
+      {
+        "step": 4,
+        "resourceId": "libreoffice",
+        "action": "Skriv én række pr. identifikator, med dato og kilde. Markér uoverensstemmelser som spørgsmål frem for at vælge ét register som facit."
+      }
+    ]
+  },
+  {
+    "id": "sorter-driftsmeldinger-efter-sted-og-gentagelse",
+    "title": "Sortér driftsmeldinger efter sted og gentagelse",
+    "level": "begynder",
+    "skills": [
+      "Regneark",
+      "tekstbehandling"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En liste med gentagne meldinger, enkeltstående sager og åbne punkter.",
+    "keywords": [
+      "ejendomsservice",
+      "driftsmelding",
+      "arbejdsordre",
+      "Ejendomsadministrator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "thunderbird",
+        "action": "Lav en lokal øvelsesmappe med fiktive beskeder om almindelige fællesarealer. Tildel en kode pr. sag og udelad afsenderoplysninger."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Gruppér forskellige skrivemåder for samme opgang og fællesrum. Bevar hændelsesdatoen, så en ny melding ikke automatisk slettes som en dublet."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Opdel pr. sted og emne i en pivottabel. Tjek den hyppigste kombination mod de oprindelige sagskoder og skeln mellem nye hændelser og rykkere."
+      }
+    ]
+  },
+  {
+    "id": "skriv-en-beboerbesked-om-lukket-vaskeri",
+    "title": "Skriv en beboerbesked om lukket vaskeri",
+    "level": "begynder",
+    "skills": [
+      "Klart dansk"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "Et opslag med dato, alternativ mulighed og kontaktvej.",
+    "keywords": [
+      "beboerinformation",
+      "drift",
+      "opslag",
+      "Ejendomsadministrator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Notér start, forventet genåbning, berørt vaskeri og hvem der opdaterer beskeden hvis tidsplanen ændres."
+      },
+      {
+        "step": 2,
+        "resourceId": "kde-kwrite",
+        "action": "Skriv en kladde i ren tekst. Erstat driftsudtryk som »alternativ kapacitet« med en vej til det åbne vaskeri fra beboerens opgang."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Sæt opslaget op på én side i Writer. Bed en testlæser udpege dato, sted og alternativ inden for ti sekunder og ret rækkefølgen ved fejl."
+      }
+    ]
+  },
+  {
+    "id": "afproev-to-rumprogrammer-til-et-lille-kulturhus",
+    "title": "Afprøv to rumprogrammer til et lille kulturhus",
+    "level": "mellem",
+    "skills": [
+      "Målestok",
+      "tegning"
+    ],
+    "formats": [
+      "ODS",
+      "SH3D",
+      "PDF"
+    ],
+    "outcome": "En plantegning for hvert forslag med arealoversigt og vurdering af naboskab.",
+    "keywords": [
+      "rumprogram",
+      "plantegning",
+      "arkitektur",
+      "Arkitekt"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Angiv ønsket nettoareal og vigtigste nabofunktion for værksted, læserum og fællesområde. Sæt en fælles ydre afgrænsning."
+      },
+      {
+        "step": 2,
+        "resourceId": "sweet-home-3d",
+        "action": "Tegn to koncepter i samme målestok, og byt placering på det stille og det aktive rum. Hold det samlede omrids fast."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Placér planerne side om side med de samme farver. Sammenhold arealerne med programmet og markér hvor en ønsket forbindelse brydes."
+      }
+    ]
+  },
+  {
+    "id": "kortlaeg-stedets-planrammer-foer-foerste-skitse",
+    "title": "Kortlæg stedets planrammer før første skitse",
+    "level": "mellem",
+    "skills": [
+      "Planlæsning",
+      "kort"
+    ],
+    "formats": [
+      "SVG"
+    ],
+    "outcome": "Et stedblad med afgrænsning, planstatus og tre ubesvarede spørgsmål.",
+    "keywords": [
+      "lokalplan",
+      "stedanalyse",
+      "kulturarv",
+      "Arkitekt"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "plandata-visplaner",
+        "action": "Søg på en eksempelgrund. Notér hvilke plandokumenter der berører grunden og om de er forslag eller vedtaget."
+      },
+      {
+        "step": 2,
+        "resourceId": "kulturarvskortet",
+        "action": "Undersøg hvilke offentligt viste kulturhistoriske interesser der ligger i nærheden. Gem henvisninger frem for at kopiere kortbilleder."
+      },
+      {
+        "step": 3,
+        "resourceId": "excalidraw",
+        "action": "Tegn en egen principskitse med muligt byggefelt, omgivelser og tre spørgsmål. Sammenhold skitsens nordretning og afgrænsning med de to kilder."
+      }
+    ]
+  },
+  {
+    "id": "kontroller-en-ifc-models-rumliste",
+    "title": "Kontrollér en IFC-models rumliste",
+    "level": "avanceret",
+    "skills": [
+      "BIM",
+      "regneark"
+    ],
+    "formats": [
+      "IFC",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En liste over manglende rumnumre, dubletter og forskelle fra rumprogrammet.",
+    "keywords": [
+      "IFC",
+      "Bonsai",
+      "modelkontrol",
+      "Arkitekt"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "bonsai",
+        "action": "Åbn en IFC-kopi i Blender og find rumobjekterne. Notér etage, navn, GlobalId og eventuelt rumnummer i et lokalt udtræk."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sammenhold med et uafhængigt rumprogram. Tæl manglende rum og dobbelte numre inden for samme etage uden at sammenblande dem med GlobalId."
+      },
+      {
+        "step": 3,
+        "resourceId": "blender",
+        "action": "Udpeg tre afvigelser visuelt i kopien og gem udsnit med rum-id. Tjek at både modellens og programmets linjer er forklaret i afvigelseslisten."
+      }
+    ]
+  },
+  {
+    "id": "find-foraeldede-tegninger-i-en-afleveringsmappe",
+    "title": "Find forældede tegninger i en afleveringsmappe",
+    "level": "mellem",
+    "skills": [
+      "Dokumentstyring"
+    ],
+    "formats": [
+      "PDF",
+      "ODS"
+    ],
+    "outcome": "Et tegningsregister med gældende revision og afvigelser i mappen.",
+    "keywords": [
+      "tegningsrevision",
+      "versionsstyring",
+      "aflevering",
+      "Byggeprojektleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "kde-okular",
+        "action": "Læs tegningsnummer, revisionskode, status og dato i titelblokkene på fem eksempelark. Notér filnavnet separat."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sammenlign med en godkendt revisionsliste pr. tegningsnummer. Markér ældre, ikke frigivne og manglende ark særskilt."
+      },
+      {
+        "step": 3,
+        "resourceId": "pdfsam-basic",
+        "action": "Sammensæt en lokal læsekopi af bekræftede ark i registerorden. Slå tre sider op og kontrollér titelblokken direkte mod listen."
+      }
+    ]
+  },
+  {
+    "id": "vis-foelgevirkningen-af-et-aendret-rumoenske",
+    "title": "Vis følgevirkningen af et ændret rumønske",
+    "level": "mellem",
+    "skills": [
+      "Afhængigheder",
+      "planlægning"
+    ],
+    "formats": [
+      "SVG",
+      "GAN",
+      "MD"
+    ],
+    "outcome": "Et ændringsnotat med berørte fag og ny forventet afklaringsdato.",
+    "keywords": [
+      "byggeledelse",
+      "ændringsønske",
+      "projektering",
+      "Byggeprojektleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "draw-io",
+        "action": "Tegn hvilke fag der modtager rumlisten og hvilke dokumenter der bruger rumnumrene. Start med et opdigtet ønske om et ekstra møderum."
+      },
+      {
+        "step": 2,
+        "resourceId": "ganttproject",
+        "action": "Indsæt aktiviteter til revision, tværfagligt gennemsyn og ny godkendelse i en plankopi. Bevar referenceplanens slutdato til sammenligning."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Notér hvilke dokumenter der må afvente svaret. Gennemgå diagrammets forbindelser én ad gangen og find eventuelle fag der mangler en ansvarlig."
+      }
+    ]
+  },
+  {
+    "id": "foelg-kosmetiske-mangler-fra-foto-til-genkontrol",
+    "title": "Følg kosmetiske mangler fra foto til genkontrol",
+    "level": "begynder",
+    "skills": [
+      "Fotoregistrering",
+      "opgavelister"
+    ],
+    "formats": [
+      "JPEG",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et lokalt register med koblede før- og efterbilleder af overfladefejl.",
+    "keywords": [
+      "mangelliste",
+      "kosmetisk fejl",
+      "genkontrol",
+      "Byggeprojektleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "digikam",
+        "action": "Gruppér egne fotos af eksempelvis malerpletter på et tomt inventar efter rum og en stabil kode. Vælg et genkendeligt udsnit."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Notér placering, observation, ansvarlig rolle og mål for en accepteret rettelse. Hold status meldt klar adskilt fra kontrolleret."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Vedlæg efterbilledet med samme kode. Sammenlign vinkel og placering med originalen, og behold tvivlstilfælde på listen til ny kontrol."
+      }
+    ]
+  },
+  {
+    "id": "sammenhold-bookede-moederum-med-faktisk-brug",
+    "title": "Sammenhold bookede møderum med faktisk brug",
+    "level": "mellem",
+    "skills": [
+      "Procenter",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "Et kort over rumtimer med fire kombinationer af reservation og anvendelse.",
+    "keywords": [
+      "belægning",
+      "møderum",
+      "udnyttelse",
+      "Facility manager"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "thunderbird",
+        "action": "Opret en fiktiv lokal kalender med tre møderum. Udtag en uges intervaller uden deltagere eller mødetitler."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Registrér optaget eller ledigt ved faste stikprøver. Opdel i booket og brugt, booket og tomt, frit og brugt samt frit og tomt. Bevar udeblevne observationer separat."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Vis fordelingen pr. lokale. Kontrollér at grupperne summer til observerede intervaller, og oplys hvor mange tidsrum der mangler."
+      }
+    ]
+  },
+  {
+    "id": "fordel-periodiske-serviceopgaver-over-et-kvartal",
+    "title": "Fordel periodiske serviceopgaver over et kvartal",
+    "level": "begynder",
+    "skills": [
+      "Kalender",
+      "planlægning"
+    ],
+    "formats": [
+      "GAN",
+      "PDF"
+    ],
+    "outcome": "En 13-ugers plan for ufarlige servicebesøg med synlige sammenfald.",
+    "keywords": [
+      "serviceplan",
+      "rengøring",
+      "kapacitet",
+      "Facility manager"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Opstil aftalte intervaller og forventet varighed for gulvpleje, levering af måtter og opfyldning af fællesartikler. Notér rum der skal være ledige."
+      },
+      {
+        "step": 2,
+        "resourceId": "ganttproject",
+        "action": "Placér opgaverne i 13 uger med én ansvarlig rolle pr. opgave. Flyt fleksible leverancer væk fra travle mødedage."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Tæl forekomster og summer arbejdstid pr. uge. Afstem antal besøg mod intervallerne, og fremhæv uger over den tilgængelige tid."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-vandforbrug-pr-aabningsdag",
+    "title": "Sammenlign vandforbrug pr. åbningsdag",
+    "level": "mellem",
+    "skills": [
+      "Måleenheder",
+      "regneark"
+    ],
+    "formats": [
+      "ODS",
+      "PNG"
+    ],
+    "outcome": "En oversigt over to bygningers vandforbrug med dokumenterede databrud.",
+    "keywords": [
+      "forbrug",
+      "drift",
+      "normalisering",
+      "Facility manager"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Indtast fiktive målerstande i m³ og beregn forskelle mellem aflæsninger. Registrér antal åbningsdage mellem de samme datoer."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Find skift i måler-id og perioder med faldende aflæsning. Adskil målerudskiftning fra almindelig drift og behold de oprindelige tal."
+      },
+      {
+        "step": 3,
+        "resourceId": "jamovi",
+        "action": "Sammenlign fordelingen af m³ pr. åbningsdag efter bygning. Udelad nul åbningsdage med begrundelse, og kontrollér et usædvanligt højt punkt mod målerhistorikken."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-om-elever-forstaar-lige-store-broeker",
+    "title": "Undersøg om elever forstår lige store brøker",
+    "level": "begynder",
+    "skills": [
+      "Brøker",
+      "klasseundervisning"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "Et opgaveark med to billedopgaver, en fejlforklaring og et nyt eksempel.",
+    "keywords": [
+      "brøkregning",
+      "matematik",
+      "misforståelser",
+      "Underviser"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Tegn to lige store rektangler. Skyg en halvdel i det ene og to fjerdedele i det andet. Bed eleverne forklare hvad der er ens."
+      },
+      {
+        "step": 2,
+        "resourceId": "kde-kbruch",
+        "action": "Lad eleverne sammenligne to brøker i KBruch. Bed dem tegne en brøk med samme værdi som den første og forklare hvorfor en større nævner alene ikke giver en større brøk."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Tegn et nyt eksempel hvor helhederne har forskellig størrelse. Bed eleverne skelne mellem samme brøk og samme farvede areal, og gem facit på en separat side."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-forsoeg-med-gennemsnit-og-en-ekstremvaerdi",
+    "title": "Lav et forsøg med gennemsnit og en ekstremværdi",
+    "level": "mellem",
+    "skills": [
+      "Beskrivende statistik"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et før- og efterark med forudsigelse, observation og begrebsforklaring.",
+    "keywords": [
+      "median",
+      "variation",
+      "statistikundervisning",
+      "Underviser"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Tegn fem prikker på en tallinje, og bed klassen forudsige hvad der sker med centrum og spredning, når ét punkt flyttes langt mod højre."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Indtast 2, 3, 4, 5 og 6 i Calc. Erstat 6 med 26 og beregn median samt gennemsnit før og efter."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Skriv et kontrolspørgsmål om hvorfor medianen stadig er 4, mens gennemsnittet bliver 8. Brug svarene til at vælge et nyt eksempel til næste lektion."
+      }
+    ]
+  },
+  {
+    "id": "goer-en-faglig-paastand-til-en-kildeoevelse",
+    "title": "Gør en faglig påstand til en kildeøvelse",
+    "level": "begynder",
+    "skills": [
+      "Kildekritik"
+    ],
+    "formats": [
+      "ODT"
+    ],
+    "outcome": "Et elevark med to kilder og kriterier for en begrundet konklusion.",
+    "keywords": [
+      "kildekritik",
+      "argumentation",
+      "faglig læsning",
+      "Underviser"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "the-conversation",
+        "action": "Vælg en kort forskningsformidlet påstand og find den undersøgelse artiklen henviser til. Gengiv påstanden med egne ord."
+      },
+      {
+        "step": 2,
+        "resourceId": "openalex",
+        "action": "Find studiet ud fra titlen. Kontrollér forfattere, årstal og om der findes en åben udgave som eleverne kan læse."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Skriv tre spørgsmål om datagrundlag, målgruppe og begrænsning. Prøv selv at besvare dem fra kilderne, og omskriv spørgsmål der kræver skjult baggrundsviden."
+      }
+    ]
+  },
+  {
+    "id": "oev-et-mundtligt-forsvar-paa-to-minutter",
+    "title": "Øv et mundtligt forsvar på to minutter",
+    "level": "begynder",
+    "skills": [
+      "Mundtlig formidling"
+    ],
+    "formats": [
+      "WAV",
+      "MD"
+    ],
+    "outcome": "To optagelser og en kort liste over faglige huller til næste øverunde.",
+    "keywords": [
+      "mundtlig eksamen",
+      "fremlæggelse",
+      "selvtest",
+      "Studerende"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "au-studypedia",
+        "action": "Find et råd om mundtlig eksamen, og skriv tre stikord til et svar om problem, metode og begrænsning i dit eget projekt."
+      },
+      {
+        "step": 2,
+        "resourceId": "audacity",
+        "action": "Optag et svar på højst to minutter uden manuskript. Lyt én gang og notér tidspunktet hvor et vigtigt begreb første gang bliver uklart."
+      },
+      {
+        "step": 3,
+        "resourceId": "obsidian",
+        "action": "Skriv en ny forklaring med et konkret eksempel. Optag igen og sammenlign om begrebet defineres før det bruges, og om tidsrammen holder."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-om-en-artikel-faktisk-stoetter-din-paastand",
+    "title": "Undersøg om en artikel faktisk støtter din påstand",
+    "level": "mellem",
+    "skills": [
+      "Akademisk læsning",
+      "referencer"
+    ],
+    "formats": [
+      "MD",
+      "BibTeX"
+    ],
+    "outcome": "En påstandstabel med kilde, afsnit, evidens og en mere præcis formulering.",
+    "keywords": [
+      "speciale",
+      "evidens",
+      "citationer",
+      "Studerende"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "zotero",
+        "action": "Vælg tre kilder du allerede citerer. Skriv én note pr. kilde med den sætning dit speciale bruger den til at underbygge."
+      },
+      {
+        "step": 2,
+        "resourceId": "kde-okular",
+        "action": "Find resultatet i en lovligt tilgængelig PDF. Notér side, population og hvad forfatterne sammenlignede. Markér hvor fortolkningen begynder."
+      },
+      {
+        "step": 3,
+        "resourceId": "zettlr",
+        "action": "Skriv en revideret sætning med kildehenvisning for hver række, og tilknyt din BibTeX-fil. Test om påstanden går længere end resultatet tillader."
+      }
+    ]
+  },
+  {
+    "id": "fordel-laesetiden-efter-det-du-kan-genkalde",
+    "title": "Fordel læsetiden efter det du kan genkalde",
+    "level": "begynder",
+    "skills": [
+      "Studieplanlægning"
+    ],
+    "formats": [
+      "ODS",
+      "ICS"
+    ],
+    "outcome": "En uges plan med gentagelser valgt ud fra konkrete selvsvar.",
+    "keywords": [
+      "active recall",
+      "metakognition",
+      "eksamensplan",
+      "Studerende"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Lav ti spørgsmål fra dine egne forelæsningsnoter og besvar dem uden hjælp. Åbn først noterne bagefter og ret i en anden sektion."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Bedøm hvert svar som forkert, delvist eller forklaret med eget eksempel. Sammenhold med din forventede sikkerhed før testen."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Sæt de mest overbevisende fejlsvar først i kalenderen. Prøv dem igen efter to dage med en ny situation og flyt kun tiden hvis forklaringen holder."
+      }
+    ]
+  },
+  {
+    "id": "tegn-en-billedraekkefoelge-til-garderoben",
+    "title": "Tegn en billedrækkefølge til garderoben",
+    "level": "begynder",
+    "skills": [
+      "Visuel formidling"
+    ],
+    "formats": [
+      "SVG",
+      "PDF"
+    ],
+    "outcome": "Fire egne billedkort med en tydelig start og afslutning.",
+    "keywords": [
+      "rutiner",
+      "piktogrammer",
+      "garderobe",
+      "Pædagog"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "krita",
+        "action": "Tegn fire genkendelige genstande fra jeres garderobe uden ansigter eller navne. Brug samme synsvinkel og en rolig baggrund."
+      },
+      {
+        "step": 2,
+        "resourceId": "inkscape",
+        "action": "Sæt kortene i en tydelig rækkefølge med ét handlingsord under hvert. Lav også en version med kortene adskilt."
+      },
+      {
+        "step": 3,
+        "resourceId": "webaim-contrast-checker",
+        "action": "Kontrollér tekstfarvens kontrast mod baggrunden. Lad en kollega lægge de løse kort i rækkefølge uden forklaring, og revidér det mest tvetydige kort."
+      }
+    ]
+  },
+  {
+    "id": "planlaeg-en-fortaellestund-hvor-flere-kan-deltage",
+    "title": "Planlæg en fortællestund hvor flere kan deltage",
+    "level": "begynder",
+    "skills": [
+      "Højtlæsning",
+      "dialog"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "Et oplæg med tre stop i historien og alternativer til at svare højt.",
+    "keywords": [
+      "børnelitteratur",
+      "sprog",
+      "højtlæsning",
+      "Pædagog"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "bibliotek-dk",
+        "action": "Find to billedbøger om en genkendelig hverdagssituation. Vælg én som er tilgængelig i institutionen eller på biblioteket."
+      },
+      {
+        "step": 2,
+        "resourceId": "joplin",
+        "action": "Notér tre sidetal og et åbent spørgsmål ved hvert stop. Tilføj mulighed for at pege, tegne eller vise med en bevægelse."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Lav et kort med dine egne spørgsmål og tegn. Læs planen igennem med bogen og kontrollér at ingen spørgsmål kræver at børnene kender slutningen."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-lokal-lydjagt-uden-at-optage-boern",
+    "title": "Lav en lokal lydjagt uden at optage børn",
+    "level": "begynder",
+    "skills": [
+      "Lytning",
+      "aktivitetsplanlægning"
+    ],
+    "formats": [
+      "WAV",
+      "PNG"
+    ],
+    "outcome": "Et sæt egne hverdagslyde og et kort med visuelle svarmuligheder.",
+    "keywords": [
+      "lydleg",
+      "deltagelse",
+      "sanseleg",
+      "Pædagog"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "audacity",
+        "action": "Optag fire egne lyde fra almindelige ting i et tomt rum, fx papir der krølles. Klip tale og unødig ventetid væk."
+      },
+      {
+        "step": 2,
+        "resourceId": "krita",
+        "action": "Tegn hver lydkilde på et lille svarkort. Tilføj et tomt kort til et andet forslag, så legen ikke kræver et mundtligt svar."
+      },
+      {
+        "step": 3,
+        "resourceId": "vlc",
+        "action": "Afspil eksemplerne i blandet rækkefølge for en kollega. Tjek at lydene er tydelige ved samme lave afspilningsniveau og ret for ens klip."
+      }
+    ]
+  },
+  {
+    "id": "samordn-beskeder-om-skolestart-og-fritidstilbud",
+    "title": "Samordn beskeder om skolestart og fritidstilbud",
+    "level": "begynder",
+    "skills": [
+      "Forældrekommunikation"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "En velkomstside med særskilte frister for skole og fritidstilbud.",
+    "keywords": [
+      "skoleindskrivning",
+      "SFO",
+      "forældre",
+      "Skoleleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "borger-indskrivning-til-skolestart",
+        "action": "Find kommunens vejledning til den kommende skolestart. Gem skoleår, kildelink og den offentliggjorte periode."
+      },
+      {
+        "step": 2,
+        "resourceId": "borger-skolefritidsordning-og-fritidshjem",
+        "action": "Find den lokale vej til tilmelding af fritidsordning. Markér hvad der kræver en separat handling."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Skriv de to forløb i hver sin kolonne med kontaktvej og sidste opdatering. Lad en ny læser finde begge frister, og markér ubekræftede datoer som afventende."
+      }
+    ]
+  },
+  {
+    "id": "forbered-en-faelles-ramme-for-skole-hjem-samtaler",
+    "title": "Forbered en fælles ramme for skole-hjem-samtaler",
+    "level": "begynder",
+    "skills": [
+      "Mødeledelse"
+    ],
+    "formats": [
+      "MD"
+    ],
+    "outcome": "En afprøvet samtaleskabelon med elevens perspektiv og en opfølgningsaftale.",
+    "keywords": [
+      "skole-hjem",
+      "meddelelsesbog",
+      "dialog",
+      "Skoleleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "borger-skole-hjem-samarbejde",
+        "action": "Læs den offentlige beskrivelse og vælg to emner forældre kan forberede. Adskil skolens egne ønsker fra generel vejledning."
+      },
+      {
+        "step": 2,
+        "resourceId": "borger-test-og-meddelelsesbog",
+        "action": "Notér hvordan skolens dokumentation omtales. Udform et spørgsmål der inviterer elevens egen oplevelse ind i samtalen."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Afprøv skabelonen med en opdigtet elevsituation. Afslut med en aftale, en ansvarlig og en dato, og tjek at begge parter kan gengive aftalen."
+      }
+    ]
+  },
+  {
+    "id": "forbered-et-samarbejde-med-den-lokale-musikskole",
+    "title": "Forbered et samarbejde med den lokale musikskole",
+    "level": "mellem",
+    "skills": [
+      "Statistik",
+      "planlægning"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En énsides forespørgsel om et musikforløb med målgruppe og realistisk tidsrum.",
+    "keywords": [
+      "musikskole",
+      "kultur",
+      "skolesamarbejde",
+      "Skoleleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-skolm10",
+        "action": "Vælg kommune, klassetrin og undervisningskategori, og læs hvad nøgletallet tæller. Notér skoleår og eventuelle manglende tal."
+      },
+      {
+        "step": 2,
+        "resourceId": "dst-skolm01",
+        "action": "Se hvilke øvrige nøgletal der beskriver kommunens musikskoler i samme år. Hold aktiviteter og unikke elever adskilt."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Beskriv ét muligt forløb, antal klasser, ønsket periode og de spørgsmål musikskolen skal besvare. Kreditér Danmarks Statistik, og undgå at tolke historiske tal som ledig kapacitet."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-tomt-ugeark-til-den-foerste-tid-efter-barsel",
+    "title": "Lav et tomt ugeark til den første tid efter barsel",
+    "level": "begynder",
+    "skills": [
+      "Kalender",
+      "planlægning"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En ugeoversigt der adskiller sidste orlovsdag, pasningsstart og uafklarede dage.",
+    "keywords": [
+      "orlov",
+      "barselsplanlægger",
+      "overgang",
+      "Familiekoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "borger-barsel",
+        "action": "Link til den officielle planlægger, så forældrene selv kan afprøve deres fordeling. Brug opdigtede perioder i dit eget eksempel."
+      },
+      {
+        "step": 2,
+        "resourceId": "borger-dagpleje-vuggestue-boernehave-og-privat-pasning",
+        "action": "Find hvor kommunen oplyser om pasningsmuligheder og pladsanvisning. Markér forskellen mellem ønsket og bekræftet start."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Lav et blankt ark med dage, orlov og pasning. Afprøv det med en tænkt uge mellem orlov og pasningsstart, og tjek at alle udækkede dage bliver synlige."
+      }
+    ]
+  },
+  {
+    "id": "forbered-et-samtalekort-for-foraeldre-med-en-bekymring",
+    "title": "Forbered et samtalekort for forældre med en bekymring",
+    "level": "begynder",
+    "skills": [
+      "Klarsprog"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "Et kort med plads til observation, spørgsmål og familiens egen kontaktvej.",
+    "keywords": [
+      "forældresamtale",
+      "Børns Vilkår",
+      "anonym rådgivning",
+      "Familiekoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "for-aeldre",
+        "action": "Find det aktuelle tilbud, målgruppe og åbningstider. Indsæt et link, så familien kan se eventuelle ændringer uden at dele deres situation med dig."
+      },
+      {
+        "step": 2,
+        "resourceId": "joplin",
+        "action": "Lav to kolonner med vurderinger og åbne spørgsmål. Omskriv fx »Han er utryg« til »Hvad sagde eller gjorde han?«, og brug kun spørgsmålene på kortet."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Efterlad skrivefelter til familien selv. Test med en opdigtet hverdagssituation, kontrollér at ingen navne kræves, og fjern eksemplet før udskrift."
+      }
+    ]
+  },
+  {
+    "id": "saml-en-ugeplan-for-afhentning-med-offentlig-transport",
+    "title": "Saml en ugeplan for afhentning med offentlig transport",
+    "level": "begynder",
+    "skills": [
+      "Kalender",
+      "tidsregning"
+    ],
+    "formats": [
+      "ICS",
+      "PDF"
+    ],
+    "outcome": "En privat dagsplan med ankomstmargin og en aftalt reservemulighed.",
+    "keywords": [
+      "børnefamilie",
+      "afhentning",
+      "transport",
+      "Familiekoordinator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "rejseplanen",
+        "action": "Vælg offentlige stoppesteder i et eksempel og sammenlign to hjemruter på en almindelig hverdag. Notér gangtid og skift."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Regn baglæns fra familiens valgte afhentningstid og marker seneste mulige afgang med en aftalt buffer. Prøv også en forsinkelse på ti minutter."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Lav lokale kalenderblokke med roller frem for navne. Flyt én arbejdsdag i en prøveuge og kontrollér om der stadig er en aftalt afhenter."
+      }
+    ]
+  },
+  {
+    "id": "spor-et-politisk-citat-til-den-fulde-debat",
+    "title": "Spor et politisk citat til den fulde debat",
+    "level": "begynder",
+    "skills": [
+      "Kildelæsning"
+    ],
+    "formats": [
+      "MD"
+    ],
+    "outcome": "Et kildekort med taler, møde, ordlyd og præcis kontekst.",
+    "keywords": [
+      "Folketinget",
+      "citat",
+      "politisk journalistik",
+      "Journalist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "folketingstidende",
+        "action": "Find en debat ud fra dato, emne og mødenummer. Læs indlægget samt replikkerne umiddelbart før og efter."
+      },
+      {
+        "step": 2,
+        "resourceId": "folketingets-aabne-data",
+        "action": "Krydstjek mødedato, samling og sagsnummer i sagens registrering. Gem en henvisning til både sagen og referatet."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Skriv den snævre påstand som citatet underbygger, og hvad der ikke kan udledes. Lad en kollega finde passagen igen fra kildekortet alene."
+      }
+    ]
+  },
+  {
+    "id": "skeln-mellem-fremsat-lovforslag-og-offentliggjort-tekst",
+    "title": "Skeln mellem fremsat lovforslag og offentliggjort tekst",
+    "level": "mellem",
+    "skills": [
+      "Dokumentlæsning",
+      "tidslinjer"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En politisk tidslinje med kildebelagt status og en formulering til nyhedsartiklen.",
+    "keywords": [
+      "lovforslag",
+      "nyhedsredaktion",
+      "parlament",
+      "Journalist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "folketingstidende",
+        "action": "Find forslagets oprindelige tekst og registrér samling, nummer og dato. Vælg ét omstridt punkt."
+      },
+      {
+        "step": 2,
+        "resourceId": "retsinformation",
+        "action": "Søg om der findes en offentliggjort tekst med det tilsvarende indhold. Notér nummer og dato hvis du finder en entydig forbindelse."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Placér fremsættelse, behandling og eventuel offentliggørelse separat. Tjek den relevante ordlyd i begge dokumenter, og angiv uafklaret status ved manglende belæg."
+      }
+    ]
+  },
+  {
+    "id": "tjek-en-paastand-om-flere-biografbesoeg-i-danmark",
+    "title": "Tjek en påstand om flere biografbesøg i Danmark",
+    "level": "mellem",
+    "skills": [
+      "Statistik",
+      "procenter"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "Et faktatjek af årligt billetsalg i forhold til indbyggertal.",
+    "keywords": [
+      "datajournalistik",
+      "biograf",
+      "kulturstatistik",
+      "Journalist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bio5",
+        "action": "Vælg solgte billetter for hele Danmark i to sammenlignelige år. Hold filmkategorier og nationaliteter på totalniveau for at undgå dobbelttælling."
+      },
+      {
+        "step": 2,
+        "resourceId": "dst-folk1a",
+        "action": "Hent befolkning ved samme tidspunkt på året for hele landet. Brug en fast opgørelsesdato og undgå at summere totaler med undergrupper."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Beregn antal solgte billetter pr. tusind indbyggere og sammenlign ændringen med de rå antal. Kreditér Danmarks Statistik, og forklar at flere billetter ikke nødvendigvis betyder flere unikke gæster."
+      }
+    ]
+  },
+  {
+    "id": "giv-en-tegnet-figur-vaegt-i-et-hop",
+    "title": "Giv en tegnet figur vægt i et hop",
+    "level": "mellem",
+    "skills": [
+      "Tegning",
+      "timing"
+    ],
+    "formats": [
+      "PNG",
+      "MP4"
+    ],
+    "outcome": "Et kort animationsstudie med afsæt, svæv og landing.",
+    "keywords": [
+      "2D-animation",
+      "spacing",
+      "tyngde",
+      "Animator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "krita",
+        "action": "Tegn din egen figur i fire positurer med en markeret gulvlinje. Lad knæene bøje før afsæt og igen ved landing."
+      },
+      {
+        "step": 2,
+        "resourceId": "pencil2d",
+        "action": "Tegn en billedrække med store afstande ved afsæt og små omkring toppunktet. Brug gennemsigtige nabobilleder til at følge hofternes bane."
+      },
+      {
+        "step": 3,
+        "resourceId": "kdenlive",
+        "action": "Importér den eksporterede sekvens ved den valgte billedfrekvens. Afspil langsomt, tjek om fødderne glider på gulvet, og ret nøglebillederne før MP4-eksport."
+      }
+    ]
+  },
+  {
+    "id": "test-om-en-ordloes-scene-kan-forstaas",
+    "title": "Test om en ordløs scene kan forstås",
+    "level": "mellem",
+    "skills": [
+      "Storyboard",
+      "klipning"
+    ],
+    "formats": [
+      "PNG",
+      "MP4"
+    ],
+    "outcome": "En billedskitse på tid med to klippeversioner og noter om læsbarhed.",
+    "keywords": [
+      "animatic",
+      "storytelling",
+      "klipperytme",
+      "Animator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "story-architect",
+        "action": "Skriv en original scene på tre handlinger, fx at en lille maskine opdager, mister og genfinder en farvet knap. Undlad forklarende dialog."
+      },
+      {
+        "step": 2,
+        "resourceId": "krita",
+        "action": "Tegn seks billeder med tydelige silhuetter. Hold genstandens placering og figurens blikretning sammenhængende fra klip til klip."
+      },
+      {
+        "step": 3,
+        "resourceId": "kdenlive",
+        "action": "Lav to versioner hvor kun pausen før genfundet ændres. Vis hver version uden lyd til en ny seer og spørg hvad figuren ville opnå. Behold den bedst forståede rytme."
+      }
+    ]
+  },
+  {
+    "id": "fjern-synlige-spring-i-en-gentaget-bevaegelse",
+    "title": "Fjern synlige spring i en gentaget bevægelse",
+    "level": "avanceret",
+    "skills": [
+      "Blender",
+      "keyframes"
+    ],
+    "formats": [
+      "BLEND",
+      "PNG",
+      "MP4"
+    ],
+    "outcome": "En sømløs cyklus på 48 billeder med dokumenteret klippepunkt.",
+    "keywords": [
+      "3D-animation",
+      "loop",
+      "bevægelseskurver",
+      "Animator"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "blender",
+        "action": "Animér en original bordfigurs rolige vink fra billede 1 til 49. Lad posituren på billede 49 svare til billede 1, og sammenlign kurvernes hældning omkring samlingen."
+      },
+      {
+        "step": 2,
+        "resourceId": "ffmpeg",
+        "action": "Kod kun billederne 1 til 48 ved 24 billeder i sekundet, så den første positur ikke vises dobbelt ved gentagelse."
+      },
+      {
+        "step": 3,
+        "resourceId": "mpv",
+        "action": "Afspil filmen i en løkke og gå billede for billede over samlingen. Kontrollér både håndens position og bevægelsens hastighed, før du gemmer den endelige version."
+      }
+    ]
+  },
+  {
+    "id": "byg-et-logomaerke-der-kan-laeses-i-24-pixel",
+    "title": "Byg et logomærke der kan læses i 24 pixel",
+    "level": "mellem",
+    "skills": [
+      "Vektorgrafik",
+      "typografi"
+    ],
+    "formats": [
+      "SVG",
+      "PNG",
+      "PDF"
+    ],
+    "outcome": "Et originalt mærke, en lille variant og dokumentation for skriftvalget.",
+    "keywords": [
+      "logo",
+      "visuel identitet",
+      "favicon",
+      "Grafisk designer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "krita",
+        "action": "Tegn ti hurtige sort-hvide silhuetter for en opdigtet virksomhed. Vælg to som kan skelnes ved lille størrelse."
+      },
+      {
+        "step": 2,
+        "resourceId": "google-fonts",
+        "action": "Find en skrift med æ, ø og å. Gem licensteksten for netop den familie du vælger, og skriv et prøveord med alle tre tegn."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Rentegn mærket med få former og eksportér i 24 og 128 pixel. Se begge ved faktisk størrelse. Forenkl detaljer der lukker til, og gem originalen som SVG."
+      }
+    ]
+  },
+  {
+    "id": "test-en-farvepalet-i-lyse-og-moerke-visninger",
+    "title": "Test en farvepalet i lyse og mørke visninger",
+    "level": "begynder",
+    "skills": [
+      "Farver",
+      "visuel prioritering"
+    ],
+    "formats": [
+      "SVG",
+      "PNG"
+    ],
+    "outcome": "Et prøveark med farvepar, kontrasttal og entydige tilstande.",
+    "keywords": [
+      "kontrast",
+      "farvepalette",
+      "designsystem",
+      "Grafisk designer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "paletton",
+        "action": "Tag udgangspunkt i én profilfarve og vælg to supplerende farver. Gem farvekoderne og tildel hver en funktion."
+      },
+      {
+        "step": 2,
+        "resourceId": "penpot",
+        "action": "Byg en besked om succes og en fejlbesked i både lyst og mørkt tema. Giv hver tilstand egen tekst og form."
+      },
+      {
+        "step": 3,
+        "resourceId": "webaim-contrast-checker",
+        "action": "Mål hvert faktisk tekst- og baggrundspar. Registrér de fire resultater, og kontrollér i gråtoner at tilstandene stadig kan skelnes uden farve."
+      }
+    ]
+  },
+  {
+    "id": "lever-seks-ikoner-i-et-visuelt-system",
+    "title": "Lever seks ikoner i ét visuelt system",
+    "level": "mellem",
+    "skills": [
+      "SVG",
+      "ikonografi"
+    ],
+    "formats": [
+      "SVG",
+      "PNG",
+      "PDF"
+    ],
+    "outcome": "Et katalog med seks egne ikoner, eksportmål og en test på en lille skærm.",
+    "keywords": [
+      "ikoner",
+      "piktogrammer",
+      "komponenter",
+      "Grafisk designer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Tegn forslag til søgning, gem, del, udskriv, filtrér og nulstil. Lad en testperson navngive dem uden billedtekst."
+      },
+      {
+        "step": 2,
+        "resourceId": "inkscape",
+        "action": "Rentegn på ens kvadratiske tegneflader med fælles stregbredde og afstand til kanten. Eksportér hvert ikon separat som SVG og PNG."
+      },
+      {
+        "step": 3,
+        "resourceId": "penpot",
+        "action": "Placér alle seks i en mobilværktøjslinje med synlige navne. Test de to mest forvekslede funktioner igen, og gem en samlet oversigt."
+      }
+    ]
+  },
+  {
+    "id": "planlaeg-en-optagedag-efter-sted-og-rekvisitter",
+    "title": "Planlæg en optagedag efter sted og rekvisitter",
+    "level": "begynder",
+    "skills": [
+      "Manuskriptlæsning",
+      "regneark"
+    ],
+    "formats": [
+      "ODS",
+      "PDF"
+    ],
+    "outcome": "En rækkefølge for optagelser med scenenumre, rekvisitter og skiftetider.",
+    "keywords": [
+      "optageplan",
+      "produktion",
+      "scener",
+      "Videoproducer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "story-architect",
+        "action": "Nummerér scenerne i en original kort fortælling. Notér sted, tid på dagen og nødvendige rekvisitter ved hver scene."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Gruppér scener på samme sted og læg tid ind til opsætning mellem to kameraretninger. Bevar manuskriptets scenenumre."
+      },
+      {
+        "step": 3,
+        "resourceId": "ganttproject",
+        "action": "Placér optageblokkene i rækkefølge og læg en buffer før en fast sluttid. Tjek at hver scene findes præcis én gang og at rekvisitterne er tilgængelige."
+      }
+    ]
+  },
+  {
+    "id": "opdag-kontinuitetsfejl-mellem-to-kameravinkler",
+    "title": "Opdag kontinuitetsfejl mellem to kameravinkler",
+    "level": "mellem",
+    "skills": [
+      "Videoredigering",
+      "billedanalyse"
+    ],
+    "formats": [
+      "PNG",
+      "ODS",
+      "MP4"
+    ],
+    "outcome": "En klippekopi med markerede spring i blikretning, håndstilling eller rekvisitter.",
+    "keywords": [
+      "continuity",
+      "klip",
+      "kameravinkel",
+      "Videoproducer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "kdenlive",
+        "action": "Placér to egne optagelser af samme handling på tidslinjen. Find det fælles bevægelsespunkt og eksportér billederne lige omkring klippet."
+      },
+      {
+        "step": 2,
+        "resourceId": "gimp",
+        "action": "Læg billederne på hvert sit lag, og sammenlign placeringen af en kop, en hånd eller en stol i forhold til faste kendemærker."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Skriv tidskode, afvigelse og en foreslået ny klipposition. Afprøv ændringen i redigeringen, og se om handlingen fortsat hænger sammen ved normal fart."
+      }
+    ]
+  },
+  {
+    "id": "lever-samme-film-i-bredformat-og-hoejformat",
+    "title": "Lever samme film i bredformat og højformat",
+    "level": "mellem",
+    "skills": [
+      "Beskæring",
+      "videoeksport"
+    ],
+    "formats": [
+      "MP4",
+      "PNG"
+    ],
+    "outcome": "To versioner med tilpasset beskæring, tekstplacering og kontrolleret varighed.",
+    "keywords": [
+      "16:9",
+      "9:16",
+      "sociale medier",
+      "Videoproducer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "kdenlive",
+        "action": "Lav to projektkopier af dit eget materiale med henholdsvis 1920 × 1080 og 1080 × 1920. Flyt beskæring og tekst manuelt i scener med vigtige detaljer nær kanten."
+      },
+      {
+        "step": 2,
+        "resourceId": "ffmpeg",
+        "action": "Aflæs dimensioner og varighed med ffprobe fra FFmpeg-pakken. Udtag et prøvebillede fra hver version ved samme tidspunkt."
+      },
+      {
+        "step": 3,
+        "resourceId": "vlc",
+        "action": "Se begge eksporter fra start til slut, og kontrollér samme slutbillede, læsbar tekst og uændret taletiming på tværs af formater."
+      }
+    ]
+  },
+  {
+    "id": "skriv-en-driftsaendring-til-tre-forskellige-maalgrupper",
+    "title": "Skriv en driftsændring til tre forskellige målgrupper",
+    "level": "begynder",
+    "skills": [
+      "Klarsprog",
+      "målgrupper"
+    ],
+    "formats": [
+      "ODT",
+      "TXT"
+    ],
+    "outcome": "En intern besked, en kort webtekst og en svarskabelon med fælles fakta.",
+    "keywords": [
+      "målgrupper",
+      "budskaber",
+      "driftsinformation",
+      "Kommunikationsrådgiver"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Skriv en faktaboks om ændrede åbningstider med ikrafttræden, sted og eventuelle undtagelser. Markér hvem der ejer oplysningerne."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Lav en version til medarbejdere, en til gæster og en til telefonbetjeningen. Sæt det vigtigste for hver modtager i første linje."
+      },
+      {
+        "step": 3,
+        "resourceId": "kde-kwrite",
+        "action": "Saml versionerne i en tekstfil. Søg efter »næste« og »fra i dag«, erstat relative tidsangivelser med datoer, og tjek hver version mod faktaboksen."
+      }
+    ]
+  },
+  {
+    "id": "efterproev-et-tal-i-en-pressemeddelelse",
+    "title": "Efterprøv et tal i en pressemeddelelse",
+    "level": "mellem",
+    "skills": [
+      "Procentregning",
+      "kildekritik"
+    ],
+    "formats": [
+      "ODS",
+      "ODT"
+    ],
+    "outcome": "En kort presseformulering med genberegning, datakilde og præcis periode.",
+    "keywords": [
+      "presse",
+      "procentpoint",
+      "nøgletal",
+      "Kommunikationsrådgiver"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "statistikbanken",
+        "action": "Find tabellen bag et udsagn om en ændret andel. Gem tabelkode, valgte grupper og begge års værdier."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn forskel i procentpoint og relativ ændring særskilt for et positivt udgangspunkt. Skriv sætningen fra bunden med den korrekte enhed og kreditér Danmarks Statistik."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Læg et udkast i en lokal mappe med link til udtrækket. Lad en kollega genberegne tallet fra linket uden at se dit regneark."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-svarark-til-svaere-spoergsmaal-ved-et-borgermoede",
+    "title": "Lav et svarark til svære spørgsmål ved et borgermøde",
+    "level": "begynder",
+    "skills": [
+      "Interviewteknik",
+      "redigering"
+    ],
+    "formats": [
+      "MD",
+      "PDF"
+    ],
+    "outcome": "Et spørgeark med kilde, kort svar og ansvar for manglende afklaringer.",
+    "keywords": [
+      "borgermøde",
+      "FAQ",
+      "talepunkter",
+      "Kommunikationsrådgiver"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Skriv fem spørgsmål en borger kunne stille til et foreslået byggeri. Sortér dem efter hvad der er besluttet, undersøges eller ligger uden for projektet."
+      },
+      {
+        "step": 2,
+        "resourceId": "plandata-visplaner",
+        "action": "Kontrollér planstatus og dato på det sted spørgsmålene handler om. Gem kilden og citér kun den del du faktisk har verificeret."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Formulér ét kort svar pr. spørgsmål. Ved åbne punkter skal det fremgå hvem der følger op. Læs svarene højt, og fjern løfter der mangler en beslutning."
+      }
+    ]
+  },
+  {
+    "id": "test-om-menunavnene-matcher-brugernes-ord",
+    "title": "Test om menunavnene matcher brugernes ord",
+    "level": "begynder",
+    "skills": [
+      "Informationsarkitektur",
+      "interview"
+    ],
+    "formats": [
+      "SVG",
+      "ODS"
+    ],
+    "outcome": "Et forslag til menupunkter med eksempler på misforståede kategorier.",
+    "keywords": [
+      "kortsortering",
+      "navigation",
+      "ordvalg",
+      "UX-designer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Skriv 12 realistiske opgaver på separate kort uden kategorier. Bed tre testpersoner sortere kortene hver for sig og navngive grupperne."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Notér hvilke kortpar der havner sammen, og sammenlign de tre navneforslag. Find de to kort som oftest skifter gruppe."
+      },
+      {
+        "step": 3,
+        "resourceId": "penpot",
+        "action": "Byg en klikbar menu med de hyppigste ord. Lad en ny testperson placere de to tvetydige opgaver, og notér første valg før du hjælper."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-hvordan-en-bruger-vender-tilbage-fra-en-detaljeside",
+    "title": "Undersøg hvordan en bruger vender tilbage fra en detaljeside",
+    "level": "mellem",
+    "skills": [
+      "Klikbare prototyper",
+      "observation"
+    ],
+    "formats": [
+      "SVG",
+      "ODS"
+    ],
+    "outcome": "Et testnotat om tabte filtre, rulleposition og genfinding af et søgeresultat.",
+    "keywords": [
+      "tilbageknap",
+      "søgeresultater",
+      "brugertest",
+      "UX-designer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "penpot",
+        "action": "Lav to prototyper med en filtreret resultatliste og en åben detalje. Lad kun den ene vende tilbage til samme sted i listen."
+      },
+      {
+        "step": 2,
+        "resourceId": "joplin",
+        "action": "Giv testpersonen en opgave der kræver sammenligning af to fund. Tæl genvalgte filtre og notér det første tegn på at placeringen er tabt."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Skift rækkefølge mellem deltagerne, og sammenhold antal ekstra handlinger. Skriv en konkret anbefaling og oplys hvor mange der afprøvede løsningen."
+      }
+    ]
+  },
+  {
+    "id": "gennemgaa-en-dialogboks-med-tastatur-alene",
+    "title": "Gennemgå en dialogboks med tastatur alene",
+    "level": "mellem",
+    "skills": [
+      "Tilgængelighed",
+      "HTML"
+    ],
+    "formats": [
+      "HTML",
+      "MD"
+    ],
+    "outcome": "En fejlrapport med forventet fokus, faktisk rækkefølge og trin til gentest.",
+    "keywords": [
+      "fokus",
+      "modal",
+      "tastatur",
+      "UX-designer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "mdn-web-docs",
+        "action": "Læs om det indbyggede dialogelement og tastaturbetjening. Definér ønsket fokus ved åbning, lukning og afbrydelse af et lokalt eksempel."
+      },
+      {
+        "step": 2,
+        "resourceId": "obs-studio",
+        "action": "Optag kun prøvevinduet uden private data. Brug Tab, Skift+Tab og Escape, og sæt tidsstempler hvor fokus forsvinder."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Beskriv fejl med tast, forventning og observeret resultat. Gentag efter rettelse og bekræft at fokus vender tilbage til den knap der åbnede dialogen."
+      }
+    ]
+  },
+  {
+    "id": "bevar-soegefiltre-naar-et-link-deles",
+    "title": "Bevar søgefiltre når et link deles",
+    "level": "mellem",
+    "skills": [
+      "JavaScript",
+      "URL-parametre"
+    ],
+    "formats": [
+      "HTML",
+      "JS",
+      "TS"
+    ],
+    "outcome": "En lokal demoside med genskabelig søgetekst, valgt kategori og sidetal.",
+    "keywords": [
+      "deep link",
+      "URLSearchParams",
+      "filter",
+      "Webudvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "mdn-web-docs",
+        "action": "Brug URLSearchParams til at læse og skrive søgeord, kategori og side i adressen. Definér standarder for manglende og ukendte værdier."
+      },
+      {
+        "step": 2,
+        "resourceId": "vite",
+        "action": "Byg en lokal testside med mindst to kategorier. Opdatér URL ved sideskift, og gendan visningen ved navigation tilbage."
+      },
+      {
+        "step": 3,
+        "resourceId": "playwright",
+        "action": "Kopiér en adresse med æ, ø og mellemrum til en ny browserkontekst. Kontrollér både filtre og viste resultater, og prøv også et sidetal uden for intervallet."
+      }
+    ]
+  },
+  {
+    "id": "tilpas-billedfiler-til-mobil-og-stor-skaerm",
+    "title": "Tilpas billedfiler til mobil og stor skærm",
+    "level": "mellem",
+    "skills": [
+      "HTML",
+      "billedbehandling"
+    ],
+    "formats": [
+      "WebP",
+      "HTML"
+    ],
+    "outcome": "Et billedeksempel med flere bredder og en måling af valgte filer.",
+    "keywords": [
+      "responsive images",
+      "srcset",
+      "ydelse",
+      "Webudvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "sharp",
+        "action": "Lav varianter af et eget foto i 480, 960 og 1440 pixel uden at forstørre en mindre original. Hold samme billedforhold."
+      },
+      {
+        "step": 2,
+        "resourceId": "mdn-web-docs",
+        "action": "Skriv en billedmarkering med srcset, sizes, passende alternativ tekst samt højde og bredde. Tilpas sizes til den faktiske spalte."
+      },
+      {
+        "step": 3,
+        "resourceId": "playwright",
+        "action": "Besøg testsiden i friske browserkontekster ved to bredder og samme pixeltæthed. Aflæs currentSrc og kontrollér at mobilvisningen undgår den største fil når en mindre er tilstrækkelig."
+      }
+    ]
+  },
+  {
+    "id": "fang-ugyldige-katalogkort-foer-en-side-bygges",
+    "title": "Fang ugyldige katalogkort før en side bygges",
+    "level": "avanceret",
+    "skills": [
+      "TypeScript",
+      "test"
+    ],
+    "formats": [
+      "JSON",
+      "TS"
+    ],
+    "outcome": "En valideringsrapport som peger på præcis post og felt ved fejl.",
+    "keywords": [
+      "skema",
+      "Zod",
+      "datavalidering",
+      "Webudvikler"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "zod",
+        "action": "Definér et skema med titel, id, tilladte kategorier og et HTTPS-link. Afvis tomme titler efter fjernelse af mellemrum."
+      },
+      {
+        "step": 2,
+        "resourceId": "typescript",
+        "action": "Validér en liste med både korrekte og fejlbehæftede kort. Tilføj en kontrol af gentagne id’er på tværs af listen og skriv feltnavne i fejlrapporten."
+      },
+      {
+        "step": 3,
+        "resourceId": "vitest",
+        "action": "Afprøv en dublet, et manglende felt og en forkert protokol. Kontrollér at en fuldt gyldig liste giver nul fejl og beholder rækkefølgen."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-laesesti-med-tre-svaerhedsgrader",
+    "title": "Lav en læsesti med tre sværhedsgrader",
+    "level": "begynder",
+    "skills": [
+      "Litteratursøgning"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "Et emneark med introduktion, uddybning og et værk til videre læsning.",
+    "keywords": [
+      "læsesti",
+      "fagbog",
+      "formidling",
+      "Bibliotekar"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "lex",
+        "action": "Vælg et emne som byhistorie, og find to centrale ord fra en faglig introduktion. Notér hvad en ny læser bør vide først."
+      },
+      {
+        "step": 2,
+        "resourceId": "bibliotek-dk",
+        "action": "Søg på ordene og vælg en dansk fagbog med relevant målgruppe. Angiv udgave og hvordan læseren finder et eksemplar."
+      },
+      {
+        "step": 3,
+        "resourceId": "directory-of-open-access-books",
+        "action": "Find en forskningsbog med fri fuldtekst og kontrollér sprog og kapiteloversigt."
+      },
+      {
+        "step": 4,
+        "resourceId": "libreoffice",
+        "action": "Skriv ét spørgsmål til hvert trin på et læseark. Åbn alle tre henvisninger i en ny browser, og angiv hvornår et lån kræver biblioteksadgang."
+      }
+    ]
+  },
+  {
+    "id": "ryd-op-i-dubletter-uden-at-blande-bogudgaver",
+    "title": "Ryd op i dubletter uden at blande bogudgaver",
+    "level": "mellem",
+    "skills": [
+      "Metadata",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En liste med sikre dubletter, særskilte udgaver og tvivlsomme match.",
+    "keywords": [
+      "ISBN",
+      "katalogisering",
+      "bogudgave",
+      "Bibliotekar"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openrefine",
+        "action": "Indlæs en lokal testeksport med ISBN, titel, år og format. Fjern bindestreger i en hjælpekolonne og bevar eventuelle indledende nuller."
+      },
+      {
+        "step": 2,
+        "resourceId": "open-library",
+        "action": "Undersøg poster hvor samme titel findes som tryk og e-bog, eller hvor to udgaver har forskellige årstal. Sammenhold med titelbladet hvis muligt."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Giv hver sammenligning en beslutning og en grund. Prøv en oversættelse og en senere udgave som negative kontrolpar før du forener poster."
+      }
+    ]
+  },
+  {
+    "id": "find-samme-klassiker-som-tekst-og-oplaesning",
+    "title": "Find samme klassiker som tekst og oplæsning",
+    "level": "begynder",
+    "skills": [
+      "Bibliografisk søgning"
+    ],
+    "formats": [
+      "MD",
+      "PDF"
+    ],
+    "outcome": "En læsevejledning med kapitelhenvisning, lydspor og forskelle i udgaverne.",
+    "keywords": [
+      "lydbøger",
+      "parallel læsning",
+      "klassikere",
+      "Bibliotekar"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "project-gutenberg",
+        "action": "Vælg en ældre frit tilgængelig originaltekst til læsning i Danmark. Notér forfatter, sprog, kapitel og udgave."
+      },
+      {
+        "step": 2,
+        "resourceId": "librivox",
+        "action": "Find en oplæsning på samme sprog. Lyt til begyndelsen og slutningen af kapitlet og tjek om kapitlerne er delt på samme sted."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Skriv et kort med links til originalerne og et startpunkt i lydfilen. Angiv forskelle i opdeling og tjek at vejledningen fungerer uden at genudgive værkerne."
+      }
+    ]
+  },
+  {
+    "id": "omsaet-en-jobtitel-til-fem-observerbare-arbejdsopgaver",
+    "title": "Omsæt en jobtitel til fem observerbare arbejdsopgaver",
+    "level": "begynder",
+    "skills": [
+      "Jobanalyse",
+      "klarsprog"
+    ],
+    "formats": [
+      "ODS",
+      "ODT"
+    ],
+    "outcome": "Et rolleark med arbejdsopgave, resultat og et konkret eksempel på god udførelse.",
+    "keywords": [
+      "kompetenceprofil",
+      "rollebeskrivelse",
+      "HR",
+      "HR-konsulent"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "o-net-online",
+        "action": "Find en nærliggende amerikansk jobprofil og notér relevante opgavetyper med egne ord. Markér det der kræver lokal afklaring."
+      },
+      {
+        "step": 2,
+        "resourceId": "jobnet",
+        "action": "Læs tre danske stillingsopslag inden for samme funktion. Sammenlign efterspurgte handlinger frem for at kopiere formuleringer."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Skriv fem opgaver med et udsagnsord og et synligt resultat. Få en medarbejder i rollen til at udpege eventuelle opgaver der kun passer til et andet arbejdsmarked."
+      }
+    ]
+  },
+  {
+    "id": "giv-en-ny-kollega-en-afproevelig-foerste-uge",
+    "title": "Giv en ny kollega en afprøvelig første uge",
+    "level": "begynder",
+    "skills": [
+      "Oplæring",
+      "opgavefordeling"
+    ],
+    "formats": [
+      "MD"
+    ],
+    "outcome": "En introduktionsplan med én praktisk leverance pr. dag og en tydelig kontaktrolle.",
+    "keywords": [
+      "onboarding",
+      "oplæring",
+      "ny medarbejder",
+      "HR-konsulent"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "draw-io",
+        "action": "Tegn en almindelig intern arbejdsproces med tre led. Vælg en afgrænset træningsopgave som kan gennemføres med opdigtede oplysninger."
+      },
+      {
+        "step": 2,
+        "resourceId": "super-productivity",
+        "action": "Planlæg observation, guidet øvelse og selvstændig prøve over fem dage. Tilføj ansvarlig kontakt og forventet resultat ved hver opgave."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Lad en kollega prøve dag tre ud fra instruktionen alene. Notér hvor adgange eller begreber manglede, og ret planen før næste opstart."
+      }
+    ]
+  },
+  {
+    "id": "planlaeg-efteruddannelse-med-en-praktisk-afslutning",
+    "title": "Planlæg efteruddannelse med en praktisk afslutning",
+    "level": "mellem",
+    "skills": [
+      "Kursusvurdering"
+    ],
+    "formats": [
+      "ICS"
+    ],
+    "outcome": "Et kursusvalg med tidsbudget, før-opgave og kriterier for overførsel til jobbet.",
+    "keywords": [
+      "efteruddannelse",
+      "kompetenceudvikling",
+      "læringsmål",
+      "HR-konsulent"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openintro",
+        "action": "Find afsnittet om gennemsnit og median i OpenIntro Statistics. Lad medarbejderen først vælge et mål for den typiske ventetid ved 2, 3, 3, 4 og 48 minutter og begrunde valget."
+      },
+      {
+        "step": 2,
+        "resourceId": "class-central",
+        "action": "Find et statistikkursus som alternativ til selvstudie i bogen. Tjek niveau, varighed og vilkår for gratis efteruddannelse hos udbyderen, og vælg ét forløb."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Sæt tid af til forløbet og en ny ventetidsopgave to uger senere. Skriv i kalenderen at medarbejderen skal beregne begge mål og forklare virkningen af en enkelt lang ventetid uden hjælp."
+      }
+    ]
+  },
+  {
+    "id": "sammenhold-et-manuskript-med-den-publicerede-artikel",
+    "title": "Sammenhold et manuskript med den publicerede artikel",
+    "level": "mellem",
+    "skills": [
+      "Akademisk læsning",
+      "versioner"
+    ],
+    "formats": [
+      "ODS"
+    ],
+    "outcome": "En ændringsoversigt over populationsvalg, metode og hovedresultat i to udgaver.",
+    "keywords": [
+      "preprint",
+      "version",
+      "peer review",
+      "Forsker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "arxiv",
+        "action": "Find første offentlige version og notér versionsnummer samt dato. Følg et eventuelt link til udgivelsen."
+      },
+      {
+        "step": 2,
+        "resourceId": "crossref-metadata-search",
+        "action": "Kontrollér DOI, titel og forfattere mod den publicerede version. Vælg et andet eksempel hvis udgaverne ikke kan knyttes entydigt sammen."
+      },
+      {
+        "step": 3,
+        "resourceId": "unpaywall",
+        "action": "Undersøg om den udgivne artikel er åben i en version du kan identificere. Angiv om du sammenligner med et accepteret manuskript eller en forlagsudgave."
+      },
+      {
+        "step": 4,
+        "resourceId": "libreoffice",
+        "action": "Opstil population, metode og hovedresultat med sidehenvisninger i to kolonner. Undlad at tilskrive en ændring fagfællebedømmelse uden dokumentation."
+      }
+    ]
+  },
+  {
+    "id": "genskab-en-tabel-fra-et-aabent-forskningsdatasaet",
+    "title": "Genskab én tabel fra et åbent forskningsdatasæt",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "forskningsmetode"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB",
+      "HTML"
+    ],
+    "outcome": "En reproduktionsnote med dataversion, antal udeladte rækker og forskel fra originalresultatet.",
+    "keywords": [
+      "replikation",
+      "reproducerbarhed",
+      "datasæt",
+      "Forsker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "zenodo",
+        "action": "Find et åbent samfundsvidenskabeligt datasæt med metodebeskrivelse og tilhørende artikel. Gem versionens DOI, filnavn og licens."
+      },
+      {
+        "step": 2,
+        "resourceId": "pandas",
+        "action": "Indlæs data som en ny kopi. Genskab filtrene for én publiceret tabel, og registrér hvor mange rækker der falder fra ved hvert trin."
+      },
+      {
+        "step": 3,
+        "resourceId": "quarto",
+        "action": "Generér en HTML-side med oprindelige og genberegnede nøgletal. Kør igen fra råfilen og adskil afrundingsforskelle fra ændringer i analysegrundlaget."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-kodeark-til-to-uafhaengige-litteraturlaesere",
+    "title": "Lav et kodeark til to uafhængige litteraturlæsere",
+    "level": "mellem",
+    "skills": [
+      "Litteratursøgning",
+      "kvalitativ kodning"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En kodemanual med eksempler, aftalte undtagelser og mål for enighed.",
+    "keywords": [
+      "dobbeltkodning",
+      "scoping review",
+      "kodemanual",
+      "Forsker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "zotero",
+        "action": "Udtag ti frit læsbare forskningsresuméer med entydige referencer. Eksportér id’er og titler uden at dele eventuelle private noter."
+      },
+      {
+        "step": 2,
+        "resourceId": "joplin",
+        "action": "Definér én observerbar egenskab, fx om en sammenligningsgruppe nævnes. Skriv et klart ja-eksempel, et nej-eksempel og en regel for tvivl."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Lad to læsere kode uafhængigt. Mål enigheden før fælles drøftelse, bevar begge oprindelige svar og afprøv den reviderede regel på nye resuméer."
+      }
+    ]
   }
 ]

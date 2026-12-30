@@ -27,8 +27,9 @@ function limit(label, pattern, maxKiB) {
   if (!entries.length || kib > maxKiB) throw Error('Size check failed: ' + label)
 }
 limit('JavaScript and CSS', /^assets\/.*\.(js|css)$/, 96)
-limit('Catalog', /^data\/index-/, 512)
-limit('HTML, all assets and catalog', /^(index\.html|assets\/|data\/index-)/, 864)
+// 5,000 entries at a maximum of 157 compressed bytes per entry, including guides.
+limit('Catalog', /^data\/index-/, 768)
+limit('HTML, all assets and catalog', /^(index\.html|assets\/|data\/index-)/, 960)
 if (!content.has('index.html')) throw Error('Missing index.html')
 
 // Only the public Pages site and the project's loopback preview are valid.

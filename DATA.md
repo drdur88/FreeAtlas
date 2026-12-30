@@ -67,3 +67,9 @@ Følg [udgivelsesvejledningen](DEPLOYMENT.md). På drdur88/FreeAtlas starter et 
 Modellen forudsætter et offentligt, ikke-kommercielt opslagsværk på GitHubs medfølgende domæne. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) har en grænse på 1 GB for det udgivne websted, en vejledende trafikgrænse på 100 GB om måneden og ti minutters tidsgrænse for deployment. Pages er uegnet til webshop og kommerciel SaaS.
 
 Brug standardrunneren på Linux. [GitHub Actions](https://docs.github.com/en/billing/concepts/product-billing/github-actions) inkluderer standardrunnere i offentlige projekter. Større runnere kan koste penge. GitHub Free har bl.a. 500 MB inkluderet lager til artefakter, delt med Packages. Pages-pakken gemmes én dag. Hold øje med lagerforbrug og grænser, og undlad betalte tilvalg. Kontrollér vilkårene igen før aktivering.
+
+## Felter i version 2.0
+
+`resources.json` indeholder `usage` med en dansk `scope`, en HTTPS-adresse i `source`, kontroldato i `checkedAt` og `basis` med værdien `license`, `terms` eller `unresolved`. Sidstnævnte skal svare til `commercial: null`. Andre værdier giver aldrig i sig selv ubegrænset brug. `dataset` i linkstatus betyder, at en tilknyttet datafil eller et API-udtræk er prøvet direkte. Det er adskilt fra en test af den grafiske tabelbrugerflade.
+
+I `professions.json` har hver kasse et stabilt id, titel, fagområde, beskrivelse, nøgleord, ressource-id’er og guide-id’er. Alle trin i kassens guides skal pege på medlemmer af samme kasse. Bygning, skemakontrol og browserprøver læser samme data. Se [udgivelsesvejledningen](DEPLOYMENT.md) for kommandoerne.

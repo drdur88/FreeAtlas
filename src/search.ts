@@ -21,7 +21,7 @@ export function parseQuery(q: string, onlyKey?: keyof Filters) {
   const filters: Filters = {}
   let text = q
   // These names contain a search operator as part of the actual title.
-  if (/^(offline gpx|osm dashboard \(offline\))$/i.test(q.trim()))return {text:q.trim(),filters}
+  if (/^.+ til erhverv · \S+$/i.test(q.trim()) || /^(offline gpx|osm dashboard \(offline\))$/i.test(q.trim()))return {text:q.trim(),filters}
   for (const [key, value, pattern] of intents) {
     if ((onlyKey && key !== onlyKey)||filters[key]) continue
     text = text.replace(pattern, () => {
@@ -50,6 +50,10 @@ export function matches(card: Card, filters: Filters): boolean {
   for (const key of booleanFields) {
     const value = filters[key]
     if (!value) continue
+    if (key==='commercial' && value==='unknown') {
+      if(card.commercial!==null)return false
+      continue
+    }
     if (value !== 'yes' && value !== 'no') return false
     if (card[key] !== (value === 'yes')) return false
   }

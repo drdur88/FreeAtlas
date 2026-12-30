@@ -1,5 +1,5 @@
 export type Truth = boolean | null
-export type LinkStatus = 'readable' | 'web_read' | 'app_shell' | 'unconfirmed' | 'listed' | 'source'
+export type LinkStatus = 'readable' | 'web_read' | 'app_shell' | 'unconfirmed' | 'listed' | 'source' | 'dataset'
 export interface Resource {
   id: string
   name: string
@@ -17,6 +17,7 @@ export interface Resource {
   login: Truth
   creditCard: Truth
   commercial: Truth
+  usage: {source:string, scope:string, basis:'terms'|'license'|'unresolved', checkedAt:string}
   license: string | null
   api: Truth
   download: Truth
@@ -58,7 +59,11 @@ export type Workflow = {
 export type Collection = {id:string, title:string, summary:string, resourceIds:string[]}
 export type Topic = {id:string,name:string,count:number,keywords:string[]}
 export type Category = Topic & {subcategories: Topic[]}
+export type Profession = {
+  id:string, title:string, sector:string, description:string, keywords:string[], resourceIds:string[], guideIds:string[]
+}
 export interface Catalog {
+  professions: Profession[]
   entries: SearchEntry[]
   guides: Workflow[]
   categories: Category[]
@@ -69,5 +74,5 @@ export interface Catalog {
 }
 export interface Manifest {
   labels:Record<string,string>
-  index:string, parts:string[], start:Card[], total:number, topics:number, guides:number, access:Record<string,string>
+  index:string, parts:string[], start:Card[], total:number, topics:number, professions:number, guides:number, access:Record<string,string>
 }

@@ -2,7 +2,7 @@ import type { Resource, Card } from './types.ts'
 import { byId, meta, data } from './catalog.ts'
 import { termLabels } from './needs.ts'
 import { folderPicker } from './folders.ts'
-import { e, icon, external, date, kinds, lang, upper, statusLabel, manualStatus, share, saveButton, compareButton } from './ui.ts'
+import { e, usageLabel, icon, external, date, kinds, lang, upper, statusLabel, manualStatus, share, saveButton, compareButton } from './ui.ts'
 const unknown='Ikke oplyst'
 function show(value:string|boolean|string[]|null|undefined){
   if(value==null)return unknown
@@ -18,14 +18,14 @@ function facts(r:Resource){
     'Offline':r.offline,'Platform':r.platforms,
     'Browser':web?'Web angivet':web===false?'Web ikke angivet':null,
     'Installation':web?'Webadgang':desktop&&r.download?'Lokalt program til download':null,
-    'Kommerciel brug':r.commercial,'Licens':r.license,'Begrænsning':r.limitations,
+    'Kommerciel brug':r.commercial,'Vilkår for erhverv':r.usage.scope,'Licens':r.license,'Begrænsning':r.limitations,
     'Sprog':r.languages?.map(code=>upper(lang.of(code)??code)),'Niveau':upper(r.difficulty),
     'Download':r.download,'API':r.api,'Type':kinds[r.kind],
     'Betalte alternativer':r.paidAlternatives
   }
 }
 function reuse(r:Resource){
-  if(!r.license?.startsWith('CC BY'))return ''
+  if(!r.license?.startsWith('CC BY')||r.commercial===null)return ''
   const nc=r.license.includes('-NC'),nd=r.license.includes('-ND'),sa=r.license.includes('-SA')
   return `<details><summary>Hvad må jeg med materialet?</summary>
     <p>For materiale omfattet af ${e(r.license)} skal du angive ophaver, linke til licensen og oplyse om ændringer.</p>
@@ -49,6 +49,7 @@ export function info(){
   return `<h2 id="modalHeading">Kilder og privatliv</h2>
     <p>FreeAtlas samler værktøjer, data og viden med mindst én dokumenteret gratis anvendelse. Se kilder og kontroldato under Detaljer på hvert kort.</p>
     <h3>Hvad er gratis?</h3>
+    <p>Et opslag svarer til et værktøj, en tjeneste, et selvstændigt datasæt, et materiale eller et kodebibliotek. Fagkasser og guides er ikke talt med.</p>
     <p>Gratis læsning giver ikke automatisk ret til at genbruge materialet. Et åbent program kan kræve betalt drift. Tjek altid den aktuelle pris, kvote og licens hos udbyderen.</p>
     <p>Søgning vægter navn og opgave. Ved samme relevans indgår eventuelle redaktionelle vurderinger. Nye opslag har ingen tildelt karakter.</p>
     <h3>Sådan er kilderne kontrolleret</h3><p>Vi skelner mellem udgiverens oplysninger, registre, offentlige indholdsoversigter og supplerende universitetskilder. Et læsbart link siger alene noget om adgangen til siden. Programmer og kontokrav hos eksterne tjenester er ikke alle afprøvet. Afgræns med Flere filtre for at se bestemte kildetyper eller læsbare links.</p>
@@ -65,13 +66,18 @@ export function details(r:Resource,c:Card){
   const manual=a?.manual
   const rights=data.extras?.rights.filter(x=>x.resourceId===r.id)??[]
   const tips=data.extras?.tips.filter(x=>x.resourceId===r.id)??[]
-  const factList=Object.entries(facts(r)).filter(([k])=>!['Begrænsning','Adgang','Betalte alternativer'].includes(k))
+  const factList=Object.entries(facts(r)).filter(([k])=>!['Begrænsning','Adgang','Betalte alternativer','Vilkår for erhverv'].includes(k))
   return `<h2 id="modalHeading">${e(r.name)}</h2><p class="lead">${e(r.description)}</p>
     <div class="row primary-row">${external(r.directUrl,'Åbn '+r.name,'primary')}${saveButton(c)}${compareButton(c)}${share()}</div>
     ${folderPicker(c.id)}
     <section class="conditions"><h3>Gratis adgang og vilkår</h3>
       <p>${e(facts(r).Adgang)}.</p><p>${e(r.limitations)}</p>
       ${c.tags?.length?`<p>${e(c.tags.map(k=>termLabels[k]??k).join(' · '))}</p>`:''}</section>
+    <section class="use-scope" data-usage="${r.usage.basis}">
+      <h3>${icon('BriefcaseBusiness')} ${usageLabel(r)}</h3>
+      <p>${e(r.usage.scope)}</p>
+      <p class="note">${external(r.usage.source,r.usage.basis==='unresolved'?'Se kilden':r.usage.basis==='terms'?'Se vilkårene':'Se licensgrundlaget')} · ${date(r.usage.checkedAt)}</p>
+    </section>
     ${reuse(r)}
     ${rights.map(x=>`<a data-go class="link guide-link" href="?view=rights&amp;right=${x.id}">Kend dine rettigheder · ${e(x.title)}</a>`).join('')}
     ${tips.map(x=>`<a data-go class="link guide-link" href="?view=tips&amp;tip=${x.id}">Vidste du? · ${e(x.title)}</a>`).join('')}
@@ -87,6 +93,7 @@ export function details(r:Resource,c:Card){
     ${related.length?`<h3>Relaterede ressourcer</h3><div class="chips">${related.map(x=>`<button class="chip" data-r="${x.id}">${e(x.name)} ${icon('ArrowRight')}</button>`).join('')}</div>`:''}
     <h3>Kilder og linkstatus</h3><p>${c.proof==='registry'?'Registeroplysninger':c.proof==='reference'?'Supplerende universitetskilde':c.proof==='contents'?'Offentlig indholdsoversigt':c.proof==='pending'?'Tidligere dokumentation · ny kontrol af vilkår udestår':'Udgiverens dokumentation'} · ${date(v.checkedAt)}</p>
     ${a?`<p>${manual?'':`Kildekontrol ${date(a.checkedAt)} · ${a.sourcesRead} af ${a.sourcesTotal} kilder kunne læses automatisk. `}${e(a.note===manual?.note?'':a.note??'')}</p>${a.source&&!r.sources.includes(a.source)?external(a.source,'Supplerende kilde'):''}`:''}
+    ${status==='dataset'?'<p>Den underliggende datafil eller et udsnit er kontrolleret. Visningen på udgiverens hjemmeside kan kræve JavaScript.</p>':''}
     ${status==='listed'?'<p>Kontrolleret mod udgiverens register. Funktioner og installation er ikke afprøvet.</p>':''}
     ${v.evidence!==r.limitations?`<p>${e(v.evidence)}</p>`:''}
     <ol>${r.sources.map(url=>`<li>${external(url,url)}</li>`).join('')}</ol>

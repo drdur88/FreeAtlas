@@ -4,13 +4,23 @@ import { bucket } from './bucket.ts'
 import { createSearchAsync, yieldToBrowser } from './search.ts'
 
 export const meta=manifest as Manifest
-export let data:Catalog={categories:[],collections:[],guides:[],published:{},entries:[]}
+export let data:Catalog={categories:[],professions:[],collections:[],guides:[],published:{},entries:[]}
 export let byId=new Map<string,Card>(meta.start.map(c=>[c.id,c]))
 export let search:Awaited<ReturnType<typeof createSearchAsync>>|undefined
 export let offline=false
 const cache=new Map<number,Promise<Resource[]>>()
 
+// An optional single-file preview stores the same content-addressed chunks.
+// Decompress only the requested part. No external request is needed to search.
+export const bundled=document.getElementById('atlas-bundle')!==null
+let embedded:Record<string,string>|undefined
 async function json<T>(file:string):Promise<T>{
+  if(bundled){
+    const files=embedded??=JSON.parse(document.getElementById('atlas-bundle')!.textContent!) as Record<string,string>
+    const bytes=Uint8Array.from(atob(files[file]),c=>c.charCodeAt(0))
+    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))
+    return new Response(stream).json()
+  }
   const controller = new AbortController()
   const timeout = setTimeout(() => controller.abort(), 15_000)
   try {
@@ -25,10 +35,10 @@ async function json<T>(file:string):Promise<T>{
 // The build validates the full schema. Reject incomplete responses before
 // exposing maps, filters and references to the UI on a partial deployment.
 function checkCatalog(next:Catalog) {
-  const {entries, categories, collections, guides, published, extras} = next
+  const {entries, professions, categories, collections, guides, published, extras} = next
   const id = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
   if (!Array.isArray(entries) || !entries.length || !Array.isArray(categories) || !categories.length ||
-      !Array.isArray(collections) || !Array.isArray(guides) || !published || typeof published !== 'object' ||
+      !Array.isArray(professions) || professions.length!==meta.professions || !Array.isArray(collections) || !Array.isArray(guides) || !published || typeof published !== 'object' ||
       (extras && (!Array.isArray(extras.rights) || !Array.isArray(extras.tips) ||
         !Array.isArray(extras.municipalities) || !extras.profiles))) throw Error('Ufuldstændigt katalog')
   const cards = new Map<string, Card>()
@@ -39,7 +49,10 @@ function checkCatalog(next:Catalog) {
         !Array.isArray(card.keywords) || !Array.isArray(card.useCases)) throw Error('Ugyldig ressource')
     cards.set(card.id, card)
   }
-  if (guides.some(g => !id.test(g.id) || !g.steps.length || g.steps.some(s => !cards.has(s.resourceId))) ||
+  const guideIds=new Set(guides.map(g=>g.id))
+  if (professions.some(k=>!id.test(k.id)||!k.resourceIds.length||!k.guideIds.length||
+      k.resourceIds.some(r=>!cards.has(r))||k.guideIds.some(g=>!guideIds.has(g))) ||
+      guides.some(g => !id.test(g.id) || !g.steps.length || g.steps.some(s => !cards.has(s.resourceId))) ||
       collections.some(c => !id.test(c.id) || !c.resourceIds.length || c.resourceIds.some(k => !cards.has(k))) ||
       extras?.rights.some(r => !id.test(r.id) || !cards.has(r.resourceId)) ||
       extras?.tips.some(t => !id.test(t.id) || !cards.has(t.resourceId))) throw Error('Ugyldig henvisning')
@@ -68,7 +81,7 @@ export async function detail(id:string) {
   if(!cache.has(part)) cache.set(part,json<Resource[]>(meta.parts[part]).then(rows => {
     if (!Array.isArray(rows) || !rows.length || rows.some(r => !r.id || !r.name ||
       !r.directUrl?.startsWith('https://') || !r.verification?.link ||
-      !Array.isArray(r.sources) || !Array.isArray(r.related) || !Array.isArray(r.useCases))) {
+      !r.usage?.source?.startsWith('https://') || !r.usage.scope || !Array.isArray(r.sources) || !Array.isArray(r.related) || !Array.isArray(r.useCases))) {
       throw Error('Ufuldstændige detaljer')
     }
     return rows

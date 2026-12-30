@@ -1,5 +1,7 @@
 # Kvalitetssikring af FreeAtlas
 
+> Historisk rapport for den tidligere udgave. [Se kontrollen af version 2.0](research/KONTROL.md).
+
 ## Produktionsbygning, 30. december 2026
 
 Disse kontroller er udført på den lokale udgivelseskandidat til [FreeAtlas](https://drdur88.github.io/FreeAtlas/). Se [Pages-kørslerne](https://github.com/drdur88/FreeAtlas/actions/workflows/pages.yml) for Linux-bygning og udfald af hver offentlig udgivelse. Jobbet verify sammenligner site og arkiv byte for byte og kører centrale brugerrejser på den offentlige adresse.
