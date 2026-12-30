@@ -1,0 +1,5535 @@
+[
+  {
+    "id": "lav-et-kort-over-ladestandere-i-danmark",
+    "title": "Lav et kort over ladestandere i Danmark",
+    "level": "mellem",
+    "skills": [
+      "Kortlag og tabeller"
+    ],
+    "formats": [
+      "GeoJSON",
+      "PDF"
+    ],
+    "outcome": "Et kort med dato, kilde og afgrænsning.",
+    "keywords": [
+      "electric vehicle charging",
+      "map",
+      "geodata",
+      "København"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openstreetmap",
+        "action": "Find en kommune, og vælg et overskueligt udsnit."
+      },
+      {
+        "step": 2,
+        "resourceId": "overpass-turbo",
+        "action": "Zoom til samme område her, åbn guiden, søg efter amenity=charging_station og eksportér GeoJSON."
+      },
+      {
+        "step": 3,
+        "resourceId": "qgis",
+        "action": "Indlæs laget, kontrollér stikprøver og eksportér et kort med OpenStreetMap-kreditering."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-to-satellitbilleder-af-samme-sted",
+    "title": "Sammenlign to satellitbilleder af samme sted",
+    "level": "mellem",
+    "skills": [
+      "Kortlæsning"
+    ],
+    "formats": [
+      "GeoTIFF",
+      "PNG"
+    ],
+    "outcome": "Et før- og efterkort med ens målestok.",
+    "keywords": [
+      "satellite imagery",
+      "historiske satellitbilleder",
+      "Sentinel"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "copernicus-data-space-ecosystem",
+        "action": "Vælg to Sentinel-2-scener fra samme årstid med lavt skydække. Notér optagedatoer."
+      },
+      {
+        "step": 2,
+        "resourceId": "qgis",
+        "action": "Åbn de to rasterlag, brug samme farveskala og beskær til samme udsnit."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Placér de eksporterede billeder side om side med dato og kilde."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-animationsfilm-i-3d",
+    "title": "Lav en animationsfilm i 3D",
+    "level": "avanceret",
+    "skills": [
+      "Storyboard",
+      "3D-modellering",
+      "videoklip"
+    ],
+    "formats": [
+      "PNG",
+      "BLEND",
+      "WAV",
+      "MP4"
+    ],
+    "outcome": "En original kortscene med eget lydspor.",
+    "keywords": [
+      "animation",
+      "film",
+      "3D",
+      "movie"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "krita",
+        "action": "Tegn fire storyboardbilleder med kameraretning."
+      },
+      {
+        "step": 2,
+        "resourceId": "poly-haven",
+        "action": "Hent et CC0-lyskort og en tekstur til scenen."
+      },
+      {
+        "step": 3,
+        "resourceId": "blender",
+        "action": "Byg scenen, animér en original figur og gengiv en PNG-sekvens."
+      },
+      {
+        "step": 4,
+        "resourceId": "audacity",
+        "action": "Optag dine egne lyde og eksportér WAV."
+      },
+      {
+        "step": 5,
+        "resourceId": "kdenlive",
+        "action": "Saml billedsekvens og lyd, og eksportér filmen til MP4."
+      }
+    ]
+  },
+  {
+    "id": "klip-et-interview-med-undertekster",
+    "title": "Klip et interview med undertekster",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende videoklip"
+    ],
+    "formats": [
+      "WAV",
+      "MP4",
+      "SRT"
+    ],
+    "outcome": "Et interview med en separat undertekstfil.",
+    "keywords": [
+      "video",
+      "subtitles",
+      "interview"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "audacity",
+        "action": "Justér taleniveau på en kopi af optagelsen."
+      },
+      {
+        "step": 2,
+        "resourceId": "kdenlive",
+        "action": "Synkronisér lyden, klip interviewet færdigt og eksportér videoen."
+      },
+      {
+        "step": 3,
+        "resourceId": "subtitle-edit",
+        "action": "Tekst den færdige film, ret linjeskift og gem undertekster som SRT."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-graf-fra-en-csv-uden-kode",
+    "title": "Lav en graf fra en CSV uden kode",
+    "level": "begynder",
+    "skills": [
+      "Brug af regneark"
+    ],
+    "formats": [
+      "CSV",
+      "SVG",
+      "PDF"
+    ],
+    "outcome": "En redigerbar grafik til en rapport.",
+    "keywords": [
+      "chart",
+      "spreadsheet",
+      "ingen kode",
+      "diagram"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Kontrollér kolonnenavne og decimaltegn i Calc og gem som UTF-8 CSV."
+      },
+      {
+        "step": 2,
+        "resourceId": "rawgraphs",
+        "action": "Indlæs tabellen, vælg diagram og træk felter til akserne. Hent SVG."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Tilføj en konkluderende titel, enhed og kilde, og gem som PDF."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-dansk-befolkningsudvikling",
+    "title": "Undersøg dansk befolkningsudvikling",
+    "level": "begynder",
+    "skills": [
+      "Procenter og regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "En figur over et sammenligneligt udsnit af kommuner.",
+    "keywords": [
+      "population",
+      "Danmark",
+      "statistik"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "statistikbanken",
+        "action": "Find en befolkningstabel. Vælg samme aldersgruppe, kvartal og måleenhed hvert år for tre kommuner."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn hvert indeks som 100 × årets tal / basisårets tal med samme basisår."
+      },
+      {
+        "step": 3,
+        "resourceId": "rawgraphs",
+        "action": "Vis serierne sammen, og markér at de er indekserede."
+      }
+    ]
+  },
+  {
+    "id": "analyser-verdensoekonomien-over-tid",
+    "title": "Analysér verdensøkonomien over tid",
+    "level": "mellem",
+    "skills": [
+      "Økonomiske nøgletal"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "PNG"
+    ],
+    "outcome": "En sammenligning af realvæksten i tre lande.",
+    "keywords": [
+      "world economy",
+      "BNP",
+      "makroøkonomi"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "world-bank-open-data",
+        "action": "Vælg samme indikator for årlig real BNP-vækst og samme år for alle lande."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Fjern tomme år og saml landekoder, uden at erstatte manglende tal med nul."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Indsæt et linjediagram med fælles akse og kilde til indikatorens definition."
+      }
+    ]
+  },
+  {
+    "id": "test-en-prognose-med-historiske-dataversioner",
+    "title": "Test en prognose med historiske dataversioner",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "tidsserier"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB"
+    ],
+    "outcome": "En fejlmåling uden brug af senere revisioner i træningsdata.",
+    "keywords": [
+      "forecast",
+      "økonomiske prognoser",
+      "look-ahead bias"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "alfred",
+        "action": "Hent en historisk version af en serie, og registrér offentliggørelsesdatoen."
+      },
+      {
+        "step": 2,
+        "resourceId": "pandas",
+        "action": "Afgræns træningsdata til værdier tilgængelige på skæringsdatoen."
+      },
+      {
+        "step": 3,
+        "resourceId": "statsforecast",
+        "action": "Tilpas en naiv prognose og en alternativ model med samme horisont."
+      },
+      {
+        "step": 4,
+        "resourceId": "fred",
+        "action": "Hent senere observationer og notér revisionsdatoen."
+      },
+      {
+        "step": 5,
+        "resourceId": "pandas",
+        "action": "Beregn den gennemsnitlige absolutte fejl for hver model på de samme observationer."
+      }
+    ]
+  },
+  {
+    "id": "find-forskningsartikler-til-et-speciale",
+    "title": "Find forskningsartikler til et speciale",
+    "level": "begynder",
+    "skills": [
+      "Nøgleord og kildekritik"
+    ],
+    "formats": [
+      "DOI",
+      "RIS",
+      "BibTeX"
+    ],
+    "outcome": "En kommenteret bibliografi med søgestrategi.",
+    "keywords": [
+      "literature review",
+      "forskning",
+      "find artikler",
+      "thesis"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openalex",
+        "action": "Prøv to søgeudtryk, og gem dato og udvælgelseskriterier."
+      },
+      {
+        "step": 2,
+        "resourceId": "unpaywall",
+        "action": "Kontrollér mulige åbne udgaver af udvalgte artikler via deres DOI."
+      },
+      {
+        "step": 3,
+        "resourceId": "zotero",
+        "action": "Gem referencer, fjern dubletter og skriv en note om relevans pr. artikel."
+      }
+    ]
+  },
+  {
+    "id": "laer-astrofysik-gennem-et-konkret-eksempel",
+    "title": "Lær astrofysik gennem et konkret eksempel",
+    "level": "begynder",
+    "skills": [
+      "Engelsklæsning"
+    ],
+    "formats": [
+      "HTML",
+      "PDF"
+    ],
+    "outcome": "En forklaring af et observeret himmelfænomen med egne ord.",
+    "keywords": [
+      "astronomy",
+      "stars",
+      "stjerner",
+      "rummet"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openstax",
+        "action": "Find kapitlet om stjerner i en åben astronomibog og formulér ét spørgsmål."
+      },
+      {
+        "step": 2,
+        "resourceId": "stellarium-web",
+        "action": "Vælg dit område og find en klar stjerne og notér dens placering og tidspunkt."
+      },
+      {
+        "step": 3,
+        "resourceId": "astronomy-picture-of-the-day",
+        "action": "Find en relevant observation og sammenhold forklaringen med bogens model."
+      }
+    ]
+  },
+  {
+    "id": "laer-lineaer-algebra-visuelt",
+    "title": "Lær lineær algebra visuelt",
+    "level": "begynder",
+    "skills": [
+      "Basal algebra"
+    ],
+    "formats": [
+      "HTML",
+      "IPYNB"
+    ],
+    "outcome": "Et eksempel der forbinder en matrix med dens geometriske effekt.",
+    "keywords": [
+      "linear algebra",
+      "matematik",
+      "egenvektorer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "3blue1brown",
+        "action": "Se forklaringen om lineære transformationer og forudsig hvad der sker med en enhedsvektor."
+      },
+      {
+        "step": 2,
+        "resourceId": "geogebra",
+        "action": "Tegn to basisvektorer og undersøg effekten af at ændre deres retning."
+      },
+      {
+        "step": 3,
+        "resourceId": "numpy",
+        "action": "Kontrollér dit eksempel med matrixmultiplikation og skriv en kort forklaring."
+      }
+    ]
+  },
+  {
+    "id": "traen-din-foerste-ai-model-gratis",
+    "title": "Træn din første AI-model gratis",
+    "level": "mellem",
+    "skills": [
+      "Python",
+      "grundlæggende statistik"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB"
+    ],
+    "outcome": "En reproducerbar klassifikation med et separat testsæt.",
+    "keywords": [
+      "train AI",
+      "ML",
+      "maskinlæring",
+      "modeltræning"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "uci-machine-learning-repository",
+        "action": "Hent Iris-datasættet og læs felternes betydning."
+      },
+      {
+        "step": 2,
+        "resourceId": "google-colab",
+        "action": "Åbn en notebook, indlæs data og fastlås en tilfældig startværdi."
+      },
+      {
+        "step": 3,
+        "resourceId": "scikit-learn",
+        "action": "Del data før tilpasning og sammenlign en simpel baseline med en klassifikator på testsættet."
+      }
+    ]
+  },
+  {
+    "id": "forklar-en-usaedvanlig-observation",
+    "title": "Forklar en usædvanlig observation",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "anomalidetektion",
+      "modelvalidering"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB",
+      "SVG"
+    ],
+    "outcome": "En lokal forklaring med en følsomhedstest.",
+    "keywords": [
+      "XAI",
+      "explain outliers",
+      "anomalier",
+      "SHAP"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pyod",
+        "action": "Træn en detektor på referenceobservationer og udvælg en høj score fra holdout-data."
+      },
+      {
+        "step": 2,
+        "resourceId": "shap",
+        "action": "Forklar den numeriske score som funktion med en lille referencegruppe. Gentag med en anden gruppe."
+      },
+      {
+        "step": 3,
+        "resourceId": "matplotlib",
+        "action": "Vis stabile og ustabile bidrag hver for sig, og undgå kausale konklusioner."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-to-modelforklaringer",
+    "title": "Sammenlign to modelforklaringer",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "klassifikation"
+    ],
+    "formats": [
+      "IPYNB",
+      "CSV"
+    ],
+    "outcome": "En vurdering af hvilke input der påvirker en klassifikation lokalt.",
+    "keywords": [
+      "XAI",
+      "explainability",
+      "LIME",
+      "kontrafaktisk"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "scikit-learn",
+        "action": "Træn en lille klassifikator og vælg én testobservation."
+      },
+      {
+        "step": 2,
+        "resourceId": "lime",
+        "action": "Forklar samme observation flere gange og registrér variationen."
+      },
+      {
+        "step": 3,
+        "resourceId": "dice",
+        "action": "Fastlås uforanderlige felter og undersøg mulige alternative udfald. Vurdér om ændringerne er realistiske."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-emner-i-aabne-tekster",
+    "title": "Undersøg emner i åbne tekster",
+    "level": "avanceret",
+    "skills": [
+      "Python",
+      "NLP"
+    ],
+    "formats": [
+      "TXT",
+      "CSV",
+      "HTML"
+    ],
+    "outcome": "En efterprøvet oversigt over tilbagevendende emner.",
+    "keywords": [
+      "topic modelling",
+      "NLP",
+      "tekstanalyse"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "wikisource",
+        "action": "Vælg en tekst med passende rettigheder og opdel den i meningsfulde afsnit."
+      },
+      {
+        "step": 2,
+        "resourceId": "sentence-transformers",
+        "action": "Beregn én vektor pr. afsnit med en model der understøtter sproget."
+      },
+      {
+        "step": 3,
+        "resourceId": "bertopic",
+        "action": "Gruppér afsnittene og navngiv emner ud fra stikprøver fra hver gruppe."
+      }
+    ]
+  },
+  {
+    "id": "byg-en-soegemaskine-uden-server",
+    "title": "Byg en søgemaskine uden server",
+    "level": "avanceret",
+    "skills": [
+      "JavaScript",
+      "HTML"
+    ],
+    "formats": [
+      "JSON",
+      "JS",
+      "HTML"
+    ],
+    "outcome": "En delbar katalogside med lokal søgning.",
+    "keywords": [
+      "local search",
+      "søgefelt",
+      "static site"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "ajv",
+        "action": "Validér felter med JSON Schema. Brug ajv-formats til URI og kræv HTTPS med et mønster."
+      },
+      {
+        "step": 2,
+        "resourceId": "minisearch",
+        "action": "Indeksér navn, opgave og synonymer med forskellige vægte."
+      },
+      {
+        "step": 3,
+        "resourceId": "vite",
+        "action": "Byg statiske filer med korrekt basissti og afprøv uden netværkskald til søgetjenester."
+      },
+      {
+        "step": 4,
+        "resourceId": "github-pages",
+        "action": "Udgiv dit eget godkendte offentlige demoindhold og tjek delbare søgeresultater."
+      }
+    ]
+  },
+  {
+    "id": "design-en-tilgaengelig-hjemmeside",
+    "title": "Design en tilgængelig hjemmeside",
+    "level": "begynder",
+    "skills": [
+      "Visuel prioritering"
+    ],
+    "formats": [
+      "SVG",
+      "PNG",
+      "Penpot"
+    ],
+    "outcome": "En klikbar skitse af en søgeside til mobil og desktop.",
+    "keywords": [
+      "webdesign",
+      "UX",
+      "prototype",
+      "accessibility"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Skitsér søgning, resultat og tom tilstand uden farver."
+      },
+      {
+        "step": 2,
+        "resourceId": "penpot",
+        "action": "Forbind søgning, resultat og tom tilstand i en prototype med synlig fokusmarkering. Afprøv mobil og desktop i forhåndsvisning."
+      },
+      {
+        "step": 3,
+        "resourceId": "webaim-contrast-checker",
+        "action": "Test tekst og baggrund i begge temaer, og opdatér skitsen."
+      }
+    ]
+  },
+  {
+    "id": "forvandl-en-pdf-tabel-til-et-datasaet",
+    "title": "Forvandl en PDF-tabel til et datasæt",
+    "level": "mellem",
+    "skills": [
+      "Python",
+      "tabeller"
+    ],
+    "formats": [
+      "PDF",
+      "CSV"
+    ],
+    "outcome": "Et valideret ark med sidetal og dokumenterede rettelser.",
+    "keywords": [
+      "PDF table extraction",
+      "udtræk",
+      "data cleaning"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pdfplumber",
+        "action": "Udtræk en tabel fra en digital PDF og behold kilde og sidetal."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Normalisér tusindtalsseparatorer og markér tomme felter."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Kontrollér rækkeantal og hovedtotaler mod originalen før eksport."
+      }
+    ]
+  },
+  {
+    "id": "skriv-en-rapport-der-kan-genskabes",
+    "title": "Skriv en rapport der kan genskabes",
+    "level": "mellem",
+    "skills": [
+      "Markdown",
+      "Python eller R"
+    ],
+    "formats": [
+      "IPYNB",
+      "BibTeX",
+      "QMD",
+      "HTML"
+    ],
+    "outcome": "En rapport hvor figurer beregnes ved hver kørsel.",
+    "keywords": [
+      "reproducible research",
+      "opgave",
+      "rapport"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "jupyterlab",
+        "action": "Afprøv analysen og kontrollér at koden virker fra en ren start."
+      },
+      {
+        "step": 2,
+        "resourceId": "zotero",
+        "action": "Eksportér de anvendte kilder i BibTeX-format."
+      },
+      {
+        "step": 3,
+        "resourceId": "quarto",
+        "action": "Saml kode, brødtekst og referencer og generér HTML på ny."
+      }
+    ]
+  },
+  {
+    "id": "simuler-koeen-i-en-cafe",
+    "title": "Simulér køen i en café",
+    "level": "mellem",
+    "skills": [
+      "Python",
+      "sandsynlighedsregning"
+    ],
+    "formats": [
+      "CSV",
+      "IPYNB",
+      "PNG"
+    ],
+    "outcome": "Et skøn over ventetid med én eller to medarbejdere.",
+    "keywords": [
+      "simulation",
+      "queue",
+      "ventetid",
+      "kapacitet"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "numpy",
+        "action": "Generér ankomsttider og betjeningstider med fast startværdi."
+      },
+      {
+        "step": 2,
+        "resourceId": "simpy",
+        "action": "Kør samme ankomster med to bemandinger og gentag over flere startværdier."
+      },
+      {
+        "step": 3,
+        "resourceId": "seaborn",
+        "action": "Vis median og spredning af ventetiden i de to scenarier."
+      }
+    ]
+  },
+  {
+    "id": "planlaeg-et-lille-virksomhedsbudget",
+    "title": "Planlæg et lille virksomhedsbudget",
+    "level": "begynder",
+    "skills": [
+      "Regneark"
+    ],
+    "formats": [
+      "ODS",
+      "CSV"
+    ],
+    "outcome": "Et budget med nulpunkt og følsomhed for råvarepriser.",
+    "keywords": [
+      "budget",
+      "business",
+      "økonomistyring",
+      "iværksætteri"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "business-model-canvas",
+        "action": "Notér indtægtskilder og de vigtigste omkostninger."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Opdel faste og variable omkostninger og beregn antal salg til nulpunktet. Gentag med 10 % højere råvarepris."
+      },
+      {
+        "step": 3,
+        "resourceId": "gnucash",
+        "action": "Opret relevante konti i en testfil og sammenhold eksempelposteringer med budgettet."
+      }
+    ]
+  },
+  {
+    "id": "find-job-og-tilpas-et-cv",
+    "title": "Find job og tilpas et CV",
+    "level": "begynder",
+    "skills": [
+      "Skriftligt dansk eller engelsk"
+    ],
+    "formats": [
+      "TXT",
+      "PDF"
+    ],
+    "outcome": "Et målrettet CV med tre eksempler på efterspurgte kompetencer.",
+    "keywords": [
+      "career",
+      "jobs",
+      "arbejde",
+      "ansøgning"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "eures",
+        "action": "Udvælg tre relevante stillinger og notér gentagne kompetencekrav."
+      },
+      {
+        "step": 2,
+        "resourceId": "o-net-online",
+        "action": "Find den nærmeste jobprofil og sammenhold opgaver med din erfaring."
+      },
+      {
+        "step": 3,
+        "resourceId": "europass-cv",
+        "action": "Vælg dokumenterbare resultater og eksportér et tilpasset CV."
+      }
+    ]
+  },
+  {
+    "id": "bliv-bedre-til-akademisk-engelsk",
+    "title": "Bliv bedre til akademisk engelsk",
+    "level": "begynder",
+    "skills": [
+      "Basalt engelsk"
+    ],
+    "formats": [
+      "TXT",
+      "ODT"
+    ],
+    "outcome": "Et revideret afsnit med klar kildeangivelse.",
+    "keywords": [
+      "academic English",
+      "writing",
+      "essay"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "academic-phrasebank",
+        "action": "Vælg en sproglig funktion som sammenligning eller forbehold."
+      },
+      {
+        "step": 2,
+        "resourceId": "cambridge-dictionary",
+        "action": "Kontrollér betydning og typiske ordforbindelser."
+      },
+      {
+        "step": 3,
+        "resourceId": "purdue-owl",
+        "action": "Gennemgå struktur og kildebrug, og omskriv med egne formuleringer."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-en-filosofisk-paastand",
+    "title": "Undersøg en filosofisk påstand",
+    "level": "begynder",
+    "skills": [
+      "Kritisk læsning"
+    ],
+    "formats": [
+      "TXT",
+      "MD"
+    ],
+    "outcome": "Et kort argument med en præmis, en indvending og et svar.",
+    "keywords": [
+      "philosophy",
+      "filosofi",
+      "argumentation"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "1000-word-philosophy",
+        "action": "Læs en kort indføring og isolér én påstand."
+      },
+      {
+        "step": 2,
+        "resourceId": "stanford-encyclopedia-of-philosophy",
+        "action": "Find et modargument og notér den præcise kilde."
+      },
+      {
+        "step": 3,
+        "resourceId": "obsidian",
+        "action": "Forbind påstand, indvending og svar i separate noter."
+      }
+    ]
+  },
+  {
+    "id": "fortael-historien-om-en-dansk-gade",
+    "title": "Fortæl historien om en dansk gade",
+    "level": "begynder",
+    "skills": [
+      "Kildelæsning"
+    ],
+    "formats": [
+      "URL",
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "En illustreret tidslinje med links til originalerne.",
+    "keywords": [
+      "lokalhistorie",
+      "Danmark",
+      "photos",
+      "arkiv"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "arkiv-dk",
+        "action": "Find daterede billeder ved at søge på vejnavn og lokalitet."
+      },
+      {
+        "step": 2,
+        "resourceId": "danmark-set-fra-luften",
+        "action": "Sammenlign bebyggelsen med et luftfoto fra en lignende periode."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Lav en tidslinje i Writer med kildehenvisninger og brug kun billeder med passende rettigheder."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-informationsplakat",
+    "title": "Lav en informationsplakat",
+    "level": "begynder",
+    "skills": [
+      "Layout",
+      "procentregning"
+    ],
+    "formats": [
+      "CSV",
+      "SVG",
+      "PDF"
+    ],
+    "outcome": "En A3-plakat med figur, forklaring og kilde.",
+    "keywords": [
+      "poster",
+      "design",
+      "visualisering",
+      "infographic"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "our-world-in-data",
+        "action": "Vælg en indikator og læs kildens definition og vilkår før download."
+      },
+      {
+        "step": 2,
+        "resourceId": "rawgraphs",
+        "action": "Gengiv et enkelt sammenligneligt udsnit som SVG."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Placér grafikken med kort titel, kilde, enhed og læsbar billedtekst."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-model-til-3d-print",
+    "title": "Lav en model til 3D-print",
+    "level": "mellem",
+    "skills": [
+      "Mål og skala"
+    ],
+    "formats": [
+      "STL",
+      "3MF"
+    ],
+    "outcome": "En kontrolleret model og et estimat af materialeforbruget.",
+    "keywords": [
+      "3D printing",
+      "CAD",
+      "prototype"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "freecad",
+        "action": "Tegn en enkel holder med præcise mål og eksportér STL."
+      },
+      {
+        "step": 2,
+        "resourceId": "meshlab",
+        "action": "Undersøg geometrien og kontrollér manglende flader."
+      },
+      {
+        "step": 3,
+        "resourceId": "prusaslicer",
+        "action": "Vælg en relevant maskinprofil, skær i lag og inspicér forhåndsvisningen uden at printe."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-kort-podcastafsnit",
+    "title": "Lav et kort podcastafsnit",
+    "level": "begynder",
+    "skills": [
+      "Mikrofon og klip"
+    ],
+    "formats": [
+      "WAV",
+      "MP3",
+      "PNG"
+    ],
+    "outcome": "Et redigeret afsnit med egen forside.",
+    "keywords": [
+      "podcast",
+      "lyd",
+      "audio",
+      "cover"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "obsidian",
+        "action": "Skriv en kort disposition og markér indledning, vendepunkt og slutning."
+      },
+      {
+        "step": 2,
+        "resourceId": "audacity",
+        "action": "Optag egen tale, fjern lange pauser og kontrollér niveauer før eksport."
+      },
+      {
+        "step": 3,
+        "resourceId": "krita",
+        "action": "Tegn en original kvadratisk forside og test læsbarhed i lille størrelse."
+      }
+    ]
+  },
+  {
+    "id": "byg-en-personlig-offline-laesesal",
+    "title": "Byg en personlig offline-læsesal",
+    "level": "begynder",
+    "skills": [
+      "Filhåndtering"
+    ],
+    "formats": [
+      "EPUB",
+      "ZIM",
+      "MD"
+    ],
+    "outcome": "En offlinepakke af udvalgte opslagsværker og bøger.",
+    "keywords": [
+      "offline",
+      "read",
+      "ebooks",
+      "bibliotek"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "kiwix",
+        "action": "Hent en lille emnesamling og test den uden internet."
+      },
+      {
+        "step": 2,
+        "resourceId": "standard-ebooks",
+        "action": "Vælg en titel du må hente i din jurisdiktion, og gem EPUB."
+      },
+      {
+        "step": 3,
+        "resourceId": "calibre",
+        "action": "Sortér dine EPUB-filer efter forfatter og emne, og kontrollér læsning uden net."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-lille-datalager-paa-din-laptop",
+    "title": "Lav et lille datalager på din laptop",
+    "level": "mellem",
+    "skills": [
+      "SQL",
+      "CSV"
+    ],
+    "formats": [
+      "CSV",
+      "SQL",
+      "SQLite"
+    ],
+    "outcome": "En søgbar lokal database med to forbundne tabeller.",
+    "keywords": [
+      "database",
+      "SQL",
+      "local",
+      "uden cloud"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "sqlbolt",
+        "action": "Øv sammenkobling af to tabeller med en fælles nøgle."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Kontrollér nøgler, fjern dubletter og gem to CSV-filer."
+      },
+      {
+        "step": 3,
+        "resourceId": "db-browser-for-sqlite",
+        "action": "Importér filerne, kør en JOIN og sammenhold antal rækker med din forventning."
+      }
+    ]
+  },
+  {
+    "id": "foelg-klimaet-med-officielle-maalinger",
+    "title": "Følg klimaet med officielle målinger",
+    "level": "mellem",
+    "skills": [
+      "Tidsserier",
+      "regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS",
+      "SVG"
+    ],
+    "outcome": "To figurer med hver sin måleenhed og en note om datagrundlag.",
+    "keywords": [
+      "climate",
+      "CO2",
+      "temperature"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "noaa-co2-trends",
+        "action": "Hent en årlig CO₂-serie og notér målestedet."
+      },
+      {
+        "step": 2,
+        "resourceId": "nasa-gistemp",
+        "action": "Hent en årlig temperaturafvigelse og notér referenceperioden."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Afgræns begge serier til fælles år og vis dem i separate diagrammer uden at slutte kausalitet fra figurerne."
+      }
+    ]
+  },
+  {
+    "id": "find-en-gratis-erstatning-for-et-billedprogram",
+    "title": "Find en gratis erstatning for et billedprogram",
+    "level": "begynder",
+    "skills": [
+      "Filhåndtering"
+    ],
+    "formats": [
+      "PSD",
+      "PNG",
+      "WEBP"
+    ],
+    "outcome": "En sammenligning af arbejdsgang, lag og filstørrelse.",
+    "keywords": [
+      "Photoshop alternative",
+      "photo editor",
+      "billedredigering"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "photopea",
+        "action": "Åbn en kopi af en PSD og notér hvordan lagene vises."
+      },
+      {
+        "step": 2,
+        "resourceId": "gimp",
+        "action": "Åbn samme fil lokalt og sammenlign tekst og effekter før PNG-eksport."
+      },
+      {
+        "step": 3,
+        "resourceId": "squoosh",
+        "action": "Afprøv WebP på PNG-kopien og vurder kvalitet ved samme billedbredde."
+      }
+    ]
+  },
+  {
+    "id": "byg-et-interaktivt-verdenskort",
+    "title": "Byg et interaktivt verdenskort",
+    "level": "avanceret",
+    "skills": [
+      "JavaScript",
+      "GIS"
+    ],
+    "formats": [
+      "GeoJSON",
+      "JSON",
+      "HTML"
+    ],
+    "outcome": "Et kort med lande, farveskala og tydelig markering af manglende data.",
+    "keywords": [
+      "interactive map",
+      "choropleth",
+      "lande"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "natural-earth",
+        "action": "Hent et generaliseret landelag, og læs noterne om grænser."
+      },
+      {
+        "step": 2,
+        "resourceId": "qgis",
+        "action": "Forbind en åben tabel via landekoder og eksportér GeoJSON."
+      },
+      {
+        "step": 3,
+        "resourceId": "leaflet",
+        "action": "Vis laget med signaturforklaring og detaljer ved tastaturvalg eller klik."
+      }
+    ]
+  },
+  {
+    "id": "test-et-tilmeldingsflow-paa-mobil",
+    "title": "Test et tilmeldingsflow på mobil",
+    "level": "avanceret",
+    "skills": [
+      "Webudvikling",
+      "test"
+    ],
+    "formats": [
+      "SVG",
+      "TS",
+      "HTML"
+    ],
+    "outcome": "En prototype med gentagelige test af tastatur og fejlbeskeder.",
+    "keywords": [
+      "responsive design",
+      "UX",
+      "frontend tests"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "penpot",
+        "action": "Tegn standardtilstand, fejl og succes på en smal skærm."
+      },
+      {
+        "step": 2,
+        "resourceId": "mdn-web-docs",
+        "action": "Brug vejledningen til at bygge en lokal formular med labels og validering."
+      },
+      {
+        "step": 3,
+        "resourceId": "playwright",
+        "action": "Test tastaturrækkefølge og fejl på to mobilbredder med fiktive data."
+      }
+    ]
+  },
+  {
+    "id": "planlaeg-tre-aftensmaaltider-med-de-samme-raavarer",
+    "title": "Planlæg tre aftensmåltider med de samme råvarer",
+    "level": "begynder",
+    "skills": [
+      "Madplanlægning"
+    ],
+    "formats": [
+      "ODS"
+    ],
+    "outcome": "En madplan og en indkøbsliste, hvor fælles ingredienser kun står én gang.",
+    "keywords": [
+      "madplan",
+      "rester",
+      "indkøb",
+      "husholdning"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "arla-opskrifter",
+        "action": "Vælg en grøntsag, du allerede har. Find to retter, hvor den indgår, og notér mængderne til dit antal personer."
+      },
+      {
+        "step": 2,
+        "resourceId": "budget-bytes",
+        "action": "Find en tredje ret, der bruger resten af grøntsagen. Brug din butiks priser, da opskriften tager udgangspunkt i USA."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Lav en række pr. ingrediens i Calc. Fordel retterne på tre kolonner, brug samme enhed i hver række og træk det, du har, fra summen."
+      }
+    ]
+  },
+  {
+    "id": "sammenlign-prisen-paa-smaa-og-store-pakker",
+    "title": "Sammenlign prisen på små og store pakker",
+    "level": "begynder",
+    "skills": [
+      "Enhedspriser"
+    ],
+    "formats": [
+      "ODS"
+    ],
+    "outcome": "Et ark, der viser prisen pr. kilo for de pakker, du overvejer.",
+    "keywords": [
+      "kilopris",
+      "literpris",
+      "dagligvarer",
+      "indkøb"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "open-food-facts",
+        "action": "Slå to varianter af en vare op. Tjek den aktuelle nettovægt på pakken, da brugeroplysninger kan være forældede."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Skriv varens navn i A, pris i kroner i B og vægt i gram i C. Skriv =B2*1000/C2 i D2 og kopiér formlen ned til næste vare."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Kontrollér beregningen med en prøvevare på 500 gram til 15 kr. Den skal give 30 kr. pr. kilo. Sammenlign derefter dine egne varer."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-om-sofaen-passer-i-stuen",
+    "title": "Undersøg, om sofaen passer i stuen",
+    "level": "begynder",
+    "skills": [
+      "Mål og indretning"
+    ],
+    "formats": [
+      "Skitse",
+      "SH3D"
+    ],
+    "outcome": "To målbare indretningsforslag med plads til døre og passager.",
+    "keywords": [
+      "sofa",
+      "møbler",
+      "plantegning",
+      "flytning"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "excalidraw",
+        "action": "Skitsér vægge, døre og radiatorer. Mål dem i centimeter, og notér hvor meget plads døren tager, når den åbnes."
+      },
+      {
+        "step": 2,
+        "resourceId": "sweet-home-3d",
+        "action": "Tegn rummet med målene. Tilpas et enkelt møbels bredde og dybde til sofaens faktiske mål."
+      },
+      {
+        "step": 3,
+        "resourceId": "sweet-home-3d",
+        "action": "Gem en kopi med en anden placering. Sammenlign passagerne i plantegningen og markér den bedste placering på gulvet derhjemme."
+      }
+    ]
+  },
+  {
+    "id": "fordel-opgaverne-inden-en-flyttedag",
+    "title": "Fordel opgaverne inden en flyttedag",
+    "level": "begynder",
+    "skills": [
+      "Opgavefordeling"
+    ],
+    "formats": [
+      "Opgaveliste",
+      "Tidsplan"
+    ],
+    "outcome": "En tidsplan med ansvar og en rækkefølge for de vigtigste opgaver.",
+    "keywords": [
+      "flytning",
+      "flyttekasser",
+      "familie",
+      "deadlines"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Lav en note pr. rum. Skriv først de ting, du har brug for helt frem til den sidste dag."
+      },
+      {
+        "step": 2,
+        "resourceId": "ganttproject",
+        "action": "Læg dagen for overdragelse i planen. Knyt opgaver sammen, så rengøring i et rum følger efter tømningen."
+      },
+      {
+        "step": 3,
+        "resourceId": "ganttproject",
+        "action": "Tildel hver opgave en person og en dato. Flyt en prøveopgave en dag og tjek hvilke senere opgaver den påvirker."
+      }
+    ]
+  },
+  {
+    "id": "forbered-en-tur-paa-repair-cafe",
+    "title": "Forbered en tur på Repair Café",
+    "level": "begynder",
+    "skills": [
+      "Modelidentifikation"
+    ],
+    "formats": [
+      "Notat",
+      "Foto"
+    ],
+    "outcome": "En kort fejlbeskrivelse og et lokalt sted, der tager imod typen af genstand.",
+    "keywords": [
+      "reparation",
+      "reparationscafé",
+      "fejlkode",
+      "frivillige"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "manualslib",
+        "action": "Find modelnummeret på tingens yderside. Slå modellen op, og notér manualens betegnelse for den del eller fejlkode, du vil spørge om."
+      },
+      {
+        "step": 2,
+        "resourceId": "joplin",
+        "action": "Beskriv hvornår fejlen opstår, og vedlæg et billede af problemet. Lad apparatet være samlet."
+      },
+      {
+        "step": 3,
+        "resourceId": "repair-cafe",
+        "action": "Find et lokalt arrangement, og tjek dato, hvilke ting de tager imod, og om du selv skal betale for reservedele."
+      }
+    ]
+  },
+  {
+    "id": "find-det-rigtige-navn-paa-en-cykeldel",
+    "title": "Find det rigtige navn på en cykeldel",
+    "level": "begynder",
+    "skills": [
+      "Aflæsning af udstyr"
+    ],
+    "formats": [
+      "Foto",
+      "Notat"
+    ],
+    "outcome": "Et billede og en præcis betegnelse, som cykelværkstedet kan bruge.",
+    "keywords": [
+      "cykel",
+      "reservedel",
+      "værksted",
+      "modelnummer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "bikeride-repair-guides",
+        "action": "Vælg den relevante gruppe, for eksempel gear. Sammenlign delens placering med billederne i en guide."
+      },
+      {
+        "step": 2,
+        "resourceId": "pinta",
+        "action": "Åbn et foto af din egen cykel. Beskær billedet, markér den konkrete del med en pil og behold et billede af hele området."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Tilføj mærke, synligt modelnummer og det, du har observeret. Bed værkstedet kontrollere, at en eventuel reservedel passer."
+      }
+    ]
+  },
+  {
+    "id": "tjek-hvad-et-skaermskift-kraever-foer-du-bestiller",
+    "title": "Tjek, hvad et skærmskift kræver, før du bestiller",
+    "level": "begynder",
+    "skills": [
+      "Sammenligning af modelvarianter"
+    ],
+    "formats": [
+      "Tjekliste"
+    ],
+    "outcome": "En oversigt over krav og åbne spørgsmål til et værksted.",
+    "keywords": [
+      "telefon",
+      "skærm",
+      "modelkode",
+      "reparation"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "ifixit",
+        "action": "Søg på telefonens fulde modelbetegnelse. Sammenhold variant og modelkode med din egen enhed."
+      },
+      {
+        "step": 2,
+        "resourceId": "ifixit",
+        "action": "Læs kun oversigten over sværhedsgrad, tidsforbrug, udstyr og advarsler. Notér hvad der følger med den viste reservedel."
+      },
+      {
+        "step": 3,
+        "resourceId": "standard-notes",
+        "action": "Saml spørgsmål om pris, data og kompatibilitet i en huskeliste til værkstedet. Undlad at skrive adgangskoder i listen."
+      }
+    ]
+  },
+  {
+    "id": "find-en-dato-for-familien-uden-en-lang-mailtraad",
+    "title": "Find en dato for familien uden en lang mailtråd",
+    "level": "begynder",
+    "skills": [
+      "Mødeplanlægning"
+    ],
+    "formats": [
+      "Afstemning",
+      "Kalenderaftale"
+    ],
+    "outcome": "En valgt dato med bekræftet tid og sted.",
+    "keywords": [
+      "familiefest",
+      "afstemning",
+      "dato",
+      "invitation"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "framadate",
+        "action": "Opret en datoafstemning med tre realistiske tidsrum. Undlad at skrive privatadressen i den delte afstemning."
+      },
+      {
+        "step": 2,
+        "resourceId": "thunderbird",
+        "action": "Send linket til deltagerne med en svarfrist. Brug blindkopi, hvis modtagerne ikke kender hinandens adresser."
+      },
+      {
+        "step": 3,
+        "resourceId": "framadate",
+        "action": "Find et tidspunkt, hvor de nødvendige deltagere kan komme. Afgør eventuelle lige resultater ud fra den korteste transporttid."
+      },
+      {
+        "step": 4,
+        "resourceId": "thunderbird",
+        "action": "Opret en kalenderaftale med den valgte tid, og send den endelige praktiske besked til deltagerne."
+      }
+    ]
+  },
+  {
+    "id": "hold-et-kort-videomoede-med-en-klar-beslutning",
+    "title": "Hold et kort videomøde med en klar beslutning",
+    "level": "begynder",
+    "skills": [
+      "Mødeledelse"
+    ],
+    "formats": [
+      "Dagsorden",
+      "Referat"
+    ],
+    "outcome": "Et beslutningsreferat med navn og frist på hver opgave.",
+    "keywords": [
+      "videomøde",
+      "fjernmøde",
+      "forening",
+      "beslutning"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Skriv ét spørgsmål, to mulige svar og det tidspunkt, hvor mødet skal slutte, øverst i et Writer-dokument."
+      },
+      {
+        "step": 2,
+        "resourceId": "jitsi-meet",
+        "action": "Log ind som vært på meet.jit.si, opret et rum og send linket direkte til deltagerne. Del kun det relevante vindue."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Skriv den valgte løsning, ansvarlig og frist under spørgsmålet. Læs beslutningen højt, og gem referatet som PDF."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-vagtplan-til-foreningens-bod",
+    "title": "Lav en vagtplan til foreningens bod",
+    "level": "begynder",
+    "skills": [
+      "Vagtplanlægning"
+    ],
+    "formats": [
+      "Afstemning",
+      "ODS"
+    ],
+    "outcome": "En vagtplan, der viser ubesatte tidsrum, før dagen begynder.",
+    "keywords": [
+      "frivillige",
+      "vagter",
+      "forening",
+      "bemanding"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "framadate",
+        "action": "Opret et tidsrum for hver vagt. Bed folk markere alle de vagter, de kan tage, og brug korte navne i afstemningen."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Opret kolonner for starttid, sluttid og to frivillige i Calc. Besæt først vagterne med færrest mulige deltagere."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Markér tomme felter og dobbelttjek, at ingen står på overlappende vagter. Del planen direkte med holdet."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-faelles-pakkeliste-til-en-weekendtur",
+    "title": "Lav en fælles pakkeliste til en weekendtur",
+    "level": "begynder",
+    "skills": [
+      "Samarbejde"
+    ],
+    "formats": [
+      "Opgavetavle"
+    ],
+    "outcome": "En oversigt over, hvem der medbringer fælles udstyr, og hvad der stadig mangler.",
+    "keywords": [
+      "ferie",
+      "pakkeliste",
+      "weekend",
+      "gruppe"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "standard-notes",
+        "action": "Del listen i personlige ting og fælles udstyr. Hold de personlige ting i din egen note."
+      },
+      {
+        "step": 2,
+        "resourceId": "trello",
+        "action": "Opret en privat tavle for et lille hold på højst ti. Brug listerne Mangler, Fordelt og Pakket. Lav ét kort pr. fælles genstand."
+      },
+      {
+        "step": 3,
+        "resourceId": "trello",
+        "action": "Tildel én ansvarlig pr. kort og flyt det til Fordelt. På afrejsedagen flytter hver deltager de ting, som faktisk er pakket."
+      }
+    ]
+  },
+  {
+    "id": "saml-flere-pdf-bilag-i-den-rigtige-raekkefoelge",
+    "title": "Saml flere PDF-bilag i den rigtige rækkefølge",
+    "level": "begynder",
+    "skills": [
+      "Lokal PDF-behandling"
+    ],
+    "formats": [
+      "PDF"
+    ],
+    "outcome": "Én kontrolleret PDF med bilagene i den ønskede rækkefølge.",
+    "keywords": [
+      "flet PDF",
+      "bilag",
+      "vedhæftning",
+      "Windows"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "sumatrapdf",
+        "action": "Åbn bilagene på Windows. Notér sidetallet i hver fil og navngiv kopierne med 01, 02 og 03 først i filnavnet."
+      },
+      {
+        "step": 2,
+        "resourceId": "pdfsam-basic",
+        "action": "Brug Flet i Basic-udgaven. Træk kopierne ind, kontrollér rækkefølgen, og gem resultatet under et nyt navn."
+      },
+      {
+        "step": 3,
+        "resourceId": "sumatrapdf",
+        "action": "Se efter, at antallet af sider passer med summen. Tjek første og sidste side i hvert bilag."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-kort-udgave-af-et-langt-moedebilag",
+    "title": "Lav en kort udgave af et langt mødebilag",
+    "level": "begynder",
+    "skills": [
+      "Udtræk af PDF-sider"
+    ],
+    "formats": [
+      "PDF"
+    ],
+    "outcome": "Et læseuddrag med de relevante sider og en præcis henvisning til originalen.",
+    "keywords": [
+      "sider",
+      "uddrag",
+      "bestyrelse",
+      "PDF"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pdfgear",
+        "action": "Find afsnittet i det dokument, du må dele. Notér både sidens plads i PDF-filen og det trykte sidetal, hvis de er forskellige."
+      },
+      {
+        "step": 2,
+        "resourceId": "pdfsam-basic",
+        "action": "Vælg Udtræk og angiv de relevante filsidetal. Behold forklaring og kolonneoverskrifter, hvis en tabel går over flere sider."
+      },
+      {
+        "step": 3,
+        "resourceId": "pdfgear",
+        "action": "Åbn uddraget igen, og kontrollér begge ender. Angiv originalens titel, dato og sidetal i beskeden til læserne."
+      }
+    ]
+  },
+  {
+    "id": "goer-et-papirskema-soegbart-paa-computeren",
+    "title": "Gør et papirskema søgbart på computeren",
+    "level": "begynder",
+    "skills": [
+      "Tekstgenkendelse"
+    ],
+    "formats": [
+      "PDF"
+    ],
+    "outcome": "En søgbar PDF, hvor de vigtigste ord og tal er kontrolleret.",
+    "keywords": [
+      "OCR",
+      "scanning",
+      "papirskema",
+      "Windows"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "naps2",
+        "action": "Scan et skema med tydelig trykt tekst. Ret skæve eller vendte sider og vælg det sprog, som teksten står på."
+      },
+      {
+        "step": 2,
+        "resourceId": "naps2",
+        "action": "Slå tekstgenkendelse til, hent den relevante sprogpakke ved behov og gem som PDF med et nyt filnavn."
+      },
+      {
+        "step": 3,
+        "resourceId": "sumatrapdf",
+        "action": "Søg i den gemte fil på Windows efter et usædvanligt ord og et tal. Sammenhold begge med papiret, før du bruger tekstlaget."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-udfyldelig-tjekliste-til-gentagne-opgaver",
+    "title": "Lav en udfyldelig tjekliste til gentagne opgaver",
+    "level": "mellem",
+    "skills": [
+      "Formularfelter"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "En genbrugelig PDF med afkrydsningsfelter og en redigerbar original.",
+    "keywords": [
+      "afkrydsning",
+      "formular",
+      "skabelon",
+      "PDF"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Lav en tabel i Writer med én konkret opgave pr. række og et felt til dato. Lad den første kolonne stå fri."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Vis værktøjslinjen til formularkontrolelementer. Tilføj et afkrydsningsfelt i hver række, giv felterne forskellige navne og gem originalen."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Vælg PDF-eksport med oprettelse af PDF-formular. Lav en prøvekopi til at teste i den PDF-læser, modtagerne bruger."
+      },
+      {
+        "step": 4,
+        "resourceId": "pdfgear",
+        "action": "Åbn den tomme formular uden personoplysninger i PDFgear. Afkryds én opgave og gem en kopi. Åbn den igen og kontrollér, at kun det valgte felt har ændret sig."
+      }
+    ]
+  },
+  {
+    "id": "opdater-indholdsfortegnelsen-i-en-lang-rapport",
+    "title": "Opdatér indholdsfortegnelsen i en lang rapport",
+    "level": "begynder",
+    "skills": [
+      "Afsnitstypografier"
+    ],
+    "formats": [
+      "ODT",
+      "PDF"
+    ],
+    "outcome": "En rapport hvor overskrifter og sidetal kan opdateres samlet.",
+    "keywords": [
+      "overskrifter",
+      "indholdsfortegnelse",
+      "rapport",
+      "Writer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Giv kapitlerne typografien Overskrift 1 og underafsnit Overskrift 2 i Writer. Fjern manuelt skrevne sidetal fra overskrifterne."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Indsæt en automatisk indholdsfortegnelse efter forsiden. Tilføj en ny underoverskrift og opdatér fortegnelsen."
+      },
+      {
+        "step": 3,
+        "resourceId": "sumatrapdf",
+        "action": "Eksportér rapporten som PDF i Writer. Åbn filen på Windows og kontrollér henvisningerne til første og sidste kapitel."
+      }
+    ]
+  },
+  {
+    "id": "flyt-store-filer-fra-telefon-til-computer-uden-mail",
+    "title": "Flyt store filer fra telefon til computer uden mail",
+    "level": "begynder",
+    "skills": [
+      "Lokal fildeling"
+    ],
+    "formats": [
+      "Originalfil",
+      "ZIP"
+    ],
+    "outcome": "En kontrolleret kopi på din egen computer.",
+    "keywords": [
+      "filoverførsel",
+      "mobil",
+      "wifi",
+      "offline"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "localsend",
+        "action": "Åbn LocalSend på begge enheder, mens de bruger samme betroede lokalnet. Sammenlign det viste enhedsnavn med modtageren."
+      },
+      {
+        "step": 2,
+        "resourceId": "localsend",
+        "action": "Send først en lille prøvefil. Godkend den på computeren, og overfør derefter de ønskede filer til den aftalte mappe."
+      },
+      {
+        "step": 3,
+        "resourceId": "peazip",
+        "action": "Markér de modtagne filer i PeaZip og opret et ZIP-arkiv. Tjek antal og filnavne i arkivet, og behold originalerne."
+      }
+    ]
+  },
+  {
+    "id": "del-et-stort-arkiv-i-mindre-dele",
+    "title": "Del et stort arkiv i mindre dele",
+    "level": "mellem",
+    "skills": [
+      "Arkivhåndtering"
+    ],
+    "formats": [
+      "7Z",
+      "Opdelte filer"
+    ],
+    "outcome": "Et arkiv i nummererede dele, der kan åbnes samlet igen.",
+    "keywords": [
+      "filstørrelse",
+      "arkiv",
+      "USB",
+      "opdeling"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "7-zip",
+        "action": "Vælg en prøvemappe med egne filer. Tilføj den til et 7z-arkiv og angiv den ønskede størrelse pr. del i feltet til opdeling."
+      },
+      {
+        "step": 2,
+        "resourceId": "7-zip",
+        "action": "Kopiér alle de nummererede dele til samme tomme mappe. Behold filnavnene inklusive endelser som .001 og .002."
+      },
+      {
+        "step": 3,
+        "resourceId": "peazip",
+        "action": "Åbn den første del i PeaZip og pak ud til en ny mappe. Sammenlign antallet af filer og åbn et par af dem, før du bruger metoden på resten."
+      }
+    ]
+  },
+  {
+    "id": "kontroller-en-sikkerhedskopi-med-en-proevegendannelse",
+    "title": "Kontrollér en sikkerhedskopi med en prøvegendannelse",
+    "level": "begynder",
+    "skills": [
+      "Gendannelse af filer"
+    ],
+    "formats": [
+      "ZIP",
+      "Kontrolliste"
+    ],
+    "outcome": "En afprøvet gendannelse af en lille mappe fra en separat disk.",
+    "keywords": [
+      "backup",
+      "sikkerhedskopi",
+      "gendannelse",
+      "ekstern disk"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Vælg en mappe med dokumenter, billeder og mindst én undermappe. Notér antal filer og navne på tre eksempler."
+      },
+      {
+        "step": 2,
+        "resourceId": "peazip",
+        "action": "Opret et ZIP-arkiv af mappen på et separat drev. Åbn arkivet fra det drev, og pak det ud til en ny tom mappe."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Åbn de tre gendannede eksempler fra den nye mappe. Notér dato, resultat og mangler. Behold kildemappen, også efter prøven."
+      }
+    ]
+  },
+  {
+    "id": "sorter-foreningsmail-automatisk-i-en-mappe",
+    "title": "Sortér foreningsmail automatisk i en mappe",
+    "level": "begynder",
+    "skills": [
+      "Mailfiltre"
+    ],
+    "formats": [
+      "Mailmappe",
+      "Filter"
+    ],
+    "outcome": "Et filter der flytter foreningens faste beskeder og lader anden mail blive i indbakken.",
+    "keywords": [
+      "indbakke",
+      "nyhedsbrev",
+      "mail",
+      "sortering"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "thunderbird",
+        "action": "Åbn tre tidligere beskeder fra foreningen. Find en gennemgående afsenderadresse eller en præcis emnetekst, som de har til fælles."
+      },
+      {
+        "step": 2,
+        "resourceId": "thunderbird",
+        "action": "Lav en mappe til foreningen og et beskedfilter på den relevante konto. Vælg flytning til mappen som handling, og afprøv på få beskeder."
+      },
+      {
+        "step": 3,
+        "resourceId": "standard-notes",
+        "action": "Notér den valgte regel og en dato for eftersyn. Sammenhold mappen med den næste udsendelse og en uvedkommende mail."
+      }
+    ]
+  },
+  {
+    "id": "ryd-op-i-dubletter-uden-at-miste-det-bedste-foto",
+    "title": "Ryd op i dubletter uden at miste det bedste foto",
+    "level": "begynder",
+    "skills": [
+      "Fotoudvælgelse"
+    ],
+    "formats": [
+      "Album",
+      "Kontrolliste"
+    ],
+    "outcome": "Et udvalg af foretrukne billeder og en liste over dubletter til senere kontrol.",
+    "keywords": [
+      "fotos",
+      "dubletter",
+      "oprydning",
+      "billedarkiv"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "digikam",
+        "action": "Arbejd på en kopi af et enkelt album. Opbyg de nødvendige billedfingeraftryk, og søg efter dubletter med høj lighed."
+      },
+      {
+        "step": 2,
+        "resourceId": "digikam",
+        "action": "Sammenlign motiv, opløsning og skarphed ved samme forstørrelse. Markér det foretrukne billede i hvert sæt med et mærke."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Notér filnavnene på tvivlstilfælde. Behold hele sættet, indtil du også har set efter redigerede versioner og fotos i serier."
+      }
+    ]
+  },
+  {
+    "id": "goer-en-mappe-med-feriebilleder-mindre-til-familien",
+    "title": "Gør en mappe med feriebilleder mindre til familien",
+    "level": "begynder",
+    "skills": [
+      "Batchbehandling"
+    ],
+    "formats": [
+      "JPEG",
+      "ZIP"
+    ],
+    "outcome": "En separat mappe med mindre familiebilleder, klar til deling.",
+    "keywords": [
+      "billedstørrelse",
+      "feriefotos",
+      "privat brug",
+      "komprimering"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "xnconvert",
+        "action": "Brug privatudgaven til dine egne billeder. Vælg en separat målmappe, og afprøv skalering til højst 1600 pixel på længste led på to fotos."
+      },
+      {
+        "step": 2,
+        "resourceId": "xnconvert",
+        "action": "Bevar proportionerne, vælg JPEG og kontrollér et højformat og et bredformat, før du kører resten af mappen."
+      },
+      {
+        "step": 3,
+        "resourceId": "peazip",
+        "action": "Saml kun de nye kopier i et ZIP-arkiv. Kontrollér filnavne, antal og samlet størrelse før deling."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-skaermbillede-der-forklarer-en-fejl",
+    "title": "Lav et skærmbillede, der forklarer en fejl",
+    "level": "begynder",
+    "skills": [
+      "Visuel fejlforklaring"
+    ],
+    "formats": [
+      "PNG",
+      "Notat"
+    ],
+    "outcome": "Et anonymt eksempel med én tydelig markering og trin til at gentage fejlen.",
+    "keywords": [
+      "skærmbillede",
+      "support",
+      "fejlmelding",
+      "pil"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "pinta",
+        "action": "Gentag fejlen med opdigtede værdier i et tomt eksempel. Åbn skærmbilledet i Pinta, og beskær alt uden for den relevante del."
+      },
+      {
+        "step": 2,
+        "resourceId": "pinta",
+        "action": "Tegn en pil hen til den uventede besked. Gem en separat PNG og åbn filen igen for at kontrollere, at ingen private oplysninger er med."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Vedhæft billedet i en note. Skriv hvad du trykkede på, hvad du forventede, og hvad der faktisk skete."
+      }
+    ]
+  },
+  {
+    "id": "find-den-mindste-billedfil-der-stadig-ser-skarp-ud",
+    "title": "Find den mindste billedfil, der stadig ser skarp ud",
+    "level": "begynder",
+    "skills": [
+      "Billedkomprimering"
+    ],
+    "formats": [
+      "JPEG",
+      "WebP"
+    ],
+    "outcome": "To billedudgaver sammenlignet ved samme visningsstørrelse.",
+    "keywords": [
+      "komprimér billede",
+      "filstørrelse",
+      "webp",
+      "kvalitet"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "gimp",
+        "action": "Beskær et af dine egne billeder til det ønskede udsnit. Eksportér en kopi i den størrelse, du vil vise."
+      },
+      {
+        "step": 2,
+        "resourceId": "squoosh",
+        "action": "Brug den samme kopi på begge sider af sammenligningen. Vælg JPEG til den ene og WebP til den anden."
+      },
+      {
+        "step": 3,
+        "resourceId": "squoosh",
+        "action": "Justér kvaliteten, mens du ser på fine linjer og glatte farveflader. Gem den mindste acceptable fil i et format, modtageren kan åbne."
+      }
+    ]
+  },
+  {
+    "id": "saml-udsigten-fra-flere-billeder-i-et-panorama",
+    "title": "Saml udsigten fra flere billeder i ét panorama",
+    "level": "mellem",
+    "skills": [
+      "Panoramasyning"
+    ],
+    "formats": [
+      "TIFF",
+      "JPEG"
+    ],
+    "outcome": "Et bredt billede uden synlige spring i horisonten.",
+    "keywords": [
+      "panorama",
+      "landskab",
+      "horisont",
+      "ferie"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "hugin",
+        "action": "Indlæs tre eller flere billeder fra samme sted med tydeligt overlap. Kør justeringen, og gennemgå de fundne fællespunkter."
+      },
+      {
+        "step": 2,
+        "resourceId": "hugin",
+        "action": "Ret horisonten i forhåndsvisningen og lav en prøve i lav opløsning. Se især efter dobbelte personer og spring ved bygninger."
+      },
+      {
+        "step": 3,
+        "resourceId": "gimp",
+        "action": "Åbn det sammenføjede resultat. Beskær tomme kanter og eksportér en mindre JPEG ved siden af originalen."
+      }
+    ]
+  },
+  {
+    "id": "giv-en-billedserie-samme-farvetone",
+    "title": "Giv en billedserie samme farvetone",
+    "level": "mellem",
+    "skills": [
+      "Hvidbalance"
+    ],
+    "formats": [
+      "RAW",
+      "JPEG"
+    ],
+    "outcome": "En serie hvor billeder fra samme lysforhold ser ens ud.",
+    "keywords": [
+      "fotografi",
+      "hvidbalance",
+      "ensartede farver",
+      "billedserie"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "digikam",
+        "action": "Gruppér billederne efter lysforhold. Hold billeder fra dagslys og indendørs belysning adskilt."
+      },
+      {
+        "step": 2,
+        "resourceId": "darktable",
+        "action": "Vælg et repræsentativt billede fra første gruppe. Justér hvidbalancen med et neutralt område og vurder hudtoner eller hvide flader."
+      },
+      {
+        "step": 3,
+        "resourceId": "darktable",
+        "action": "Kopiér kun de relevante justeringer til resten af den gruppe. Sammenlign det lyseste og mørkeste billede før eksport til en ny mappe."
+      }
+    ]
+  },
+  {
+    "id": "tegn-personlige-bordkort-til-en-fest",
+    "title": "Tegn personlige bordkort til en fest",
+    "level": "begynder",
+    "skills": [
+      "Enkel vektorgrafik"
+    ],
+    "formats": [
+      "SVG",
+      "PDF"
+    ],
+    "outcome": "Et A4-ark med navne og klippemærker.",
+    "keywords": [
+      "bordkort",
+      "fest",
+      "navneskilte",
+      "print"
+    ],
+    "steps": [
+      {
+        "resourceId": "libreoffice",
+        "step": 1,
+        "action": "Skriv gæsternes navne i Calc. Sortér listen, tjek antallet og markér navne, som skal have et ekstra efternavn eller initial."
+      },
+      {
+        "step": 2,
+        "resourceId": "inkscape",
+        "action": "Tegn en ramme på 85 gange 50 mm. Tilføj et navn som tekst og en lille tegning, du selv laver."
+      },
+      {
+        "step": 3,
+        "resourceId": "inkscape",
+        "action": "Duplikér kortet til et A4-ark med luft mellem rammerne. Brug det længste navn til at kontrollere skriftstørrelsen og gem en SVG."
+      },
+      {
+        "step": 4,
+        "resourceId": "inkscape",
+        "action": "Gem en kopi som PDF med hele siden som eksportområde. Kontrollér sidestørrelsen og mål et prøveprint ved 100 procent."
+      }
+    ]
+  },
+  {
+    "id": "lav-et-personligt-billedlotteri-til-familiefesten",
+    "title": "Lav et personligt billedlotteri til familiefesten",
+    "level": "begynder",
+    "skills": [
+      "Enkel billedopsætning"
+    ],
+    "formats": [
+      "PNG",
+      "PDF"
+    ],
+    "outcome": "Tre forskellige spilleplader med tilhørende brikker.",
+    "keywords": [
+      "billedlotteri",
+      "bingo",
+      "børn",
+      "familiespil"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "krita",
+        "action": "Tegn tolv enkle symboler på hver sin kvadratiske flade. Brug forskellige omrids, så de også kan skelnes på et sort-hvidt print."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Lav en tabel med tre rækker og tre kolonner i Writer. Sæt ni symboler på hver plade, og variér både udvalg og rækkefølge."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Lav et ekstra ark med alle tolv symboler som klippebrikker. Krydstjek, at alle symboler på pladerne findes blandt brikkerne."
+      }
+    ]
+  },
+  {
+    "id": "tegn-en-lille-pixelanimation-til-en-foedselsdag",
+    "title": "Tegn en lille pixelanimation til en fødselsdag",
+    "level": "begynder",
+    "skills": [
+      "Billedsekvenser"
+    ],
+    "formats": [
+      "PNG",
+      "GIF"
+    ],
+    "outcome": "En kort, gentagende hilsen med dit eget motiv.",
+    "keywords": [
+      "pixelkunst",
+      "fødselsdag",
+      "animation",
+      "hilsen"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "piskel",
+        "action": "Opret et lærred på 32 gange 32 pixel. Tegn en gaveæske med låg og gem en kopi af den første ramme."
+      },
+      {
+        "step": 2,
+        "resourceId": "piskel",
+        "action": "Lav fire rammer, hvor låget løfter sig, og to hvor det falder tilbage. Prøv animationen ved lav hastighed og ret spring i bevægelsen."
+      },
+      {
+        "step": 3,
+        "resourceId": "piskel",
+        "action": "Eksportér en GIF i en heltallig forstørrelse. Afspil den flere gange for at se, om overgangen til første ramme virker."
+      },
+      {
+        "step": 4,
+        "resourceId": "localsend",
+        "action": "Send GIF-filen til din telefon på samme lokalnet og kontrollér den i den størrelse, modtageren vil se."
+      }
+    ]
+  },
+  {
+    "id": "optag-en-kort-vejledning-til-en-kollega",
+    "title": "Optag en kort vejledning til en kollega",
+    "level": "begynder",
+    "skills": [
+      "Skærmoptagelse"
+    ],
+    "formats": [
+      "MKV",
+      "MP4"
+    ],
+    "outcome": "En kort film, der viser én arbejdsgang fra start til slut.",
+    "keywords": [
+      "skærmvideo",
+      "vejledning",
+      "oplæring",
+      "video"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Skriv tre nødvendige handlinger og det resultat, seeren skal ende med. Klargør et eksempel uden kundedata eller private beskeder."
+      },
+      {
+        "step": 2,
+        "resourceId": "obs-studio",
+        "action": "Vælg det relevante vindue som kilde. Optag en prøve på ti sekunder, og kontrollér, at både markør og tekst kan ses."
+      },
+      {
+        "step": 3,
+        "resourceId": "shotcut",
+        "action": "Klip start og afslutning til. Eksportér filmen som MP4 og gennemfør opgaven igen alene ud fra din optagelse."
+      }
+    ]
+  },
+  {
+    "id": "faa-en-stor-hjemmevideo-til-at-fylde-mindre",
+    "title": "Få en stor hjemmevideo til at fylde mindre",
+    "level": "begynder",
+    "skills": [
+      "Videokonvertering"
+    ],
+    "formats": [
+      "MP4"
+    ],
+    "outcome": "En mindre kopi, som afspilles korrekt på telefonen.",
+    "keywords": [
+      "videofil",
+      "mobil",
+      "komprimering",
+      "hjemmevideo"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "vlc",
+        "action": "Se en passage med bevægelse og en med tale i din egen film. Notér tidspunktet og hvilket lydspor der skal bevares."
+      },
+      {
+        "step": 2,
+        "resourceId": "handbrake",
+        "action": "Vælg en MP4-forudindstilling, som passer til telefonen. Konvertér først et kort udsnit til en ny fil og kontrollér det i VLC."
+      },
+      {
+        "step": 3,
+        "resourceId": "handbrake",
+        "action": "Kør hele filmen med de valgte indstillinger. Sammenlign størrelse, spilletid og lyd ved de to tidspunkter."
+      },
+      {
+        "step": 4,
+        "resourceId": "localsend",
+        "action": "Send kopien til telefonen, og afprøv den dér. Behold den oprindelige video."
+      }
+    ]
+  },
+  {
+    "id": "rens-en-taleoptagelse-for-jaevn-baggrundsstoej",
+    "title": "Rens en taleoptagelse for jævn baggrundsstøj",
+    "level": "mellem",
+    "skills": [
+      "Lydredigering"
+    ],
+    "formats": [
+      "WAV",
+      "Projektfil"
+    ],
+    "outcome": "En renset kopi og et urørt udgangspunkt til sammenligning.",
+    "keywords": [
+      "støjreduktion",
+      "tale",
+      "brummen",
+      "lyd"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "audacity",
+        "action": "Åbn en kopi af en optagelse, du selv har lavet. Markér et kort stykke med den jævne baggrundsstøj uden tale."
+      },
+      {
+        "step": 2,
+        "resourceId": "audacity",
+        "action": "Hent en støjprofil i effekten til støjreduktion. Prøv en forsigtig dæmpning på en kort sætning og lyt efter metalliske lyde."
+      },
+      {
+        "step": 3,
+        "resourceId": "audacity",
+        "action": "Anvend de valgte indstillinger på optagelsen, og eksportér som en ny WAV-fil."
+      },
+      {
+        "step": 4,
+        "resourceId": "vlc",
+        "action": "Sammenlign originalen og den rensede kopi ved samme lydstyrke. Lyt især til de svageste ord."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-kort-film-af-familiens-egne-tegninger",
+    "title": "Lav en kort film af familiens egne tegninger",
+    "level": "begynder",
+    "skills": [
+      "Billedmontage"
+    ],
+    "formats": [
+      "PNG",
+      "MP4"
+    ],
+    "outcome": "En stille billedfilm med titel og ensartede overgange.",
+    "keywords": [
+      "tegninger",
+      "slideshow",
+      "familiefilm",
+      "børn"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "krita",
+        "action": "Vælg seks af jeres egne digitale tegninger. Gem kopier med samme billedformat og nummerér dem i den ønskede rækkefølge."
+      },
+      {
+        "step": 2,
+        "resourceId": "kdenlive",
+        "action": "Læg tegningerne på tidslinjen med fire sekunder til hvert billede. Tilføj en enkel titel før den første tegning."
+      },
+      {
+        "step": 3,
+        "resourceId": "vlc",
+        "action": "Afspil den eksporterede film. Se efter beskårne streger langs kanterne, og giv detaljerede tegninger mere tid i editoren."
+      }
+    ]
+  },
+  {
+    "id": "traen-engelsk-lytteforstaaelse-paa-ti-minutter",
+    "title": "Træn engelsk lytteforståelse på ti minutter",
+    "level": "begynder",
+    "skills": [
+      "Lytteforståelse"
+    ],
+    "formats": [
+      "Lytteøvelse",
+      "Notat"
+    ],
+    "outcome": "En lille liste over vendinger, du nu kan genkende uden tekst.",
+    "keywords": [
+      "engelsk",
+      "lytteøvelse",
+      "nyheder",
+      "selvstudie"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "voa-learning-english",
+        "action": "Vælg et kort indslag på dit niveau. Lyt én gang uden at læse og skriv tre ting, du har forstået."
+      },
+      {
+        "step": 2,
+        "resourceId": "voa-learning-english",
+        "action": "Læs teksten og markér højst tre vendinger, som du overså. Afspil de samme passager igen med lukkede øjne."
+      },
+      {
+        "step": 3,
+        "resourceId": "british-council-learnenglish",
+        "action": "Afslut med en gratis lytteøvelse på samme niveau. Skriv hvilke ord der var svære at skelne, og prøv samme øvelse igen næste uge."
+      }
+    ]
+  },
+  {
+    "id": "oev-udtalen-af-et-engelsk-ord-foer-et-oplaeg",
+    "title": "Øv udtalen af et engelsk ord før et oplæg",
+    "level": "begynder",
+    "skills": [
+      "Udtale"
+    ],
+    "formats": [
+      "Lydoptagelse",
+      "Ordliste"
+    ],
+    "outcome": "En prøveoptagelse, hvor ordet indgår naturligt i din egen sætning.",
+    "keywords": [
+      "engelsk",
+      "udtale",
+      "tale",
+      "præsentation"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "oxford-learners-dictionaries",
+        "action": "Slå ordet op og find den ordklasse, du skal bruge. Markér hvilken stavelse der har tryk."
+      },
+      {
+        "step": 2,
+        "resourceId": "forvo",
+        "action": "Afspil to eksempler fra samme sprogområde. Lyt til vokalen i den betonede stavelse og gentag ordet i din egen sætning."
+      },
+      {
+        "step": 3,
+        "resourceId": "audacity",
+        "action": "Optag sætningen i almindeligt taletempo. Sammenlign trykket med eksemplerne, og lav en ny optagelse uden at læse op."
+      }
+    ]
+  },
+  {
+    "id": "vaelg-det-rigtige-engelske-ord-i-en-mail",
+    "title": "Vælg det rigtige engelske ord i en mail",
+    "level": "begynder",
+    "skills": [
+      "Ordbogsbrug"
+    ],
+    "formats": [
+      "Tekst",
+      "Eksempelsætninger"
+    ],
+    "outcome": "En sætning, der passer til mailens betydning og tone.",
+    "keywords": [
+      "engelsk",
+      "dansk",
+      "oversættelse",
+      "ordvalg"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "cambridge-dictionary",
+        "action": "Slå to mulige engelske ord op. Sammenhold de danske forklaringer med det, du vil bede om."
+      },
+      {
+        "step": 2,
+        "resourceId": "oxford-learners-dictionaries",
+        "action": "Læs eksemplerne for hvert ord. Læg mærke til, hvilket forholdsord eller hvilken udsagnsform der følger efter."
+      },
+      {
+        "step": 3,
+        "resourceId": "tatoeba",
+        "action": "Søg efter den valgte kombination i flere sætninger. Brug eksemplerne som inspiration og kontrollér tvivlsspørgsmål i ordbogen, før du skriver din egen mail."
+      }
+    ]
+  },
+  {
+    "id": "forbered-en-samtale-paa-spansk-til-ferien",
+    "title": "Forbered en samtale på spansk til ferien",
+    "level": "begynder",
+    "skills": [
+      "Mundtlig træning"
+    ],
+    "formats": [
+      "Rollespil",
+      "Huskeseddel"
+    ],
+    "outcome": "En kort, indøvet dialog med to mulige svar.",
+    "keywords": [
+      "spansk",
+      "ferie",
+      "restaurant",
+      "samtale"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "language-transfer",
+        "action": "Vælg en gratis spansklektion. Sæt afspilningen på pause ved spørgsmålene og sig dit svar, før du hører løsningen."
+      },
+      {
+        "step": 2,
+        "resourceId": "spanishdictionary-com",
+        "action": "Find ordene til en konkret situation, eksempelvis en bestilling på en café. Læs eksempler på almindelige vendinger."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Skriv kun stikord til en bestilling, et spørgsmål og to svar. Gennemspil dialogen først med og derefter uden stikord."
+      }
+    ]
+  },
+  {
+    "id": "forstaa-en-fransk-vejrudsigt",
+    "title": "Forstå en fransk vejrudsigt",
+    "level": "begynder",
+    "skills": [
+      "Fransk lytning"
+    ],
+    "formats": [
+      "Ordskema",
+      "Videoøvelse"
+    ],
+    "outcome": "Et lille skema over steder, tidspunkter og forventet vejr fra et fransk klip.",
+    "keywords": [
+      "fransk",
+      "vejr",
+      "lytteøvelse",
+      "rejse"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "tv5monde-apprendre",
+        "action": "Søg i øvelserne efter météo eller temps, og vælg et klip med vejrudtryk på et passende niveau. Notér de stednavne og tidspunkter, du hører."
+      },
+      {
+        "step": 2,
+        "resourceId": "wordreference",
+        "action": "Slå tre ukendte vejrudtryk op i den fransk-engelske ordbog. Tjek eksemplerne, så du får den rigtige betydning af temps."
+      },
+      {
+        "step": 3,
+        "resourceId": "tv5monde-apprendre",
+        "action": "Se klippet igen. Tilføj en vejrtype ud for hvert sted og sammenhold dine noter med øvelsens svar eller den tilhørende tekst."
+      }
+    ]
+  },
+  {
+    "id": "faa-styr-paa-dativ-og-akkusativ-i-tysk",
+    "title": "Få styr på dativ og akkusativ i tysk",
+    "level": "mellem",
+    "skills": [
+      "Tysk grammatik"
+    ],
+    "formats": [
+      "Øvelser",
+      "Fejlliste"
+    ],
+    "outcome": "En fejlliste med egne forklaringer og et nyt forsøg på de sværeste opgaver.",
+    "keywords": [
+      "tysk",
+      "dativ",
+      "akkusativ",
+      "grammatik"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "goethe-institut-deutsch-uben",
+        "action": "Find en gratis hverdagsdialog. Vælg tre korte sætninger, hvor en artikel skifter form."
+      },
+      {
+        "step": 2,
+        "resourceId": "deutschakademie-grammatiktrainer",
+        "action": "Brug den gratis grammatiktræner til først at øve dativ og derefter akkusativ. Notér, hvilken del af sætningen der afgjorde dit valg."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Skriv et eksempel for hver fejltype med forklaringen på næste linje. Dæk forklaringen til og prøv igen i morgen."
+      }
+    ]
+  },
+  {
+    "id": "find-betydningen-af-et-gammelt-dansk-ord",
+    "title": "Find betydningen af et gammelt dansk ord",
+    "level": "begynder",
+    "skills": [
+      "Historiske ordbøger"
+    ],
+    "formats": [
+      "Ordliste",
+      "Kildenote"
+    ],
+    "outcome": "En nutidig forklaring med belæg fra den periode, teksten stammer fra.",
+    "keywords": [
+      "dansk",
+      "gamle ord",
+      "slægtsbreve",
+      "ordhistorie"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "ordbog-over-det-danske-sprog",
+        "action": "Søg på ordet fra en ældre tekst. Find et dateret citat med omtrent samme brug og notér betydningens nummer."
+      },
+      {
+        "step": 2,
+        "resourceId": "den-danske-ordbog",
+        "action": "Slå samme ord eller den moderne stavemåde op. Undersøg, om den tidligere betydning stadig bruges."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Skriv din egen forklaring ved siden af den oprindelige sætning. Gem henvisninger til begge opslag og markér enhver tvivl."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-personlig-tjekliste-til-korrektur",
+    "title": "Lav en personlig tjekliste til korrektur",
+    "level": "begynder",
+    "skills": [
+      "Dansk retskrivning"
+    ],
+    "formats": [
+      "Tjekliste",
+      "ODT"
+    ],
+    "outcome": "En kort liste med de tre sproglige fejl, du oftest overser.",
+    "keywords": [
+      "korrektur",
+      "komma",
+      "stavning",
+      "sammensatte ord"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "sproget-dk",
+        "action": "Find et sprogsvar om noget, du tit bliver i tvivl om, for eksempel om to ord skal skrives sammen."
+      },
+      {
+        "step": 2,
+        "resourceId": "dansk-sprognaevn",
+        "action": "Kontrollér stavemåden for to ord fra din egen tekst i Retskrivningsordbogen og notér eventuelle tilladte varianter."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Brug søgefunktionen i Writer til at finde hvert tilfælde i teksten. Ret dem enkeltvis og gem et rigtigt eksempel på din tjekliste."
+      }
+    ]
+  },
+  {
+    "id": "find-den-bedste-bogudgave-til-en-laeseklub",
+    "title": "Find den bedste bogudgave til en læseklub",
+    "level": "begynder",
+    "skills": [
+      "Bibliotekssøgning"
+    ],
+    "formats": [
+      "Udgaveliste",
+      "ISBN"
+    ],
+    "outcome": "Et entydigt valg af titel, oversætter og udgave, så gruppen kan henvise til de samme sider.",
+    "keywords": [
+      "læseklub",
+      "bogklub",
+      "oversættelse",
+      "papirbog"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "bibliotek-dk",
+        "action": "Søg på titel og forfatter. Sammenlign udgivelsesår, oversætter, format og sidetal på de relevante udgaver."
+      },
+      {
+        "step": 2,
+        "resourceId": "bibliotek-dk",
+        "action": "Åbn den valgte udgave og kopier dens ISBN, hvis den har et. Tjek mulighederne for lån hos dit eget bibliotek."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Send titel, udgivelsesår og ISBN til deltagerne. Aftal et kapitel som fælles slutpunkt, hvis nogen får en anden udgave."
+      }
+    ]
+  },
+  {
+    "id": "afproev-et-gratis-kursus-paa-25-minutter",
+    "title": "Afprøv et gratis kursus på 25 minutter",
+    "level": "begynder",
+    "skills": [
+      "Selvstudie"
+    ],
+    "formats": [
+      "Studieplan",
+      "Notat"
+    ],
+    "outcome": "En realistisk beslutning om, hvorvidt niveauet og tidsforbruget passer til dig.",
+    "keywords": [
+      "onlinekursus",
+      "studieteknik",
+      "gratis kurser",
+      "tidsforbrug"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openlearn",
+        "action": "Vælg et kursus fra det gratis katalog. Notér niveaubeskrivelsen og formulér ét spørgsmål, du håber at kunne besvare efter første afsnit."
+      },
+      {
+        "step": 2,
+        "resourceId": "super-productivity",
+        "action": "Sæt 25 minutter af til det første afsnit. Registrér hvor langt du kom, og hvor mange gange du måtte slå noget op."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Luk kursussiden, og besvar spørgsmålet med egne ord. Skriv hvad du mangler, og vælg næste afsnit eller et lettere kursus."
+      }
+    ]
+  },
+  {
+    "id": "forbered-et-museumsbesoeg-med-tre-billeder",
+    "title": "Forbered et museumsbesøg med tre billeder",
+    "level": "begynder",
+    "skills": [
+      "Billedanalyse"
+    ],
+    "formats": [
+      "Besøgsplan",
+      "Noter"
+    ],
+    "outcome": "En plan med tre værker og et konkret spørgsmål til hvert.",
+    "keywords": [
+      "kunst",
+      "museum",
+      "maleri",
+      "familietur"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "smk-open",
+        "action": "Find tre billeder fra samme periode og notér kunstner, år og titel. Tjek særskilt museets aktuelle ophængning, hvis du vil se dem fysisk."
+      },
+      {
+        "step": 2,
+        "resourceId": "smarthistory",
+        "action": "Se en analyse fra perioden, og vælg én ting at kigge efter på tværs af billederne, for eksempel hvor lyset falder."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Skriv et spørgsmål til hvert værk og gem et link til dets digitale visning. Brug links som alternativ, hvis værkerne er i magasin."
+      }
+    ]
+  },
+  {
+    "id": "planlaeg-en-aften-med-udsigt-til-rumstationen",
+    "title": "Planlæg en aften med udsigt til rumstationen",
+    "level": "begynder",
+    "skills": [
+      "Læsning af himmelkort"
+    ],
+    "formats": [
+      "Himmelkort",
+      "Kalenderaftale"
+    ],
+    "outcome": "En mulig synlig passage med lokal tid og retning.",
+    "keywords": [
+      "ISS",
+      "stjernehimmel",
+      "familie",
+      "rumstation"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "heavens-above",
+        "action": "Vælg nærmeste by som observationssted. Find en kommende synlig ISS-passage og notér start, højeste punkt og slutning i lokal tid."
+      },
+      {
+        "step": 2,
+        "resourceId": "stellarium-web",
+        "action": "Indstil samme by, dato og tidspunkt. Brug kompasretninger og klare stjerner til at finde det område af himlen, hvor passagen forventes."
+      },
+      {
+        "step": 3,
+        "resourceId": "thunderbird",
+        "action": "Lav en kalenderaftale ti minutter før start. Tilføj retningerne, og kontrollér prognosen for passagen igen på dagen, da tiderne kan ændre sig."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-lille-fuglebingo-til-en-tur-i-parken",
+    "title": "Lav en lille fuglebingo til en tur i parken",
+    "level": "begynder",
+    "skills": [
+      "Naturgenkendelse"
+    ],
+    "formats": [
+      "PDF",
+      "Observationsliste"
+    ],
+    "outcome": "En bingoplade med ni lokale fugle og plads til egne observationer.",
+    "keywords": [
+      "fugle",
+      "naturtur",
+      "familie",
+      "park"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "inaturalist",
+        "action": "Afgræns kortet til et nærliggende område. Se efter fugle med flere observationer fra samme årstid som turen."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Lav et felt pr. art i en tabel på tre gange tre felter. Skriv navnet og et kendetegn med dine egne ord."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Eksportér siden som PDF, og tag den med ud. Sæt et spørgsmålstegn ved usikre fund, så I kan tjekke dem bagefter."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-skattejagt-med-kendemaerker-i-nabolaget",
+    "title": "Lav en skattejagt med kendemærker i nabolaget",
+    "level": "begynder",
+    "skills": [
+      "Ruteplanlægning"
+    ],
+    "formats": [
+      "Ruteskitse",
+      "PDF"
+    ],
+    "outcome": "En afprøvet gåtur med fire ledetråde og et fælles slutpunkt.",
+    "keywords": [
+      "skattejagt",
+      "børn",
+      "gåtur",
+      "aktiviteter"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openstreetmap",
+        "action": "Find en kort, sammenhængende tur ad offentligt tilgængelige stier. Vælg fire let genkendelige steder og gå selv turen først."
+      },
+      {
+        "step": 2,
+        "resourceId": "excalidraw",
+        "action": "Tegn en enkel skitse fra dine egne observationer. Nummerér stederne i rækkefølge og markér tydeligt, hvor deltagerne mødes."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Skriv én gåde om hvert sted og lav en separat facitliste. Bed en anden følge den første ledetråd, før du printer resten."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-maalestoksmodel-af-solsystemet-paa-en-gaatur",
+    "title": "Lav en målestoksmodel af solsystemet på en gåtur",
+    "level": "mellem",
+    "skills": [
+      "Målestoksforhold"
+    ],
+    "formats": [
+      "ODS",
+      "Rutebeskrivelse"
+    ],
+    "outcome": "En rute hvor planeternes gennemsnitlige afstand fra Solen vises i meter.",
+    "keywords": [
+      "planeter",
+      "solsystem",
+      "afstand",
+      "målestok"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "nasa-solar-system",
+        "action": "Find planeternes gennemsnitlige afstande til Solen i samme enhed. Brug middelafstande, så placeringerne ikke afhænger af en bestemt dato."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sæt Neptuns afstand til 300 meter. Gang hver planets afstand med 300, og del med Neptuns afstand for at finde dens placering fra start."
+      },
+      {
+        "step": 3,
+        "resourceId": "openstreetmap",
+        "action": "Vælg en lige strækning på cirka 300 meter. Afmærk positionerne fra samme startpunkt undervejs, og forklar at planeternes størrelser ikke er i samme målestok."
+      }
+    ]
+  },
+  {
+    "id": "lav-en-digital-opslagsbog-til-toget-uden-net",
+    "title": "Lav en digital opslagsbog til toget uden net",
+    "level": "begynder",
+    "skills": [
+      "Offlinebrug"
+    ],
+    "formats": [
+      "ZIM",
+      "Pakkeliste"
+    ],
+    "outcome": "Et afprøvet leksikon på enheden og en liste over emner til turen.",
+    "keywords": [
+      "uden internet",
+      "rejse",
+      "tog",
+      "opslagsværk"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "kiwix",
+        "action": "Hent læseren og vælg en lille dansk eller engelsksproget ZIM-pakke, som kan være på din enhed. Hent den på forhånd via wi-fi."
+      },
+      {
+        "step": 2,
+        "resourceId": "kiwix",
+        "action": "Åbn pakken, slå netforbindelsen fra og søg efter to emner. Tjek også om den valgte udgave indeholder billeder, hvis du har brug for dem."
+      },
+      {
+        "step": 3,
+        "resourceId": "joplin",
+        "action": "Skriv fem spørgsmål til togturen i en lokal note. Prøv at finde det første svar, mens enheden stadig er offline."
+      }
+    ]
+  },
+  {
+    "id": "find-ud-af-hvor-tiden-gaar-i-en-arbejdsuge",
+    "title": "Find ud af, hvor tiden går i en arbejdsuge",
+    "level": "begynder",
+    "skills": [
+      "Tidsregistrering"
+    ],
+    "formats": [
+      "Ugeoversigt",
+      "ODS"
+    ],
+    "outcome": "En ugeopgørelse og én ændring, som du kan afprøve ugen efter.",
+    "keywords": [
+      "tidsforbrug",
+      "arbejdsuge",
+      "afbrydelser",
+      "planlægning"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "super-productivity",
+        "action": "Opret få, brede opgavetyper som møder, fordybelse og praktiske opgaver. Anslå mandag, hvor meget tid du vil bruge på hver type."
+      },
+      {
+        "step": 2,
+        "resourceId": "super-productivity",
+        "action": "Brug timeren under arbejdet i fem dage. Skift opgave ved længere afbrydelser, og stop timeren ved pauser."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Sæt forventede og registrerede minutter ved siden af hinanden i Calc. Træk forventet tid fra faktisk tid, og vælg én afvigelse at arbejde med næste uge."
+      }
+    ]
+  },
+  {
+    "id": "goer-en-mundtlig-rutine-til-en-vejledning-for-nye-frivillige",
+    "title": "Gør en mundtlig rutine til en vejledning for nye frivillige",
+    "level": "begynder",
+    "skills": [
+      "Procesbeskrivelse"
+    ],
+    "formats": [
+      "SVG",
+      "PDF"
+    ],
+    "outcome": "En gennemprøvet side med rækkefølge og svar på de mest almindelige spørgsmål.",
+    "keywords": [
+      "forening",
+      "oplæring",
+      "frivillige",
+      "flowdiagram"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "joplin",
+        "action": "Bed en erfaren frivillig gennemgå opgaven. Skriv hvert trin som en handling og notér de steder, hvor der skal træffes et valg."
+      },
+      {
+        "step": 2,
+        "resourceId": "draw-io",
+        "action": "Tegn et flowdiagram med en tydelig start og slutning. Brug en rombe ved hvert spørgsmål og skriv ja eller nej på de to pile."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Indsæt diagrammet i Writer og tilføj en kontaktrolle til tilfælde, hvor vejledningen ikke passer. Lad en ny frivillig afprøve siden før eksport."
+      }
+    ]
+  },
+  {
+    "id": "goer-en-praesentation-laesbar-fra-bagerste-raekke",
+    "title": "Gør en præsentation læsbar fra bagerste række",
+    "level": "begynder",
+    "skills": [
+      "Læsbarhed"
+    ],
+    "formats": [
+      "ODP",
+      "PDF"
+    ],
+    "outcome": "Et kort slidesæt, hvor tekst og figurer er afprøvet på afstand.",
+    "keywords": [
+      "præsentation",
+      "kontrast",
+      "tilgængelighed",
+      "foredrag"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Vælg den tætteste side i Impress. Del lange forklaringer over to sider, og giv hver figur en kort beskrivelse."
+      },
+      {
+        "step": 2,
+        "resourceId": "webaim-contrast-checker",
+        "action": "Indtast tekstens og baggrundens farvekoder. Kontrollér resultatet for almindelig tekst og justér parret, hvis testen viser for lav kontrast."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Vis præsentationen i fuld skærm og se den fra den forventede afstand. Kontrollér også, at diagrammer kan forstås ved hjælp af etiketter uden farver."
+      }
+    ]
+  },
+  {
+    "id": "ryd-op-i-en-rodet-liste-med-stednavne",
+    "title": "Ryd op i en rodet liste med stednavne",
+    "level": "mellem",
+    "skills": [
+      "Tekstrensning"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "outcome": "En ensartet stedliste med en dokumenteret kobling til de oprindelige værdier.",
+    "keywords": [
+      "OpenRefine",
+      "dubletter",
+      "stavning",
+      "regneark"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Kopiér listen i Calc. Tilføj et fortløbende rækkenummer og gem en arbejdskopi som CSV i UTF-8."
+      },
+      {
+        "step": 2,
+        "resourceId": "openrefine",
+        "action": "Importér filen lokalt, og kopiér kolonnen med stednavne. Brug en tekstfacet og klyngedannelse til at finde mulige stavevarianter."
+      },
+      {
+        "step": 3,
+        "resourceId": "openrefine",
+        "action": "Godkend kun forslag, hvor du har kontrolleret, at stederne er identiske. Eksportér begge kolonner og rækkenummeret som CSV."
+      },
+      {
+        "step": 4,
+        "resourceId": "libreoffice",
+        "action": "Åbn resultatet i Calc. Sammenlign antal rækker og kontrollér, at æ, ø og å stadig vises korrekt."
+      }
+    ]
+  },
+  {
+    "id": "laer-at-finde-manglende-raekker-med-sql",
+    "title": "Lær at finde manglende rækker med SQL",
+    "level": "mellem",
+    "skills": [
+      "Forespørgsler"
+    ],
+    "formats": [
+      "SQL",
+      "Notat"
+    ],
+    "outcome": "En afprøvet forespørgsel, der viser hvilke poster der mangler en tilknytning.",
+    "keywords": [
+      "SQL",
+      "LEFT JOIN",
+      "tabeller",
+      "datakvalitet"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "sqlbolt",
+        "action": "Find øvelsen om ydre sammenkoblinger. Vælg en tabel, hvor alle rækker skal bevares, og notér den kolonne, der forbinder de to tabeller."
+      },
+      {
+        "step": 2,
+        "resourceId": "sqlbolt",
+        "action": "Sammenlign et almindeligt JOIN med et LEFT JOIN. Filtrér derefter på IS NULL i den højre tabels nøglekolonne, og se hvilke rækker der står tilbage."
+      },
+      {
+        "step": 3,
+        "resourceId": "sqlzoo",
+        "action": "Prøv samme idé i en af øvelserne om JOIN med andre tabeller. Kontrollér på et enkelt eksempel, om rækken faktisk mangler et match."
+      }
+    ]
+  },
+  {
+    "id": "afproev-en-matematisk-gaade-med-dit-foerste-python-program",
+    "title": "Afprøv en matematisk gåde med dit første Python-program",
+    "level": "mellem",
+    "skills": [
+      "Programmering med løkker"
+    ],
+    "formats": [
+      "PY",
+      "Testtabel"
+    ],
+    "outcome": "Et lille program, som er kontrolleret på tal, du også kan gennemregne i hånden.",
+    "keywords": [
+      "python",
+      "begynder",
+      "problemløsning",
+      "programmering"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "project-euler",
+        "action": "Vælg en opgave om multipla. Skriv med egne ord, hvilke tal der skal tælles med, og om den øvre grænse selv indgår."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Lav en tabel i Calc med tallene fra 1 til 20. Markér de tal, der opfylder mindst ét af kravene, og tæl fælles multipla én gang."
+      },
+      {
+        "step": 3,
+        "resourceId": "python",
+        "action": "Skriv en løkke med restoperatoren % og en samlet betingelse med or. Sammenlign programmets liste og sum med tabellen, før du prøver en større grænse."
+      }
+    ]
+  },
+  {
+    "id": "scan-familiebilleder",
+    "title": "Digitalisér gamle familiebilleder",
+    "outcome": "Et dateret fotoarkiv med originaler og lette kopier til familien.",
+    "level": "begynder",
+    "skills": [
+      "Adgang til en scanner"
+    ],
+    "formats": [
+      "TIFF",
+      "JPEG"
+    ],
+    "keywords": [
+      "Digitalisér gamle familiebilleder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "naps2",
+        "action": "Rens scannerens glas og prøvescan ét foto. Se det ved fuld størrelse, og justér opløsning og beskæring."
+      },
+      {
+        "step": 2,
+        "resourceId": "naps2",
+        "action": "Gem de fulde scanninger som TIFF i en mappe med dato. Gem også en kopi på et andet drev."
+      },
+      {
+        "step": 3,
+        "resourceId": "digikam",
+        "action": "Saml billeder efter årti og mærk dem med steder og kendte personer. Markér usikre årstal."
+      },
+      {
+        "step": 4,
+        "resourceId": "gimp",
+        "action": "Eksportér mindre JPEG-kopier til deling. Kontrollér metadata og aftal delingen med de afbildede."
+      }
+    ]
+  },
+  {
+    "id": "privat-dokumentarkiv",
+    "title": "Byg en privat dokumentdatabase",
+    "outcome": "Et lokalt arkiv med søgbar tekst i scannede dokumenter.",
+    "level": "mellem",
+    "skills": [
+      "Installation af programmer"
+    ],
+    "formats": [
+      "PDF",
+      "OCR"
+    ],
+    "keywords": [
+      "Byg en privat dokumentdatabase"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "naps2",
+        "action": "Lav OCR på en ufølsom prøveside og vælg det relevante sprog. Kontrollér at du kan markere tekst i PDF-filen."
+      },
+      {
+        "step": 2,
+        "resourceId": "zotero",
+        "action": "Brug en lokal profil uden synkronisering i en mappe uden automatisk cloudbackup. Indlæs PDF-filen som bilag og tilføj et emneord."
+      },
+      {
+        "step": 3,
+        "resourceId": "zotero",
+        "action": "Søg med “Everything” efter en sætning inde i bilaget. Tjek indeksering og tegnfejl ved manglende fund. Planlæg en sikker lokal backup."
+      }
+    ]
+  },
+  {
+    "id": "lokal-sprogmodel",
+    "title": "Kør AI lokalt på din computer",
+    "outcome": "En lokal prøvekørsel med skyfunktioner slået fra.",
+    "level": "avanceret",
+    "skills": [
+      "Installation",
+      "Miljøvariabler"
+    ],
+    "formats": [
+      "Tekst"
+    ],
+    "keywords": [
+      "Kør AI lokalt på din computer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "ollama",
+        "action": "Installér programmet fra projektet. Vælg en lille lokal model, tjek dens licens og sammenlign hukommelsesbehovet med din computer."
+      },
+      {
+        "step": 2,
+        "resourceId": "ollama",
+        "action": "Hent modellen. Sæt miljøvariablen OLLAMA_NO_CLOUD=1, genstart programmet og vælg den lokale model."
+      },
+      {
+        "step": 3,
+        "resourceId": "ollama",
+        "action": "Afbryd nettet og bed modellen opsummere en kort, opdigtet tekst. Kontrollér alle tal og egennavne selv."
+      }
+    ]
+  },
+  {
+    "id": "fjern-fotodata",
+    "title": "Fjern metadata fra et foto før deling",
+    "outcome": "En JPEG-kopi uden de valgte kamerafelter og med en bevaret original.",
+    "level": "begynder",
+    "skills": [
+      "Filhåndtering"
+    ],
+    "formats": [
+      "JPEG"
+    ],
+    "keywords": [
+      "Fjern metadata fra et foto før deling"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "digikam",
+        "action": "Find et af dine egne fotos og se efter GPS, kameramodel og tidsstempel i metadata."
+      },
+      {
+        "step": 2,
+        "resourceId": "gimp",
+        "action": "Vælg Eksportér som og et nyt JPEG-filnavn. Fjern markering for Exif, XMP og IPTC samt en eventuel kommentar."
+      },
+      {
+        "step": 3,
+        "resourceId": "digikam",
+        "action": "Genåbn den eksporterede fil. Tjek felterne, filnavnet og synlige adresser i billedet. Bevar nødvendige oplysninger om ophav."
+      }
+    ]
+  },
+  {
+    "id": "transskriber-interview",
+    "title": "Transskribér dansk lyd lokalt",
+    "outcome": "En gennemlyttet transskription med markerede tvivlspunkter.",
+    "level": "avanceret",
+    "skills": [
+      "Kommandolinje",
+      "Installation"
+    ],
+    "formats": [
+      "WAV",
+      "TXT"
+    ],
+    "keywords": [
+      "Transskribér dansk lyd lokalt"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "audacity",
+        "action": "Brug en optagelse du har ret til at behandle. Eksportér et prøveminut som WAV."
+      },
+      {
+        "step": 2,
+        "resourceId": "whisper-local",
+        "action": "Følg installationsvejledningen med FFmpeg og Whisper. Vælg en flersproget model og transskribér prøven med dansk som sprog."
+      },
+      {
+        "step": 3,
+        "resourceId": "audacity",
+        "action": "Afspil korte passager mens du retter teksten. Markér utydelige ord, og kontrollér især navne og tal, før du tager resten."
+      }
+    ]
+  },
+  {
+    "id": "produktfoto",
+    "title": "Lav professionelle produktbilleder hjemme",
+    "outcome": "En ensartet serie billeder til et produktkatalog.",
+    "level": "begynder",
+    "skills": [
+      "Kamera eller telefon"
+    ],
+    "formats": [
+      "JPEG",
+      "WebP"
+    ],
+    "keywords": [
+      "Lav professionelle produktbilleder hjemme"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "digikam",
+        "action": "Fotografér din vare i blødt lys fra vinduet på en rolig baggrund. Vælg et skarpt billede fra hver vinkel via lysbordet."
+      },
+      {
+        "step": 2,
+        "resourceId": "gimp",
+        "action": "Ret perspektiv og beskær ensartet. Sammenhold farver og detaljer med varen, så billedet gengiver den korrekt."
+      },
+      {
+        "step": 3,
+        "resourceId": "squoosh",
+        "action": "Lav lette webkopier af billeder uden følsomme oplysninger. Sammenlign tekst og kanter før og efter komprimering."
+      }
+    ]
+  },
+  {
+    "id": "egen-side",
+    "title": "Lav din egen gratis hjemmeside",
+    "outcome": "En lille statisk præsentationsside klar til GitHub Pages.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende HTML",
+      "GitHub-konto ved udgivelse"
+    ],
+    "formats": [
+      "HTML",
+      "CSS"
+    ],
+    "keywords": [
+      "Lav din egen gratis hjemmeside"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "mdn-web-docs",
+        "action": "Start med en lokal index.html med overskrift, kort introduktion og et link. Brug relative stier til billeder og typografi."
+      },
+      {
+        "step": 2,
+        "resourceId": "webaim-contrast-checker",
+        "action": "Tjek læsbarheden. Gennemgå også siden med tabulatortasten og på mobil."
+      },
+      {
+        "step": 3,
+        "resourceId": "github-pages",
+        "action": "Læs brugsgrænserne og undersøg om indholdet egner sig til et offentligt projekt. Fjern private filer og nøgler."
+      },
+      {
+        "step": 4,
+        "resourceId": "github-pages",
+        "action": "Hvis du vil udgive siden, vælg en offentlig kilde i Pages-indstillingerne. Kontrollér links og billedstier under projektnavnet."
+      }
+    ]
+  },
+  {
+    "id": "husets-historie",
+    "title": "Undersøg dit hus’ historie",
+    "outcome": "En tidslinje over bygninger og ændringer med kilder.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Undersøg dit hus’ historie"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "bbr-opslag",
+        "action": "Find adressen og notér byggeår og eventuelle ombygninger. Brug oplysningerne som spor."
+      },
+      {
+        "step": 2,
+        "resourceId": "historiske-kort",
+        "action": "Sammenlign matriklen på kort fra to perioder. Notér kortblad, dato og ændringer i skel."
+      },
+      {
+        "step": 3,
+        "resourceId": "arkiv-dk",
+        "action": "Søg på vejnavn og lokalitet i det lokale arkiv. Knyt billeder og beskrivelser til tidslinjen og markér modstridende oplysninger."
+      }
+    ]
+  },
+  {
+    "id": "gamle-luftfotos",
+    "title": "Find historiske luftfotos af en adresse",
+    "outcome": "En dokumenteret sammenligning af stedet på tværs af årtier.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Find historiske luftfotos af en adresse"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "historiske-kort",
+        "action": "Find stedet på et ældre kort og udvælg to faste pejlemærker, fx en kirke og et vejkryds."
+      },
+      {
+        "step": 2,
+        "resourceId": "danmark-set-fra-luften",
+        "action": "Zoom ind på kortet. Se flere nærliggende optagelser og sammenhold tagryg, skel og veje med pejlemærkerne."
+      },
+      {
+        "step": 3,
+        "resourceId": "danmark-set-fra-luften",
+        "action": "Notér år eller tidsinterval og gem linket. Tjek brugsretten på billedet før offentlig deling."
+      }
+    ]
+  },
+  {
+    "id": "prisudvikling",
+    "title": "Følg prisændringer med offentlige data",
+    "outcome": "Et regneark der viser ændringen i en valgt varegruppe.",
+    "level": "mellem",
+    "skills": [
+      "Regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "Følg prisændringer med offentlige data"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-pris01",
+        "action": "Vælg én varegruppe og indekstal for to sammenlignelige måneder. Notér enhed, basis og tabelkode."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn procentændringen som (nyt indeks / gammelt indeks − 1) × 100. Brug kun et positivt udgangspunkt."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Gentag med næste periode og opdatér din graf. Angiv Danmarks Statistik, PRIS01, udtræksdato og egen beregning."
+      }
+    ]
+  },
+  {
+    "id": "laeremidler-fag",
+    "title": "Find gratis undervisningsmaterialer efter fag",
+    "outcome": "Et kort undervisningsforløb med mål, aktivitet og kilde.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Find gratis undervisningsmaterialer efter fag"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "oer-commons",
+        "action": "Vælg klassetrin og fag, og find et materiale til et afgrænset læringsmål. Tjek sprog og konkret licens."
+      },
+      {
+        "step": 2,
+        "resourceId": "phet",
+        "action": "Vælg et eksperiment til matematik eller naturfag og formulér en forudsigelse, eleverne kan teste."
+      },
+      {
+        "step": 3,
+        "resourceId": "openstax",
+        "action": "Find et tilhørende afsnit til fordybelse. Skriv en kontrolopgave og gem links til originalerne."
+      }
+    ]
+  },
+  {
+    "id": "matematik-fag",
+    "title": "Undervis i lineære funktioner",
+    "outcome": "En aktivitet om forskellen på hældning og skæring.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Undervis i lineære funktioner"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "geogebra",
+        "action": "Tegn y = 2x + 1 og bed eleverne gætte grafens værdi ved x = 3."
+      },
+      {
+        "step": 2,
+        "resourceId": "geogebra",
+        "action": "Ændr først 2 og dernæst 1. Lad eleverne tegne forventningen inden hver ændring."
+      },
+      {
+        "step": 3,
+        "resourceId": "khan-academy",
+        "action": "Find øvelser om lineære funktioner. Bed eleverne forklare én fejl i deres egen forudsigelse."
+      }
+    ]
+  },
+  {
+    "id": "sprog-fag",
+    "title": "Øv engelsk i korte lektioner",
+    "outcome": "En ugeplan med konkrete lytte- og skriveøvelser.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Øv engelsk i korte lektioner"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "cambridge-english-activities",
+        "action": "Vælg en kort opgave på dit niveau. Skriv tre ukendte ord og forklar dem i kontekst."
+      },
+      {
+        "step": 2,
+        "resourceId": "british-council-learnenglish",
+        "action": "Find en lytteøvelse om samme emne. Lyt først uden støtte og derefter med tekst hvis muligt."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Brug ordene i fem nye sætninger. Prøv at genskabe dem fra hukommelsen to dage senere."
+      }
+    ]
+  },
+  {
+    "id": "historie-fag",
+    "title": "Lær kildekritik med et filmklip",
+    "outcome": "Et elevark med skel mellem iagttagelser og fortolkninger.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Lær kildekritik med et filmklip"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "danmark-paa-film",
+        "action": "Find en kort optagelse af livet i en by. Skriv årstal, afsender og tre ting der er direkte synlige."
+      },
+      {
+        "step": 2,
+        "resourceId": "arkiv-dk",
+        "action": "Find et fotografi fra samme by og periode. Notér hvad fotografen har valgt at vise."
+      },
+      {
+        "step": 3,
+        "resourceId": "danmarkshistorien-paa-lex",
+        "action": "Sammenhold begge kilder med en oversigt over perioden. Formulér ét spørgsmål der kræver en anden type kilde."
+      }
+    ]
+  },
+  {
+    "id": "billedlicens",
+    "title": "Tjek om et billede må bruges i din virksomhed",
+    "outcome": "Et kildekort med betingelserne for ét konkret billede.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Tjek om et billede må bruges i din virksomhed"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "openverse",
+        "action": "Find et billede og følg linket til originalfilen. Tjek at licensen faktisk er angivet der."
+      },
+      {
+        "step": 2,
+        "resourceId": "cc-licenser",
+        "action": "Kontrollér ophaver, version, tilladelse til kommerciel brug, ændringer og eventuelle krav ved deling. Afklar andre rettigheder separat."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Gem filens adresse, dato, licenslink og kreditering. Vælg et andet billede, hvis vilkårene er uklare."
+      }
+    ]
+  },
+  {
+    "id": "lydbog",
+    "title": "Lån en lydbog via biblioteket",
+    "outcome": "Et digitalt lån eller en reservation og et alternativ til ventetid.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Lån en lydbog via biblioteket"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "bibliotek-dk",
+        "action": "Find dit bibliotek og undersøg, hvordan du bliver oprettet som låner."
+      },
+      {
+        "step": 2,
+        "resourceId": "biblo",
+        "action": "Åbn Biblo, vælg dit bibliotek og søg efter en forfatter. Vælg lydbogsudgaven, og se om den kan lånes eller reserveres."
+      },
+      {
+        "step": 3,
+        "resourceId": "bla-titler",
+        "action": "Se efter et blåt bånd, hvis den almindelige kvote er brugt. Kontrollér lånestatus inden du forlader appen."
+      }
+    ]
+  },
+  {
+    "id": "energi-overblik",
+    "title": "Gennemgå din elaftale",
+    "outcome": "En sammenligning af to aftaler med samme forudsætninger.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Gennemgå din elaftale"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "elpris",
+        "action": "Notér dit årsforbrug fra regningen, og sammenlign to produkter ved samme forbrug og postnummer."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sæt abonnement, gebyrer, introduktionsperiode og øvrige prisdele i separate kolonner. Notér forudsætninger for variable priser."
+      },
+      {
+        "step": 3,
+        "resourceId": "sparenergi",
+        "action": "Udvælg én mulig ændring i elforbruget og beregn hvad den ville betyde i begge tilbud."
+      }
+    ]
+  },
+  {
+    "id": "kursusplan",
+    "title": "Forbered en samtale om efteruddannelse",
+    "outcome": "En kort plan med kursus, mulige støtteordninger og ubesvarede spørgsmål.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Forbered en samtale om efteruddannelse"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "e-vejledning",
+        "action": "Beskriv nuværende opgaver og én færdighed, du gerne vil bruge på jobbet. Find et relevant forløb med vejledningen."
+      },
+      {
+        "step": 2,
+        "resourceId": "kompetencefonde",
+        "action": "Undersøg, om din overenskomst giver mulighed for at søge, og notér hvem der skal stå for ansøgningen."
+      },
+      {
+        "step": 3,
+        "resourceId": "omstillingsfonden",
+        "action": "Spørg uddannelsesstedet om målgruppe og ledige midler før tilmelding. Få skriftligt svar om egenbetaling."
+      }
+    ]
+  },
+  {
+    "id": "flytteleje",
+    "title": "Få overblik før du flytter i lejebolig",
+    "outcome": "En liste med frister, bilag og forventede boligudgifter.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Få overblik før du flytter i lejebolig"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "borger-flytning-i-danmark",
+        "action": "Find reglerne for netop din flytning og notér hvornår du skal anmelde den."
+      },
+      {
+        "step": 2,
+        "resourceId": "boligstoette",
+        "action": "Se om du kan bruge beregneren, og tjek ansøgningsfristen i forhold til indflytningen."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Lav et budget med både engangsbeløb og faste udgifter. Hold en mulig støtte adskilt fra bekræftede indtægter."
+      }
+    ]
+  },
+  {
+    "id": "laesehjaelp",
+    "title": "Find læsehjælp til en ny uddannelse",
+    "outcome": "En oversigt over mulige hjælpemidler og de rette kontaktpersoner.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Find læsehjælp til en ny uddannelse"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "sps",
+        "action": "Spørg uddannelsesstedets SPS-ansvarlige om muligheder og dokumentation for netop dit forløb."
+      },
+      {
+        "step": 2,
+        "resourceId": "nota-service",
+        "action": "Undersøg medlemsbetingelserne. Søg efter den konkrete udgave på din litteraturliste."
+      },
+      {
+        "step": 3,
+        "resourceId": "ordblindeundervisning",
+        "action": "Find et lokalt tilbud og spørg om et forløb, hvor du kan øve dine læseværktøjer."
+      }
+    ]
+  },
+  {
+    "id": "reparation-hverdag",
+    "title": "Gør klar til en reparationscafé",
+    "outcome": "En fejlbeskrivelse og en aftale med en lokal café.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Gør klar til en reparationscafé"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "klagefrister",
+        "action": "Undersøg først, om du bør kontakte sælgeren. Gem købsbevis og billeder af fejlen."
+      },
+      {
+        "step": 2,
+        "resourceId": "repair-cafe-danmark",
+        "action": "Find et arrangement og spørg, hvilke ting de tager imod. Afklar eventuelle udgifter til dele."
+      },
+      {
+        "step": 3,
+        "resourceId": "libreoffice",
+        "action": "Skriv modelnummer og en kort beskrivelse af problemet. Lad risikofyldt arbejde være op til fagfolk."
+      }
+    ]
+  },
+  {
+    "id": "virksomhed-ide",
+    "title": "Afprøv en idé før du starter virksomhed",
+    "outcome": "En tydelig målgruppe, tre interviewspørgsmål og et udkast til budget.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Afprøv en idé før du starter virksomhed"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "business-model-canvas",
+        "action": "Beskriv en bestemt kundetype og et problem med dine egne ord. Notér den mest usikre antagelse."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Skriv tre åbne spørgsmål til mulige kunder og et overslag over de første udgifter."
+      },
+      {
+        "step": 3,
+        "resourceId": "erhvervshusene",
+        "action": "Find et tilbud om sparring i dit område og spørg til betingelserne for deltagelse."
+      }
+    ]
+  },
+  {
+    "id": "anmodning-forbered",
+    "title": "Forbered dig til gratis retshjælp",
+    "outcome": "En kort tidslinje og et fokuseret spørgsmål til den mundtlige rådgivning.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Forbered dig til gratis retshjælp"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "libreoffice",
+        "action": "Sortér sagens begivenheder efter dato. Skeln mellem hvad du ved og hvad der stadig er uklart."
+      },
+      {
+        "step": 2,
+        "resourceId": "advokatvagten",
+        "action": "Vælg dit vigtigste spørgsmål. Find den lokale åbningstid, og medbring kun relevante papirer."
+      },
+      {
+        "step": 3,
+        "resourceId": "advokatvagten",
+        "action": "Skriv efter mødet næste skridt og eventuelle frister ned. Afklar, om du skal søge yderligere bistand."
+      }
+    ]
+  },
+  {
+    "id": "laeseartikel",
+    "title": "Find en lovligt åben artikeludgave",
+    "outcome": "En åben artikel og en reference til den udgave du har læst.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en computer"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "Find en lovligt åben artikeludgave"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "unpaywall",
+        "action": "Gå til artiklens side i en understøttet browser med udvidelsen installeret. Se efter et link til en åben kopi."
+      },
+      {
+        "step": 2,
+        "resourceId": "zotero",
+        "action": "Gem både DOI og adressen på den fundne kopi. Tjek titel, år og forfattere."
+      },
+      {
+        "step": 3,
+        "resourceId": "zotero",
+        "action": "Notér om det er et manuskript eller den endelige udgave. Kontrollér sidetal før du citerer."
+      }
+    ]
+  },
+  {
+    "id": "ret-reklamation",
+    "title": "Handleplan · Min vare er gået i stykker",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "reklamationsret",
+      "defekt",
+      "vare i stykker",
+      "garanti",
+      "købelov",
+      "reparation",
+      "omlevering"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "klagefrister",
+        "action": "Find købsbevis og leveringsdato."
+      },
+      {
+        "step": 2,
+        "resourceId": "klagefrister",
+        "action": "Beskriv fejlen og hvornår du opdagede den. Tag gerne billeder."
+      },
+      {
+        "step": 3,
+        "resourceId": "klagefrister",
+        "action": "Skriv til sælgeren og bed om en løsning. Gem svaret og en eventuel reparationsseddel."
+      },
+      {
+        "step": 4,
+        "resourceId": "klagefrister",
+        "action": "Næste skridt ved uenighed. Klag først til sælgeren. Hvis sagen ikke løses, så find det relevante godkendte ankenævn eller undersøg, om Mæglingsteamet for Forbrugerklager kan tage sagen."
+      }
+    ]
+  },
+  {
+    "id": "ret-mistet-bon",
+    "title": "Handleplan · Jeg vil klage, men bonen er væk",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "bon",
+      "kvittering",
+      "MobilePay",
+      "købsbevis",
+      "kontoudskrift"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "bon-eller-kvittering",
+        "action": "Se efter en digital kvittering eller et foto."
+      },
+      {
+        "step": 2,
+        "resourceId": "bon-eller-kvittering",
+        "action": "Find den konkrete betaling, og kontrollér om den vedrører én vare."
+      },
+      {
+        "step": 3,
+        "resourceId": "bon-eller-kvittering",
+        "action": "Send det relevante bilag til butikken sammen med din reklamation."
+      },
+      {
+        "step": 4,
+        "resourceId": "bon-eller-kvittering",
+        "action": "Næste skridt ved uenighed. Klag først til sælgeren. Hvis sagen ikke løses, så find det relevante godkendte ankenævn eller undersøg, om Mæglingsteamet for Forbrugerklager kan tage sagen."
+      }
+    ]
+  },
+  {
+    "id": "ret-fortryd-netkoeb",
+    "title": "Handleplan · Jeg har fortrudt et netkøb",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "retur",
+      "fortrydelse",
+      "netkøb",
+      "returfragt",
+      "pakkeshop",
+      "webshop"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "fortrydelsesret",
+        "action": "Gem ordrebekræftelse og afhentningsdato."
+      },
+      {
+        "step": 2,
+        "resourceId": "fortrydelsesret",
+        "action": "Skriv udtrykkeligt til butikken, at du fortryder. Det er ikke nok bare at lade pakken ligge."
+      },
+      {
+        "step": 3,
+        "resourceId": "fortrydelsesret",
+        "action": "Returnér varen og gem indleveringskvitteringen."
+      },
+      {
+        "step": 4,
+        "resourceId": "fortrydelsesret",
+        "action": "Næste skridt ved uenighed. Skriv til sælgeren, hvis pengene udebliver. Ved rettidig returnering kan du også kontakte banken. Forbruger Europa kan hjælpe med køb i andre EU-lande."
+      }
+    ]
+  },
+  {
+    "id": "ret-depositum",
+    "title": "Handleplan · Min udlejer beholder mit depositum",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "udlejer",
+      "depositum",
+      "fraflytning",
+      "lejer",
+      "istandsættelse",
+      "indskud"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "huslejenaevn",
+        "action": "Bed om en opgørelse, og angiv de præcise fradrag, du er uenig i."
+      },
+      {
+        "step": 2,
+        "resourceId": "huslejenaevn",
+        "action": "Saml kontrakt, billeder, eventuelle synsrapporter og korrespondance."
+      },
+      {
+        "step": 3,
+        "resourceId": "huslejenaevn",
+        "action": "Send en skriftlig klage med bilag til huslejenævnet i den kommune, hvor boligen ligger."
+      },
+      {
+        "step": 4,
+        "resourceId": "huslejenaevn",
+        "action": "Næste skridt ved uenighed. I København går en klage over huslejenævnets afgørelse om depositum normalt til Ankenævnet for Københavnske Huslejenævn. I andre kommuner skal sagen indbringes for boligretten."
+      }
+    ]
+  },
+  {
+    "id": "ret-boligstoette-flytning",
+    "title": "Handleplan · Jeg er lige flyttet og vil søge boligstøtte",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "boligsikring",
+      "flytning",
+      "husleje",
+      "boligstøtte",
+      "frist"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "boligstoette",
+        "action": "Meld flytning til folkeregistret."
+      },
+      {
+        "step": 2,
+        "resourceId": "boligstoette",
+        "action": "Gør lejekontrakten klar, hvis du bor til privat leje."
+      },
+      {
+        "step": 3,
+        "resourceId": "boligstoette",
+        "action": "Send ansøgningen på borger.dk og gem kvitteringen. Beregneren alene er ikke en ansøgning."
+      },
+      {
+        "step": 4,
+        "resourceId": "boligstoette",
+        "action": "Næste skridt ved uenighed. Klag til Udbetaling Danmark. Beskriv, hvilken del af beregningen du mener er forkert, og vedlæg relevante bilag."
+      }
+    ]
+  },
+  {
+    "id": "ret-fly-forsinkelse",
+    "title": "Handleplan · Mit fly var forsinket",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "flyforsinkelse",
+      "forsinket fly",
+      "kompensation",
+      "EU261",
+      "flyrejse"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "flypassager",
+        "action": "Gem booking og oplysninger om planlagt og faktisk ankomst."
+      },
+      {
+        "step": 2,
+        "resourceId": "flypassager",
+        "action": "Brug Trafikstyrelsens guide til at tjekke ruten og forsinkelsen."
+      },
+      {
+        "step": 3,
+        "resourceId": "flypassager",
+        "action": "Send kravet til flyselskabet, og gem en kopi og svaret."
+      },
+      {
+        "step": 4,
+        "resourceId": "flypassager",
+        "action": "Næste skridt ved uenighed. Ved en hændelse i Danmark kan du efter afslag eller manglende svar efter seks uger gå til Trafikstyrelsen. Behandlingen er gratis."
+      }
+    ]
+  },
+  {
+    "id": "ret-fly-aflysning",
+    "title": "Handleplan · Mit fly blev aflyst",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "aflysning",
+      "aflyst fly",
+      "refusion",
+      "ombooking",
+      "EU261"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "flypassager",
+        "action": "Gem beskeden om aflysningen med dato og tidspunkt."
+      },
+      {
+        "step": 2,
+        "resourceId": "flypassager",
+        "action": "Undersøg alternativerne, før du vælger refusion eller omlægning."
+      },
+      {
+        "step": 3,
+        "resourceId": "flypassager",
+        "action": "Send dit valg til selskabet, og bed særskilt om vurdering af kompensation."
+      },
+      {
+        "step": 4,
+        "resourceId": "flypassager",
+        "action": "Næste skridt ved uenighed. Ved en hændelse i Danmark kan du efter afslag eller manglende svar efter seks uger gå til Trafikstyrelsen. Behandlingen er gratis."
+      }
+    ]
+  },
+  {
+    "id": "ret-tog-forsinkelse",
+    "title": "Handleplan · Mit DSB-tog kom for sent",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "togforsinkelse",
+      "rejsetidsgaranti",
+      "DSB",
+      "kompensation",
+      "togbillet"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dsb-rejsetidsgaranti",
+        "action": "Find dit rejsebevis og notér faktisk ankomst."
+      },
+      {
+        "step": 2,
+        "resourceId": "dsb-rejsetidsgaranti",
+        "action": "Brug ansøgningen om Basis Rejsetidsgaranti og vedlæg dokumentation."
+      },
+      {
+        "step": 3,
+        "resourceId": "dsb-rejsetidsgaranti",
+        "action": "Vælg kompensationsform og gem svaret."
+      },
+      {
+        "step": 4,
+        "resourceId": "dsb-rejsetidsgaranti",
+        "action": "Næste skridt ved uenighed. Bed DSB om en skriftlig afgørelse. Er du uenig, kan Ankenævnet for Bus, Tog og Metro behandle relevante tvister mod et gebyr."
+      }
+    ]
+  },
+  {
+    "id": "ret-gdpr-indsigt",
+    "title": "Handleplan · Hvad ved en virksomhed om mig?",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "GDPR",
+      "indsigt",
+      "persondata",
+      "artikel 15",
+      "datakopi"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "datatilsynet",
+        "action": "Find kontaktoplysninger til den dataansvarlige."
+      },
+      {
+        "step": 2,
+        "resourceId": "datatilsynet",
+        "action": "Beskriv, hvilken konto eller periode du spørger til. Brug en sikker kanal til følsomme oplysninger."
+      },
+      {
+        "step": 3,
+        "resourceId": "datatilsynet",
+        "action": "Gem anmodningen med dato, og tjek om svaret dækker hele spørgsmålet."
+      },
+      {
+        "step": 4,
+        "resourceId": "datatilsynet",
+        "action": "Næste skridt ved uenighed. Kontakt først den dataansvarlige. Hvis sagen ikke løses, kan du klage til Datatilsynet. Vedlæg din anmodning og et eventuelt svar."
+      }
+    ]
+  },
+  {
+    "id": "ret-gdpr-rettelse",
+    "title": "Handleplan · Der står noget forkert om mig",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "GDPR",
+      "berigtigelse",
+      "rettelse",
+      "fejl",
+      "personoplysninger"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "datatilsynet",
+        "action": "Udpeg den konkrete oplysning og hvor du fandt den."
+      },
+      {
+        "step": 2,
+        "resourceId": "datatilsynet",
+        "action": "Forklar, hvad der er korrekt, og vedlæg relevant dokumentation."
+      },
+      {
+        "step": 3,
+        "resourceId": "datatilsynet",
+        "action": "Bed om at få bekræftet ændringen eller at din uenighed er registreret."
+      },
+      {
+        "step": 4,
+        "resourceId": "datatilsynet",
+        "action": "Næste skridt ved uenighed. Kontakt først den dataansvarlige. Hvis sagen ikke løses, kan du klage til Datatilsynet. Vedlæg din anmodning og et eventuelt svar."
+      }
+    ]
+  },
+  {
+    "id": "ret-gdpr-sletning",
+    "title": "Handleplan · Jeg vil have mine oplysninger slettet",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "GDPR",
+      "sletning",
+      "retten til at blive glemt",
+      "samtykke",
+      "privatliv"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "datatilsynet",
+        "action": "Angiv konto og de oplysninger, du ønsker slettet."
+      },
+      {
+        "step": 2,
+        "resourceId": "datatilsynet",
+        "action": "Forklar, hvorfor du mener, betingelserne er opfyldt."
+      },
+      {
+        "step": 3,
+        "resourceId": "datatilsynet",
+        "action": "Bed om en begrundelse, hvis organisationen vil beholde noget."
+      },
+      {
+        "step": 4,
+        "resourceId": "datatilsynet",
+        "action": "Næste skridt ved uenighed. Kontakt først den dataansvarlige. Hvis sagen ikke løses, kan du klage til Datatilsynet. Vedlæg din anmodning og et eventuelt svar."
+      }
+    ]
+  },
+  {
+    "id": "ret-gdpr-markedsfoering",
+    "title": "Handleplan · En virksomhed bruger mine data til reklamer",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "GDPR",
+      "indsigelse",
+      "reklame",
+      "markedsføring",
+      "profilering"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "datatilsynet",
+        "action": "Identificér afsenderen via dennes officielle kontaktoplysninger."
+      },
+      {
+        "step": 2,
+        "resourceId": "datatilsynet",
+        "action": "Send en tydelig indsigelse skriftligt, og gem en kopi."
+      },
+      {
+        "step": 3,
+        "resourceId": "datatilsynet",
+        "action": "Gem også eventuelle nye henvendelser med dato."
+      },
+      {
+        "step": 4,
+        "resourceId": "datatilsynet",
+        "action": "Næste skridt ved uenighed. Kontakt først den dataansvarlige. Hvis sagen ikke løses, kan du klage til Datatilsynet. Vedlæg din anmodning og et eventuelt svar."
+      }
+    ]
+  },
+  {
+    "id": "ret-aktindsigt-dokumenter",
+    "title": "Handleplan · Jeg vil se dokumenter hos en myndighed",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "aktindsigt",
+      "kommune",
+      "dokumenter",
+      "offentlighedsloven",
+      "partsaktindsigt"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "aktindsigt",
+        "action": "Find myndigheden med dokumenterne."
+      },
+      {
+        "step": 2,
+        "resourceId": "aktindsigt",
+        "action": "Beskriv emne og periode. Tilføj eventuelt et sagsnummer."
+      },
+      {
+        "step": 3,
+        "resourceId": "aktindsigt",
+        "action": "Bed om en begrundelse og klagevejledning ved helt eller delvist afslag."
+      },
+      {
+        "step": 4,
+        "resourceId": "aktindsigt",
+        "action": "Næste skridt ved uenighed. Følg klagevejledningen til den øverste administrative klageinstans for sagen. Efter 14 arbejdsdage uden færdigbehandling kan du klage særskilt over behandlingstiden, hvis der er en klageinstans."
+      }
+    ]
+  },
+  {
+    "id": "ret-ombudsmand-klage",
+    "title": "Handleplan · En myndighed har behandlet min sag forkert",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "ombudsmand",
+      "klagesag",
+      "sagsbehandlingstid",
+      "myndighed",
+      "rykker"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "ombudsmanden",
+        "action": "Saml myndighedernes svar og dine eventuelle rykkere."
+      },
+      {
+        "step": 2,
+        "resourceId": "ombudsmanden",
+        "action": "Skriv en kort tidslinje med datoer."
+      },
+      {
+        "step": 3,
+        "resourceId": "ombudsmanden",
+        "action": "Send klagen og relevante bilag til Ombudsmanden."
+      },
+      {
+        "step": 4,
+        "resourceId": "ombudsmanden",
+        "action": "Næste skridt ved uenighed. Ombudsmanden kan normalt først se på forhold, myndighederne selv har taget stilling til. En overskredet almindelig klagefrist kan ikke omgås ad denne vej."
+      }
+    ]
+  },
+  {
+    "id": "ret-jobrettet-dagpenge",
+    "title": "Handleplan · Kan jeg tage et kursus på dagpenge?",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "dagpenge",
+      "ledig",
+      "a-kasse",
+      "6 ugers uddannelse",
+      "positivliste",
+      "kursus"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "seks-ugers-uddannelse",
+        "action": "Find relevante kursusnumre på positivlisten."
+      },
+      {
+        "step": 2,
+        "resourceId": "seks-ugers-uddannelse",
+        "action": "Bed a-kassen tjekke uddannelsesbaggrund og tidsfrister."
+      },
+      {
+        "step": 3,
+        "resourceId": "seks-ugers-uddannelse",
+        "action": "Følg a-kassens anvisninger om ansøgningsblanketten AR 237."
+      },
+      {
+        "step": 4,
+        "resourceId": "seks-ugers-uddannelse",
+        "action": "Næste skridt ved uenighed. Klag til a-kassen senest fire uger efter, du modtog afgørelsen. Hvis den fastholder afslaget, sender den klagen videre til Center for Klager om Arbejdsløshedsforsikring."
+      }
+    ]
+  },
+  {
+    "id": "ret-reparation-efter-slid",
+    "title": "Handleplan · Min vare er slidt op. Kan jeg få den repareret?",
+    "outcome": "En tjekliste til din sag. Læs først betingelser og frister i rettighedsguiden.",
+    "level": "begynder",
+    "skills": [
+      "Almindelig brug af en browser"
+    ],
+    "formats": [
+      "Web"
+    ],
+    "keywords": [
+      "lov om reparation",
+      "slid",
+      "fabrikant",
+      "reservedele",
+      "mobiltelefon",
+      "opvaskemaskine"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "retten-til-reparation",
+        "action": "Find modelnummer og tjek varegruppen."
+      },
+      {
+        "step": 2,
+        "resourceId": "retten-til-reparation",
+        "action": "Bed den ansvarlige om at oplyse pris, tid og vilkår."
+      },
+      {
+        "step": 3,
+        "resourceId": "retten-til-reparation",
+        "action": "Gem svaret, og bed om en begrundelse ved afslag."
+      },
+      {
+        "step": 4,
+        "resourceId": "retten-til-reparation",
+        "action": "Næste skridt ved uenighed. Undersøg, om tvisten kan gå til Mæglingsteamet for Forbrugerklager og siden Forbrugerklagenævnet. Forbrugerombudsmanden fører tilsyn med reglerne."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-lons30",
+    "title": "Sammenlign løn på tværs af sektorer",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, LONS30.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "lons30",
+      "Sammenlign løn på tværs af sektorer"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-lons30",
+        "action": "Fasthold lønkomponent, aflønningsform, område og år. Vælg to sektorer."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Vis lønforskellen i samme enhed og skriv, hvilke grupper tallene omfatter."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra LONS30. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-formue12",
+    "title": "Undersøg formue efter alder",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, FORMUE12.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "formue12",
+      "Undersøg formue efter alder"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-formue12",
+        "action": "Vælg formuetype, population, område og samme enhed for tre aldersgrupper."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Lav et søjlediagram. Skriv hvilke formuetyper der er udeladt."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra FORMUE12. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-indkp105",
+    "title": "Tegn en lokal indkomstfordeling",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, INDKP105.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "indkp105",
+      "Tegn en lokal indkomstfordeling"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-indkp105",
+        "action": "Vælg én aldersgruppe og et område. Hent antal fordelt på indkomstintervaller."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Ordn intervaller fra lavt til højt uden at tælle totalen med. Vis andele af summen."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra INDKP105. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-bib6",
+    "title": "Undersøg bibliotekets økonomi",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, BIB6.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "bib6",
+      "Undersøg bibliotekets økonomi"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bib6",
+        "action": "Fasthold område og udgiftstype for et kort åremål."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Tegn udviklingen og skriv om tallene tager højde for prisændringer."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra BIB6. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-bib2b",
+    "title": "Sammenlign bibliotekstilbud over tid",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, BIB2B.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "bib2b",
+      "Sammenlign bibliotekstilbud over tid"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bib2b",
+        "action": "Vælg alle betjeningssteder i en kommune og kopier to års observationer."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn forskellen og undersøg om servicepunkter forklarer ændringen."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra BIB2B. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-idrfac01",
+    "title": "Kortlæg lokale idrætsfaciliteter",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, IDRFAC01.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "idrfac01",
+      "Kortlæg lokale idrætsfaciliteter"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-idrfac01",
+        "action": "Vælg et år og to kommuner. Find samme facilitetstype i begge kommuner."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Vis antal for hver kommune. Notér at rå tal ikke tager højde for indbyggertallet."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra IDRFAC01. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-bib8",
+    "title": "Følg bemandingen på bibliotekerne",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, BIB8.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "bib8",
+      "Følg bemandingen på bibliotekerne"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bib8",
+        "action": "Vælg en personalekategori i et område over flere år."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sammenlign årsværk og forklar hvorfor årsværk og personer er forskellige størrelser."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra BIB8. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-idrfor01",
+    "title": "Undersøg medlemskab af idrætsforeninger",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, IDRFOR01.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "idrfor01",
+      "Undersøg medlemskab af idrætsforeninger"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-idrfor01",
+        "action": "Vælg én organisation og samme nøgletal for tre områder."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sammenlign medlemstal. Skriv hvorfor en person kan have flere medlemskaber."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra IDRFOR01. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-bib3a",
+    "title": "Hvordan ændrer bogbestanden sig?",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, BIB3A.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "bib3a",
+      "Hvordan ændrer bogbestanden sig?"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bib3a",
+        "action": "Fasthold opgørelsesform og materialetype. Undersøg samlingen over flere år."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Tegn en kurve og skeln mellem bestand og udlån i din overskrift."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra BIB3A. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-bib4e",
+    "title": "Følg brugen af bibliotekets digitale medier",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, BIB4E.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "bib4e",
+      "Følg brugen af bibliotekets digitale medier"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bib4e",
+        "action": "Vælg en elektronisk materialetype og en opgørelse af brug i din kommune."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sammenlign de seneste to år og markér eventuelle databrud fra tabelnoterne."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra BIB4E. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-dagtil4",
+    "title": "Undersøg tilskud til privat pasning",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, DAGTIL4.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "dagtil4",
+      "Undersøg tilskud til privat pasning"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-dagtil4",
+        "action": "Vælg én tilskudsart og samme definition af berørte i to områder."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Præsenter antallene med præcis enhed. Undlad at udlede personlige satser."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra DAGTIL4. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-bol101",
+    "title": "Hvor gamle er boligerne i kommunen?",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, BOL101.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "bol101",
+      "Hvor gamle er boligerne i kommunen?"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bol101",
+        "action": "Vælg område, anvendelse og en enkelt periode. Fordel boligerne efter opførelsesår."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Gruppér byggeperioder og hold ukendte byggeår i en egen kolonne."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra BOL101. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-bol201",
+    "title": "Undersøg hvem der bor til leje",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, BOL201.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "bol201",
+      "Undersøg hvem der bor til leje"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bol201",
+        "action": "Vælg udlejningsforhold og alder for samme område og år."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sammenlign aldersgrupper med tydelig enhed. Tabellen tæller personer."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra BOL201. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-fly33",
+    "title": "Hvornår flytter flest inden for kommunen?",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, FLY33.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "fly33",
+      "Hvornår flytter flest inden for kommunen?"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-fly33",
+        "action": "Vælg en kommune og sammenlign aldre i det samme år."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Find alderen med flest flytninger. Hold flytninger over kommunegrænsen udenfor."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra FLY33. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-bil710",
+    "title": "Følg elbilernes andel af bilparken",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, BIL710.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "bil710",
+      "Følg elbilernes andel af bilparken"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-bil710",
+        "action": "Vælg samme område og ejerforhold. Hent elbiler og alle drivmidler for hvert år."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Divider antallet af elbiler med den samlede bestand pr. år og vis udviklingen i procent."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra BIL710. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-skov55a",
+    "title": "Undersøg skovhugst efter træsort",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, SKOV55A.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "skov55a",
+      "Undersøg skovhugst efter træsort"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-skov55a",
+        "action": "Vælg to træsorter i samme område og tidsrum."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Tegn kurver med fælles enhed og hold en eventuel total udenfor."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra SKOV55A. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-erhv5",
+    "title": "Tæl arbejdssteder i et lokalområde",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, ERHV5.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "erhv5",
+      "Tæl arbejdssteder i et lokalområde"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-erhv5",
+        "action": "Fasthold sektoren og vælg en årrække for din kommune."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Beregn ændringen i arbejdssteder. Forklar hvorfor tallet ikke viser antallet af ansatte."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra ERHV5. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-auf02",
+    "title": "Sammenlign lokal fuldtidsledighed",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, AUF02.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "auf02",
+      "Sammenlign lokal fuldtidsledighed"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-auf02",
+        "action": "Vælg et område og fasthold a-kasse og ydelse. Hent to aldersgrupper."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Vis fuldtidsledige separat for grupperne. Angiv periode og undgå at kalde antal for en procent."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra AUF02. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-pen114",
+    "title": "Følg udviklingen i antallet af folkepensionister",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, PEN114.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "pen114",
+      "Følg udviklingen i antallet af folkepensionister"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-pen114",
+        "action": "Fasthold ydelsestype, alder og modtagergruppe for et område."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sammenlign to tidspunkter og hold den personlige pensionsberegning uden for figuren."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra PEN114. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-fodie",
+    "title": "Undersøg udviklingen i fødselstal",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, FODIE.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "fodie",
+      "Undersøg udviklingen i fødselstal"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-fodie",
+        "action": "Vælg et område og alle grupper samlet. Hent de seneste hele år."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Tegn en tidsserie over levendefødte og markér ændringen siden første år."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra FODIE. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-turist",
+    "title": "Find turistsæsonens højdepunkt",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, TURIST.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "turist",
+      "Find turistsæsonens højdepunkt"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-turist",
+        "action": "Vælg område, overnatningsform og en række perioder med samme længde."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Sortér efter periode, markér toppene og sammenlign samme sæson på tværs af år."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra TURIST. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-fvkom",
+    "title": "Sammenlign to folketingsvalg lokalt",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, FVKOM.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "fvkom",
+      "Sammenlign to folketingsvalg lokalt"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-fvkom",
+        "action": "Vælg et område med sammenlignelig afgrænsning og samme valgresultat for to valg."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Vis begge resultater med enhed. Ved procenttal angives forskellen i procentpoint."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra FVKOM. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  },
+  {
+    "id": "undersoeg-fam55n",
+    "title": "Hvor mange husstande består af én person?",
+    "outcome": "En dokumenteret sammenligning med tal fra Danmarks Statistik, FAM55N.",
+    "level": "mellem",
+    "skills": [
+      "Grundlæggende regneark"
+    ],
+    "formats": [
+      "CSV",
+      "ODS"
+    ],
+    "keywords": [
+      "offentlige data",
+      "fam55n",
+      "Hvor mange husstande består af én person?"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "resourceId": "dst-fam55n",
+        "action": "Vælg kommune, år og husstandsstørrelse. Hent både enpersonshusstande og totalen."
+      },
+      {
+        "step": 2,
+        "resourceId": "libreoffice",
+        "action": "Del antallet af enpersonshusstande med alle husstande. Angiv datoen 1. januar i overskriften."
+      },
+      {
+        "step": 3,
+        "resourceId": "statistikbanken",
+        "action": "Genskab udtrækket fra FAM55N. Kontrollér perioder, manglende værdier og enheder. Angiv kilde og egne beregninger."
+      }
+    ]
+  }
+]

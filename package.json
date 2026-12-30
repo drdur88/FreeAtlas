@@ -1,0 +1,29 @@
+{
+  "name": "freeatlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node tools/build-data.ts && vite",
+    "typecheck": "node tools/build-data.ts && tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "node tools/serve.mjs",
+    "test": "node --test tools/*.test.ts",
+    "benchmark": "node tools/benchmark.ts",
+    "benchmark:browser": "node tools/browser-benchmark.ts",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/fraunces": "^6.0.2",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "lucide": "^1.97.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,2 @@
+* text=auto eol=lf
+resources.csv -text whitespace=cr-at-eol

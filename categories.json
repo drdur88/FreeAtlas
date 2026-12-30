@@ -1,0 +1,1514 @@
+{
+  "access": {
+    "A": "Den beskrevne kernefunktion er fuldt gratis",
+    "B": "Kræver gratis konto",
+    "C": "Begrænset gratis adgang",
+    "D": "Kræver studiestatus",
+    "E": "Begrænset til fx privat, akademisk eller ikke-kommerciel brug",
+    "F": "Åben kildekode. Drift og infrastruktur kan koste"
+  },
+  "categories": [
+    {
+      "id": "laering-og-sprog",
+      "name": "Læring og sprog",
+      "keywords": [
+        "lær",
+        "learn",
+        "study",
+        "skole",
+        "kursus",
+        "course"
+      ],
+      "subcategories": [
+        {
+          "id": "kurser-og-undervisning",
+          "name": "Kurser og undervisning",
+          "count": 22,
+          "keywords": [
+            "undervisning",
+            "forelæsninger",
+            "universitet",
+            "online courses",
+            "selvstudie",
+            "university courses",
+            "video",
+            "MOOC",
+            "courses",
+            "teaching"
+          ]
+        },
+        {
+          "id": "studieteknik",
+          "name": "Studieteknik",
+          "count": 5,
+          "keywords": [
+            "academic writing",
+            "studieteknik",
+            "opgave",
+            "referencer",
+            "citations",
+            "bibliografi",
+            "engelsk",
+            "skrivning",
+            "offline",
+            "wikipedia"
+          ]
+        },
+        {
+          "id": "laereboeger",
+          "name": "Lærebøger",
+          "count": 13,
+          "keywords": [
+            "lærebøger",
+            "textbooks",
+            "undervisning",
+            "monografier",
+            "pensum",
+            "universitet",
+            "open access",
+            "academic books",
+            "fagbøger",
+            "DOAB"
+          ]
+        },
+        {
+          "id": "sprog-og-ordboeger",
+          "name": "Sprog og ordbøger",
+          "count": 36,
+          "keywords": [
+            "engelsk",
+            "sprog",
+            "ordbog",
+            "grammatik",
+            "dictionary",
+            "English",
+            "video",
+            "udtale",
+            "dansk",
+            "fransk"
+          ]
+        }
+      ],
+      "count": 76
+    },
+    {
+      "id": "forskning-og-ideer",
+      "name": "Forskning og idéer",
+      "keywords": [
+        "speciale",
+        "universitet",
+        "artikler",
+        "research",
+        "papers",
+        "viden"
+      ],
+      "subcategories": [
+        {
+          "id": "forskningsdata",
+          "name": "Forskningsdata",
+          "count": 5,
+          "keywords": [
+            "API",
+            "statistik",
+            "charts",
+            "global trends",
+            "artikler",
+            "citations",
+            "research",
+            "academic literature",
+            "papers",
+            "litteratursøgning"
+          ]
+        },
+        {
+          "id": "forskningslitteratur",
+          "name": "Forskningslitteratur",
+          "count": 29,
+          "keywords": [
+            "artikler",
+            "journals",
+            "litteratursøgning",
+            "research",
+            "citations",
+            "AI",
+            "biomedicin",
+            "DOI",
+            "API",
+            "metadata"
+          ]
+        },
+        {
+          "id": "filosofi-og-psykologi",
+          "name": "Filosofi og psykologi",
+          "count": 8,
+          "keywords": [
+            "filosofi",
+            "philosophy",
+            "essays",
+            "psykologi",
+            "etik",
+            "kognition",
+            "cognition",
+            "hjerne",
+            "klassikere",
+            "opslag"
+          ]
+        }
+      ],
+      "count": 42
+    },
+    {
+      "id": "boeger-og-kultur",
+      "name": "Bøger og kultur",
+      "keywords": [
+        "historie",
+        "bøger",
+        "kunst",
+        "books",
+        "museums",
+        "archive"
+      ],
+      "subcategories": [
+        {
+          "id": "boeger-og-lydboeger",
+          "name": "Bøger og lydbøger",
+          "count": 15,
+          "keywords": [
+            "bøger",
+            "klassikere",
+            "ebooks",
+            "library",
+            "epub",
+            "literature",
+            "ebøger",
+            "lydbøger",
+            "audiobooks",
+            "oplæsning"
+          ]
+        },
+        {
+          "id": "historiske-kilder",
+          "name": "Historiske kilder",
+          "count": 23,
+          "keywords": [
+            "Danmark",
+            "historie",
+            "archives",
+            "primærkilder",
+            "primary sources",
+            "undervisning",
+            "USA",
+            "arkiv",
+            "manuskripter",
+            "kulturarv"
+          ]
+        },
+        {
+          "id": "kulturarv-og-museer",
+          "name": "Kulturarv og museer",
+          "count": 17,
+          "keywords": [
+            "kunst",
+            "museum",
+            "images",
+            "art",
+            "heritage",
+            "art history",
+            "Europa",
+            "offentlige værker",
+            "europæisk kulturarv",
+            "museer"
+          ]
+        }
+      ],
+      "count": 55
+    },
+    {
+      "id": "matematik-og-naturvidenskab",
+      "name": "Matematik og naturvidenskab",
+      "keywords": [
+        "fysik",
+        "rum",
+        "science",
+        "math",
+        "space",
+        "simulation",
+        "astrofysik"
+      ],
+      "subcategories": [
+        {
+          "id": "naturvidenskab",
+          "name": "Naturvidenskab",
+          "count": 26,
+          "keywords": [
+            "fysik",
+            "science",
+            "kemi",
+            "3D",
+            "physics",
+            "simulation",
+            "rumfart",
+            "solsystem",
+            "space",
+            "astronomy"
+          ]
+        },
+        {
+          "id": "matematik-og-statistik",
+          "name": "Matematik og statistik",
+          "count": 16,
+          "keywords": [
+            "matematik",
+            "geometri",
+            "problemløsning",
+            "maths",
+            "opgaver",
+            "statistics",
+            "statistik",
+            "calculus",
+            "geometry",
+            "math"
+          ]
+        },
+        {
+          "id": "modeller-og-simulering",
+          "name": "Modeller og simulering",
+          "count": 7,
+          "keywords": [
+            "Python",
+            "kode",
+            "optimization",
+            "graphs",
+            "netværk",
+            "optimering",
+            "simulation",
+            "køsystem",
+            "simpy",
+            "planlægning"
+          ]
+        },
+        {
+          "id": "astronomi-og-rumfart",
+          "name": "Astronomi og rumfart",
+          "count": 16,
+          "keywords": [
+            "astronomi",
+            "rum",
+            "astronomy",
+            "stjerner",
+            "API",
+            "astrophysics",
+            "ephemeris",
+            "planets",
+            "exoplanets",
+            "nordlys"
+          ]
+        }
+      ],
+      "count": 65
+    },
+    {
+      "id": "samfund-og-oekonomi",
+      "name": "Samfund og økonomi",
+      "keywords": [
+        "samfund",
+        "økonomi",
+        "politik",
+        "economics",
+        "journalism",
+        "finance",
+        "verdensøkonomien"
+      ],
+      "subcategories": [
+        {
+          "id": "oekonomi-og-samfund",
+          "name": "Økonomi og samfund",
+          "count": 7,
+          "keywords": [
+            "økonomi",
+            "economics",
+            "mikroøkonomi",
+            "opslagsværk",
+            "encyclopedia",
+            "Danmark",
+            "MRU",
+            "graphs",
+            "personal finance",
+            "undervisning"
+          ]
+        },
+        {
+          "id": "oekonomi-og-handel",
+          "name": "Økonomi og handel",
+          "count": 32,
+          "keywords": [
+            "API",
+            "verdensøkonomien",
+            "world economy",
+            "trade",
+            "handel",
+            "indicators",
+            "employment",
+            "exports",
+            "forecast",
+            "finance"
+          ]
+        },
+        {
+          "id": "befolkning-og-samfund",
+          "name": "Befolkning og samfund",
+          "count": 23,
+          "keywords": [
+            "survey",
+            "democracy",
+            "values",
+            "education",
+            "demografi",
+            "population",
+            "polls",
+            "displacement",
+            "flygtninge",
+            "refugees"
+          ]
+        },
+        {
+          "id": "journalistik-og-research",
+          "name": "Journalistik og research",
+          "count": 15,
+          "keywords": [
+            "API",
+            "lovgivning",
+            "politics",
+            "virksomhed",
+            "legal entity",
+            "LEI",
+            "EU law",
+            "regulation",
+            "udbud",
+            "tenders"
+          ]
+        }
+      ],
+      "count": 77
+    },
+    {
+      "id": "aabne-data",
+      "name": "Åbne data",
+      "keywords": [
+        "åbne data",
+        "datasæt",
+        "open data",
+        "datasets",
+        "statistik"
+      ],
+      "subcategories": [
+        {
+          "id": "aabne-datakataloger",
+          "name": "Åbne datakataloger",
+          "count": 12,
+          "keywords": [
+            "open data",
+            "API",
+            "statistics",
+            "data",
+            "Storbritannien",
+            "UK",
+            "EU",
+            "Canada",
+            "Nederlandene",
+            "Netherlands"
+          ]
+        },
+        {
+          "id": "danske-data",
+          "name": "Danske data",
+          "count": 18,
+          "keywords": [
+            "API",
+            "politik",
+            "parliament",
+            "maps",
+            "Danmark",
+            "statistics",
+            "statbank",
+            "vejr",
+            "weather",
+            "meteorology"
+          ]
+        },
+        {
+          "id": "nordiske-data",
+          "name": "Nordiske data",
+          "count": 11,
+          "keywords": [
+            "statistics",
+            "Norway",
+            "Sverige",
+            "Sweden",
+            "API",
+            "Norge",
+            "Finland",
+            "open data",
+            "Norden",
+            "Nordic"
+          ]
+        }
+      ],
+      "count": 41
+    },
+    {
+      "id": "jorden-og-klimaet",
+      "name": "Jorden og klimaet",
+      "keywords": [
+        "GIS",
+        "klima",
+        "kort",
+        "maps",
+        "earth",
+        "geography",
+        "klimadata"
+      ],
+      "subcategories": [
+        {
+          "id": "klima-og-vejr",
+          "name": "Klima og vejr",
+          "count": 22,
+          "keywords": [
+            "klima",
+            "weather",
+            "vejr",
+            "API",
+            "forecast",
+            "air quality",
+            "wind",
+            "climate",
+            "CO2",
+            "katastrofer"
+          ]
+        },
+        {
+          "id": "energi",
+          "name": "Energi",
+          "count": 6,
+          "keywords": [
+            "energi",
+            "energy",
+            "power",
+            "API",
+            "electricity",
+            "emissions",
+            "oil",
+            "charts",
+            "renewables",
+            "capacity"
+          ]
+        },
+        {
+          "id": "natur-og-biodiversitet",
+          "name": "Natur og biodiversitet",
+          "count": 6,
+          "keywords": [
+            "arter",
+            "nature",
+            "citizen science",
+            "hav",
+            "marine biodiversity",
+            "OBIS",
+            "natur",
+            "conservation",
+            "protected areas",
+            "biodiversity"
+          ]
+        },
+        {
+          "id": "kort-og-geodata",
+          "name": "Kort og geodata",
+          "count": 10,
+          "keywords": [
+            "kort",
+            "API",
+            "map",
+            "OSM",
+            "ladestandere",
+            "charging stations",
+            "shapefile",
+            "GIS",
+            "geocoding",
+            "world map"
+          ]
+        },
+        {
+          "id": "satellitdata",
+          "name": "Satellitdata",
+          "count": 9,
+          "keywords": [
+            "satellit",
+            "satellite imagery",
+            "historiske satellitbilleder",
+            "Landsat",
+            "earth observation",
+            "skov",
+            "deforestation",
+            "forest",
+            "Global Forest Watch",
+            "vand"
+          ]
+        },
+        {
+          "id": "geografisk-analyse",
+          "name": "Geografisk analyse",
+          "count": 11,
+          "keywords": [
+            "Python",
+            "kode",
+            "kort",
+            "GIS",
+            "maps",
+            "geodata",
+            "GeoJSON",
+            "kortlægning",
+            "ladestandere",
+            "vejnet"
+          ]
+        }
+      ],
+      "count": 64
+    },
+    {
+      "id": "analyse-og-visualisering",
+      "name": "Analyse og visualisering",
+      "keywords": [
+        "analyse",
+        "data science",
+        "diagram",
+        "statistics",
+        "analysis",
+        "visualization"
+      ],
+      "subcategories": [
+        {
+          "id": "statistik",
+          "name": "Statistik",
+          "count": 14,
+          "keywords": [
+            "Python",
+            "kode",
+            "statistics",
+            "Bayes",
+            "statistik",
+            "SPSS",
+            "uden kode",
+            "causal inference",
+            "kausalitet",
+            "økonomi"
+          ]
+        },
+        {
+          "id": "datarensning",
+          "name": "Datarensning",
+          "count": 3,
+          "keywords": [
+            "clean data",
+            "CSV",
+            "Excel",
+            "dubletter",
+            "data cleaning",
+            "encoding",
+            "konvertering",
+            "ETL",
+            "no code",
+            "drag and drop"
+          ]
+        },
+        {
+          "id": "datavisualisering",
+          "name": "Datavisualisering",
+          "count": 36,
+          "keywords": [
+            "kode",
+            "JavaScript",
+            "charts",
+            "Python",
+            "visualization",
+            "dashboard",
+            "plot",
+            "web",
+            "kort",
+            "diagram"
+          ]
+        },
+        {
+          "id": "databehandling",
+          "name": "Databehandling",
+          "count": 9,
+          "keywords": [
+            "Python",
+            "kode",
+            "dataframe",
+            "data science",
+            "tabeller",
+            "SQL",
+            "pandas",
+            "arrays",
+            "vektorer",
+            "numpy"
+          ]
+        },
+        {
+          "id": "tidsserier",
+          "name": "Tidsserier",
+          "count": 5,
+          "keywords": [
+            "Python",
+            "kode",
+            "forecast",
+            "prognose",
+            "change point",
+            "brud",
+            "ruptures",
+            "statsforecast",
+            "volatility",
+            "økonometri"
+          ]
+        },
+        {
+          "id": "databaser",
+          "name": "Databaser",
+          "count": 6,
+          "keywords": [
+            "database",
+            "SQL",
+            "GUI",
+            "learn SQL",
+            "local",
+            "postgres",
+            "databaser",
+            "queries",
+            "kursus"
+          ]
+        }
+      ],
+      "count": 73
+    },
+    {
+      "id": "ai-og-maskinlaering",
+      "name": "AI og maskinlæring",
+      "keywords": [
+        "AI",
+        "træne en model",
+        "machine learning",
+        "ML",
+        "analyse",
+        "kunstig intelligens"
+      ],
+      "subcategories": [
+        {
+          "id": "maskinlaering",
+          "name": "Maskinlæring",
+          "count": 15,
+          "keywords": [
+            "Python",
+            "kode",
+            "AI",
+            "data science",
+            "machine learning",
+            "ML",
+            "classification",
+            "datasets",
+            "boosting",
+            "no code"
+          ]
+        },
+        {
+          "id": "regnekraft",
+          "name": "Regnekraft",
+          "count": 4,
+          "keywords": [
+            "cloud",
+            "Jupyter",
+            "GPU",
+            "træne en AI-model",
+            "train a model",
+            "AI",
+            "train AI",
+            "Python",
+            "data science",
+            "gratis computerkraft"
+          ]
+        },
+        {
+          "id": "forklarlig-ai",
+          "name": "Forklarlig AI",
+          "count": 6,
+          "keywords": [
+            "Python",
+            "kode",
+            "data science",
+            "XAI",
+            "explainability",
+            "forklar modeller",
+            "counterfactual",
+            "forklaringer",
+            "dice-ml",
+            "local explanations"
+          ]
+        },
+        {
+          "id": "sprogteknologi",
+          "name": "Sprogteknologi",
+          "count": 10,
+          "keywords": [
+            "NLP",
+            "Python",
+            "kode",
+            "embeddings",
+            "semantic search",
+            "sentence-transformers",
+            "language",
+            "spacy",
+            "AI",
+            "LLM"
+          ]
+        },
+        {
+          "id": "modeldrift",
+          "name": "Modeldrift",
+          "count": 7,
+          "keywords": [
+            "Python",
+            "kode",
+            "orchestration",
+            "pipeline",
+            "MLOps",
+            "eksperimenter",
+            "mlflow",
+            "datakørsel",
+            "dagster",
+            "data version control"
+          ]
+        },
+        {
+          "id": "deep-learning",
+          "name": "Deep learning",
+          "count": 6,
+          "keywords": [
+            "data science",
+            "Python",
+            "kode",
+            "AI",
+            "deep learning",
+            "neural networks",
+            "træne en AI-model",
+            "train a model",
+            "GPU",
+            "dyb læring"
+          ]
+        }
+      ],
+      "count": 48
+    },
+    {
+      "id": "kode-og-web",
+      "name": "Kode og web",
+      "keywords": [
+        "programmering",
+        "kode",
+        "web",
+        "developer",
+        "programming",
+        "code"
+      ],
+      "subcategories": [
+        {
+          "id": "webudvikling",
+          "name": "Webudvikling",
+          "count": 32,
+          "keywords": [
+            "kode",
+            "JavaScript",
+            "Python",
+            "web",
+            "søgning",
+            "frontend",
+            "backend",
+            "API",
+            "schema",
+            "UI"
+          ]
+        },
+        {
+          "id": "udviklervaerktoejer",
+          "name": "Udviklerværktøjer",
+          "count": 16,
+          "keywords": [
+            "kode",
+            "Python",
+            "docs",
+            "CLI",
+            "programmering",
+            "dependencies",
+            "miljø",
+            "formatter",
+            "terminal",
+            "API"
+          ]
+        },
+        {
+          "id": "notebooks",
+          "name": "Notebooks",
+          "count": 6,
+          "keywords": [
+            "Python",
+            "kode",
+            "notebook",
+            "IPYNB",
+            "data science",
+            "jupyterlab",
+            "reactive",
+            "marimo",
+            "REPL",
+            "ipython"
+          ]
+        },
+        {
+          "id": "billede-og-lyd-i-kode",
+          "name": "Billede og lyd i kode",
+          "count": 8,
+          "keywords": [
+            "Python",
+            "kode",
+            "billedanalyse",
+            "OCR",
+            "tekstgenkendelse",
+            "audio",
+            "lyd",
+            "computer vision",
+            "opencv-python",
+            "images"
+          ]
+        }
+      ],
+      "count": 62
+    },
+    {
+      "id": "grafik-og-design",
+      "name": "Grafik og design",
+      "keywords": [
+        "foto",
+        "grafisk design",
+        "graphics",
+        "design",
+        "illustration"
+      ],
+      "subcategories": [
+        {
+          "id": "grafik-og-fotografi",
+          "name": "Grafik og fotografi",
+          "count": 19,
+          "keywords": [
+            "foto",
+            "tegning",
+            "billeder",
+            "sprites",
+            "pixel art",
+            "photo editing",
+            "compression",
+            "photo editor",
+            "RAW",
+            "animation"
+          ]
+        },
+        {
+          "id": "design-og-brugerflader",
+          "name": "Design og brugerflader",
+          "count": 7,
+          "keywords": [
+            "farver",
+            "palette",
+            "design",
+            "prototyping",
+            "UX",
+            "UI",
+            "tilgængelighed",
+            "contrast",
+            "WCAG",
+            "choropleth"
+          ]
+        },
+        {
+          "id": "billeder-og-ikoner",
+          "name": "Billeder og ikoner",
+          "count": 18,
+          "keywords": [
+            "icons",
+            "SVG",
+            "symboler",
+            "illustration",
+            "vektor",
+            "interface",
+            "video",
+            "billeder",
+            "design",
+            "people"
+          ]
+        },
+        {
+          "id": "skrifttyper",
+          "name": "Skrifttyper",
+          "count": 7,
+          "keywords": [
+            "fonts",
+            "skrift",
+            "typografi",
+            "typography",
+            "editor",
+            "typefaces",
+            "font editor",
+            "glyph",
+            "display"
+          ]
+        }
+      ],
+      "count": 51
+    },
+    {
+      "id": "film-lyd-og-3d",
+      "name": "Film, lyd og 3D",
+      "keywords": [
+        "animationsfilm",
+        "video",
+        "film",
+        "lyd",
+        "audio",
+        "3D",
+        "animation"
+      ],
+      "subcategories": [
+        {
+          "id": "film-og-animation",
+          "name": "Film og animation",
+          "count": 19,
+          "keywords": [
+            "film",
+            "video",
+            "video editing",
+            "klip",
+            "animation",
+            "animationsfilm",
+            "animation film",
+            "tegning",
+            "CLI",
+            "media player"
+          ]
+        },
+        {
+          "id": "lyd-og-musik",
+          "name": "Lyd og musik",
+          "count": 15,
+          "keywords": [
+            "lyd",
+            "DAW",
+            "music",
+            "notation",
+            "SFX",
+            "samples",
+            "musik",
+            "synth",
+            "audio recording",
+            "podcast"
+          ]
+        },
+        {
+          "id": "3d-og-spil",
+          "name": "3D og spil",
+          "count": 13,
+          "keywords": [
+            "PBR",
+            "3D",
+            "teksturer",
+            "spil",
+            "textures",
+            "HDRI",
+            "animationsfilm",
+            "animation film",
+            "animation",
+            "materials"
+          ]
+        },
+        {
+          "id": "arkitektur-og-konstruktion",
+          "name": "Arkitektur og konstruktion",
+          "count": 13,
+          "keywords": [
+            "CAD",
+            "3D",
+            "3D print",
+            "slicer",
+            "G-code",
+            "electronics",
+            "elektronik",
+            "PCB",
+            "engineering",
+            "scripting"
+          ]
+        }
+      ],
+      "count": 60
+    },
+    {
+      "id": "arbejde-og-hverdag",
+      "name": "Arbejde og hverdag",
+      "keywords": [
+        "produktivitet",
+        "job",
+        "office",
+        "arbejde",
+        "productivity",
+        "career"
+      ],
+      "subcategories": [
+        {
+          "id": "projektstyring",
+          "name": "Projektstyring",
+          "count": 16,
+          "keywords": [
+            "opgaver",
+            "projekt",
+            "scheduling",
+            "booking",
+            "møde",
+            "Gantt",
+            "todo",
+            "tasks",
+            "møder",
+            "time tracking"
+          ]
+        },
+        {
+          "id": "noter-og-kontor",
+          "name": "Noter og kontor",
+          "count": 16,
+          "keywords": [
+            "notes",
+            "slides",
+            "Markdown",
+            "tekst",
+            "office",
+            "whiteboard",
+            "diagram",
+            "tavle",
+            "noter",
+            "præsentation"
+          ]
+        },
+        {
+          "id": "dokumenter-og-filer",
+          "name": "Dokumenter og filer",
+          "count": 11,
+          "keywords": [
+            "Python",
+            "kode",
+            "PDF",
+            "XLSX",
+            "regneark",
+            "filer",
+            "tables",
+            "report",
+            "publishing",
+            "R"
+          ]
+        },
+        {
+          "id": "filvaerktoejer",
+          "name": "Filværktøjer",
+          "count": 13,
+          "keywords": [
+            "PDF",
+            "dokumenter",
+            "file transfer",
+            "merge",
+            "compression",
+            "archive",
+            "filer",
+            "del filer",
+            "ebooks",
+            "ebøger"
+          ]
+        },
+        {
+          "id": "karriere-og-ivaerksaetteri",
+          "name": "Karriere og iværksætteri",
+          "count": 19,
+          "keywords": [
+            "job",
+            "bogføring",
+            "career",
+            "jobs",
+            "resume",
+            "EU",
+            "accounting",
+            "regnskab",
+            "startup",
+            "arbejde"
+          ]
+        },
+        {
+          "id": "praktisk-hverdag",
+          "name": "Praktisk hverdag",
+          "count": 10,
+          "keywords": [
+            "reparation",
+            "mad",
+            "repair",
+            "manual",
+            "recipes",
+            "food database",
+            "stregkode",
+            "API",
+            "DIY",
+            "bæredygtighed"
+          ]
+        }
+      ],
+      "count": 85
+    },
+    {
+      "id": "hverdag",
+      "name": "Danske tilbud og rettigheder",
+      "keywords": [
+        "Forbruger og jura"
+      ],
+      "count": 56,
+      "subcategories": [
+        {
+          "id": "hverdag-jura",
+          "name": "Forbruger og jura",
+          "count": 6,
+          "keywords": [
+            "Forbruger og jura"
+          ]
+        },
+        {
+          "id": "hverdag-penge",
+          "name": "Privatøkonomi",
+          "count": 4,
+          "keywords": [
+            "Privatøkonomi"
+          ]
+        },
+        {
+          "id": "hverdag-rejse",
+          "name": "Rejser og transport",
+          "count": 2,
+          "keywords": [
+            "Rejser og transport"
+          ]
+        },
+        {
+          "id": "hverdag-sikkerhed",
+          "name": "Digital sikkerhed",
+          "count": 5,
+          "keywords": [
+            "Digital sikkerhed"
+          ]
+        },
+        {
+          "id": "hverdag-offentlig",
+          "name": "Offentlig service",
+          "count": 7,
+          "keywords": [
+            "Offentlig service"
+          ]
+        },
+        {
+          "id": "hverdag-bolig",
+          "name": "Bolig og leje",
+          "count": 4,
+          "keywords": [
+            "Bolig og leje"
+          ]
+        },
+        {
+          "id": "hverdag-bibliotek",
+          "name": "Bibliotek og kultur",
+          "count": 3,
+          "keywords": [
+            "Bibliotek og kultur"
+          ]
+        },
+        {
+          "id": "hverdag-hjaelpemidler",
+          "name": "Hjælpemidler",
+          "count": 2,
+          "keywords": [
+            "Hjælpemidler"
+          ]
+        },
+        {
+          "id": "hverdag-studie",
+          "name": "Studieliv",
+          "count": 4,
+          "keywords": [
+            "Studieliv"
+          ]
+        },
+        {
+          "id": "hverdag-voksne",
+          "name": "Voksenuddannelse",
+          "count": 7,
+          "keywords": [
+            "Voksenuddannelse"
+          ]
+        },
+        {
+          "id": "hverdag-familie",
+          "name": "Familieliv",
+          "count": 3,
+          "keywords": [
+            "Familieliv"
+          ]
+        },
+        {
+          "id": "hverdag-ivaerksaetter",
+          "name": "Iværksætteri",
+          "count": 2,
+          "keywords": [
+            "Iværksætteri"
+          ]
+        },
+        {
+          "id": "hverdag-reparation",
+          "name": "Reparation og genbrug",
+          "count": 4,
+          "keywords": [
+            "Reparation og genbrug"
+          ]
+        },
+        {
+          "id": "hverdag-ai",
+          "name": "Kunstig intelligens",
+          "count": 3,
+          "keywords": [
+            "Kunstig intelligens"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "programmer",
+      "name": "Åbne programmer",
+      "keywords": [
+        "KDE-programmer"
+      ],
+      "count": 450,
+      "subcategories": [
+        {
+          "id": "programmer-kde",
+          "name": "KDE-programmer",
+          "count": 183,
+          "keywords": [
+            "KDE-programmer"
+          ]
+        },
+        {
+          "id": "programmer-fdroid",
+          "name": "Android · F-Droid",
+          "count": 267,
+          "keywords": [
+            "Android · F-Droid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aaben-laering",
+      "name": "Åben læring",
+      "keywords": [
+        "Åbne lærebøger"
+      ],
+      "count": 672,
+      "subcategories": [
+        {
+          "id": "aaben-laering-otl",
+          "name": "Åbne lærebøger",
+          "count": 560,
+          "keywords": [
+            "Åbne lærebøger"
+          ]
+        },
+        {
+          "id": "aaben-laering-phet",
+          "name": "Interaktive forsøg",
+          "count": 112,
+          "keywords": [
+            "Interaktive forsøg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vejledning",
+      "name": "Offentlige vejledninger",
+      "keywords": [
+        "Familie og børn"
+      ],
+      "count": 212,
+      "subcategories": [
+        {
+          "id": "vejledning-familie-og-boern",
+          "name": "Familie og børn",
+          "count": 17,
+          "keywords": [
+            "Familie og børn"
+          ]
+        },
+        {
+          "id": "vejledning-skole-og-uddannelse",
+          "name": "Skole og uddannelse",
+          "count": 17,
+          "keywords": [
+            "Skole og uddannelse"
+          ]
+        },
+        {
+          "id": "vejledning-bolig-og-flytning",
+          "name": "Bolig og flytning",
+          "count": 15,
+          "keywords": [
+            "Bolig og flytning"
+          ]
+        },
+        {
+          "id": "vejledning-handicap",
+          "name": "Handicap",
+          "count": 12,
+          "keywords": [
+            "Handicap"
+          ]
+        },
+        {
+          "id": "vejledning-aeldre",
+          "name": "Ældre",
+          "count": 15,
+          "keywords": [
+            "Ældre"
+          ]
+        },
+        {
+          "id": "vejledning-kultur-og-fritid",
+          "name": "Kultur og fritid",
+          "count": 15,
+          "keywords": [
+            "Kultur og fritid"
+          ]
+        },
+        {
+          "id": "vejledning-samfund-og-rettigheder",
+          "name": "Samfund og rettigheder",
+          "count": 17,
+          "keywords": [
+            "Samfund og rettigheder"
+          ]
+        },
+        {
+          "id": "vejledning-internet-og-sikkerhed",
+          "name": "Internet og sikkerhed",
+          "count": 17,
+          "keywords": [
+            "Internet og sikkerhed"
+          ]
+        },
+        {
+          "id": "vejledning-miljoe-og-energi",
+          "name": "Miljø og energi",
+          "count": 19,
+          "keywords": [
+            "Miljø og energi"
+          ]
+        },
+        {
+          "id": "vejledning-arbejde-dagpenge-ferie",
+          "name": "Arbejde og ferie",
+          "count": 18,
+          "keywords": [
+            "Arbejde og ferie"
+          ]
+        },
+        {
+          "id": "vejledning-oekonomi-skat-su",
+          "name": "Skat og SU",
+          "count": 14,
+          "keywords": [
+            "Skat og SU"
+          ]
+        },
+        {
+          "id": "vejledning-pension-og-efterloen",
+          "name": "Pension og efterløn",
+          "count": 18,
+          "keywords": [
+            "Pension og efterløn"
+          ]
+        },
+        {
+          "id": "vejledning-transport-trafik-rejser",
+          "name": "Transport og rejser",
+          "count": 18,
+          "keywords": [
+            "Transport og rejser"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tal",
+      "name": "Danske statistikker",
+      "keywords": [
+        "Priser og privatøkonomi"
+      ],
+      "count": 460,
+      "subcategories": [
+        {
+          "id": "tal-priser",
+          "name": "Priser og privatøkonomi",
+          "count": 92,
+          "keywords": [
+            "Priser og privatøkonomi"
+          ]
+        },
+        {
+          "id": "tal-skole",
+          "name": "Uddannelse og kultur",
+          "count": 92,
+          "keywords": [
+            "Uddannelse og kultur"
+          ]
+        },
+        {
+          "id": "tal-bolig",
+          "name": "Bolig og miljø",
+          "count": 92,
+          "keywords": [
+            "Bolig og miljø"
+          ]
+        },
+        {
+          "id": "tal-job",
+          "name": "Arbejde og erhverv",
+          "count": 92,
+          "keywords": [
+            "Arbejde og erhverv"
+          ]
+        },
+        {
+          "id": "tal-befolkning",
+          "name": "Befolkning og samfund",
+          "count": 92,
+          "keywords": [
+            "Befolkning og samfund"
+          ]
+        }
+      ]
+    }
+  ]
+}

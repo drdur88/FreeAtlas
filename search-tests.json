@@ -1,0 +1,188 @@
+[
+  {
+    "q": "QGIS",
+    "first": "qgis"
+  },
+  {
+    "q": "Blender",
+    "first": "blender"
+  },
+  {
+    "q": "R",
+    "first": "r"
+  },
+  {
+    "q": "OpenAlex",
+    "first": "openalex"
+  },
+  {
+    "q": "Jeg vil lave en animationsfilm",
+    "top5Any": [
+      "blender",
+      "krita",
+      "kdenlive"
+    ],
+    "guide": "lav-en-animationsfilm-i-3d"
+  },
+  {
+    "q": "Find historiske satellitbilleder",
+    "top5Any": [
+      "copernicus-data-space-ecosystem",
+      "nasa-worldview"
+    ],
+    "guide": "sammenlign-to-satellitbilleder-af-samme-sted"
+  },
+  {
+    "q": "satellite imagery",
+    "top5Any": [
+      "copernicus-data-space-ecosystem",
+      "usgs-earthexplorer"
+    ]
+  },
+  {
+    "q": "kort over ladestandere",
+    "top5Any": [
+      "overpass-turbo",
+      "qgis"
+    ],
+    "guide": "lav-et-kort-over-ladestandere-i-danmark"
+  },
+  {
+    "q": "Jeg vil lære astrofysik",
+    "top5Any": [
+      "openstax",
+      "stellarium-web"
+    ],
+    "guide": "laer-astrofysik-gennem-et-konkret-eksempel"
+  },
+  {
+    "q": "train an AI model",
+    "top5Any": [
+      "kaggle-notebooks",
+      "google-colab",
+      "scikit-learn",
+      "pytorch"
+    ]
+  },
+  {
+    "q": "Jeg vil analysere verdensøkonomien",
+    "top5Any": [
+      "world-bank-open-data",
+      "fred",
+      "harvard-atlas-of-economic-complexity"
+    ]
+  },
+  {
+    "q": "Photoshop",
+    "top5Any": [
+      "photopea",
+      "gimp"
+    ]
+  },
+  {
+    "q": "XAI",
+    "top5Any": [
+      "interpretable-machine-learning",
+      "shap",
+      "lime",
+      "dice",
+      "pyod"
+    ]
+  },
+  {
+    "q": "SPSS",
+    "top5Any": [
+      "jasp",
+      "jamovi"
+    ]
+  },
+  {
+    "q": "CSV uden login",
+    "require": {
+      "login": false
+    },
+    "top5Any": [
+      "rawgraphs",
+      "openrefine",
+      "pandas",
+      "libreoffice"
+    ]
+  },
+  {
+    "q": "uden betalingskort",
+    "require": {
+      "creditCard": false
+    },
+    "minResults": 1
+  },
+  {
+    "q": "offline",
+    "require": {
+      "offline": true
+    },
+    "minResults": 1
+  },
+  {
+    "q": "xzzzxq123456789",
+    "count": 0
+  },
+  {
+    "q": "lån en lydbog",
+    "first": "biblo"
+  },
+  {
+    "q": "stream film med bibliotekskort",
+    "first": "filmstriben"
+  },
+  {
+    "q": "reklamationsret",
+    "first": "klagefrister"
+  },
+  {
+    "q": "fortrydelsesret",
+    "first": "fortrydelsesret"
+  },
+  {
+    "q": "gratis billeder til min virksomhed",
+    "first": "unsplash",
+    "require": {
+      "commercial": true
+    }
+  },
+  {
+    "q": "gratis retshjælp",
+    "first": "advokatvagten"
+  },
+  {
+    "q": "gratis gældsrådgivning",
+    "first": "taenk-gaeld"
+  },
+  {
+    "q": "ordblind",
+    "first": "ordblindeundervisning"
+  },
+  {
+    "q": "boligstøtte",
+    "first": "boligstoette"
+  },
+  {
+    "q": "studierabat",
+    "first": "github-student-developer-pack"
+  },
+  {
+    "q": "Jeg vil gerne lære engelsk uden at betale",
+    "first": "british-council-learnenglish"
+  },
+  {
+    "q": "jeg har ikke råd til Photoshop",
+    "first": "photopea"
+  },
+  {
+    "q": "min udlejer beholder mit depositum",
+    "first": "huslejenaevn"
+  },
+  {
+    "q": "mit fly er forsinket",
+    "first": "flypassager"
+  }
+]

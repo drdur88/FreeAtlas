@@ -1,0 +1,6319 @@
+{
+  "rights": [
+    {
+      "id": "reklamation",
+      "title": "Min vare er gået i stykker",
+      "resourceId": "klagefrister",
+      "who": "Du har købt en vare til privat brug hos en virksomhed i Danmark.",
+      "what": "Ved en mangel, som sælgeren hæfter for, skal reparation eller omlevering være gratis og ske uden væsentlig ulempe for dig.",
+      "conditions": "Fejlen eller dens årsag skal have været der ved leveringen. Almindeligt slid og skader, du selv har forårsaget, er typisk ikke dækket. Varens normale levetid kan spille ind.",
+      "deadline": "Klag inden rimelig tid og som hovedregel senest to år efter levering. En klage inden to måneder fra du opdager fejlen er altid rettidig i forhold til kravet om rimelig tid. Det forlænger ikke toårsfristen.",
+      "steps": [
+        "Find købsbevis og leveringsdato.",
+        "Beskriv fejlen og hvornår du opdagede den. Tag gerne billeder.",
+        "Skriv til sælgeren og bed om en løsning. Gem svaret og en eventuel reparationsseddel."
+      ],
+      "complaint": "Klag først til sælgeren. Hvis sagen ikke løses, så find det relevante godkendte ankenævn eller undersøg, om Mæglingsteamet for Forbrugerklager kan tage sagen.",
+      "letter": "Jeg reklamerer over [vare], leveret [dato]. Jeg opdagede [fejl] den [dato]. Jeg beder jer undersøge varen og afhjælpe manglen uden udgift for mig. Mit købsbevis er vedlagt.",
+      "source": "https://forbrug.dk/regler/opslagsvaerk-forbrugerleksikon/klagefrister",
+      "keywords": [
+        "reklamationsret",
+        "defekt",
+        "vare i stykker",
+        "garanti",
+        "købelov",
+        "reparation",
+        "omlevering"
+      ],
+      "extraSources": [
+        "https://forbrug.dk/regler/reklamationsret-i-2-aar/reparation-og-omlevering-uden-udgift-for-forbrugeren",
+        "https://forbrug.dk/regler/retten-til-reparation",
+        "https://forbrug.dk/klagemuligheder/saadan-klager-du/om-klageprocessen"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "mistet-bon",
+      "title": "Jeg vil klage, men bonen er væk",
+      "resourceId": "bon-eller-kvittering",
+      "who": "Du skal dokumentere et forbrugerkøb over for sælgeren.",
+      "what": "Et tydeligt billede af bonen kan bruges. Uden en kopi kan en kontoudskrift, kortkvittering eller betalingsoversigt fra mobilen i nogle tilfælde dokumentere købet.",
+      "conditions": "Hvis du betalte for flere ting på én gang, dokumenterer bankposteringen alene ikke den enkelte vares pris. Find i så fald anden dokumentation.",
+      "deadline": "Klag straks over en fejl, også mens du leder efter bevis. Den almindelige reklamationsfrist på to år fra levering forlænges ikke af, at du mangler bonen.",
+      "steps": [
+        "Se efter en digital kvittering eller et foto.",
+        "Find den konkrete betaling, og kontrollér om den vedrører én vare.",
+        "Send det relevante bilag til butikken sammen med din reklamation."
+      ],
+      "complaint": "Klag først til sælgeren. Hvis sagen ikke løses, så find det relevante godkendte ankenævn eller undersøg, om Mæglingsteamet for Forbrugerklager kan tage sagen.",
+      "letter": "Jeg reklamerer over [vare] købt hos jer [dato] for [beløb]. Bonen er væk. Jeg vedlægger [bilag] som dokumentation for købet og beder jer tage stilling til [fejl].",
+      "source": "https://forbrug.dk/regler/opslagsvaerk-forbrugerleksikon/bon-eller-kvittering",
+      "keywords": [
+        "bon",
+        "kvittering",
+        "MobilePay",
+        "købsbevis",
+        "kontoudskrift"
+      ],
+      "extraSources": [
+        "https://forbrug.dk/regler/opslagsvaerk-forbrugerleksikon/klagefrister",
+        "https://forbrug.dk/klagemuligheder/saadan-klager-du/om-klageprocessen"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "fortryd-netkoeb",
+      "title": "Jeg har fortrudt et netkøb",
+      "resourceId": "fortrydelsesret",
+      "who": "Du har købt en almindelig vare på nettet som forbruger hos en virksomhed i Danmark eller et andet EU-land.",
+      "what": "Du kan normalt fortryde og få købsprisen tilbage. Ved fuld returnering omfatter det som udgangspunkt også standardleveringen.",
+      "conditions": "Undtagelser omfatter blandt andet flyrejser og hurtigt fordærvelige varer. Du betaler normalt returfragt, hvis butikken har oplyst det. Brug ud over nødvendig afprøvning kan medføre fradrag for værdiforringelse.",
+      "deadline": "Giv normalt klar besked senest 14 dage efter modtagelse. Send varen tilbage senest 14 dage efter beskeden. Manglende oplysninger om fortrydelsesretten kan forlænge fristen.",
+      "steps": [
+        "Gem ordrebekræftelse og afhentningsdato.",
+        "Skriv udtrykkeligt til butikken, at du fortryder. Det er ikke nok bare at lade pakken ligge.",
+        "Returnér varen og gem indleveringskvitteringen."
+      ],
+      "complaint": "Skriv til sælgeren, hvis pengene udebliver. Ved rettidig returnering kan du også kontakte banken. Forbruger Europa kan hjælpe med køb i andre EU-lande.",
+      "letter": "Jeg meddeler hermed, at jeg fortryder mit køb af [vare] på ordre [nummer], modtaget [dato]. Bekræft venligst modtagelsen og oplys returadressen.",
+      "source": "https://forbrug.dk/regler/fortrydelsesret",
+      "keywords": [
+        "retur",
+        "fortrydelse",
+        "netkøb",
+        "returfragt",
+        "pakkeshop",
+        "webshop"
+      ],
+      "extraSources": [
+        "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_da.htm",
+        "https://forbrugereuropa.dk/kontakt-os"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "depositum",
+      "title": "Min udlejer beholder mit depositum",
+      "resourceId": "huslejenaevn",
+      "who": "Du er fraflyttet en privat lejebolig i Danmark og er uenig i udlejers opgørelse.",
+      "what": "Du kan få huslejenævnet til at tage stilling til uenighed om istandsættelse og tilbagebetaling af depositum. Det giver ingen garanti for fuld tilbagebetaling.",
+      "conditions": "Forsøg først at løse sagen med udlejer. En nævnssag koster et gebyr. Kræver sagen egentlig bevisførelse, kan boligretten være nødvendig. Almene boliger har et andet nævn.",
+      "deadline": "Reagér skriftligt med det samme. Vil du gå videre efter nævnets afgørelse, er fristen som hovedregel fire uger fra meddelelsen om afgørelsen.",
+      "steps": [
+        "Bed om en opgørelse, og angiv de præcise fradrag, du er uenig i.",
+        "Saml kontrakt, billeder, eventuelle synsrapporter og korrespondance.",
+        "Send en skriftlig klage med bilag til huslejenævnet i den kommune, hvor boligen ligger."
+      ],
+      "complaint": "I København går en klage over huslejenævnets afgørelse om depositum normalt til Ankenævnet for Københavnske Huslejenævn. I andre kommuner skal sagen indbringes for boligretten.",
+      "letter": "Vedrørende [adresse], fraflyttet [dato]. Jeg er uenig i fradraget på [beløb] for [post], fordi [grund]. Jeg beder om en specificeret opgørelse med dokumentation og tilbagebetaling af det beløb, jeg har til gode.",
+      "source": "https://www.borger.dk/bolig-og-flytning/lejebolig/beboerklagenaevn-og-huslejenaevn",
+      "keywords": [
+        "udlejer",
+        "depositum",
+        "fraflytning",
+        "lejer",
+        "istandsættelse",
+        "indskud"
+      ],
+      "extraSources": [
+        "https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnet",
+        "https://www.retsinformation.dk/api/pdf/229681#page=22"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "boligstoette-flytning",
+      "title": "Jeg er lige flyttet og vil søge boligstøtte",
+      "resourceId": "boligstoette",
+      "who": "Du er flyttet ind i en lejebolig og vil undersøge retten til boligstøtte fra indflytningsdagen.",
+      "what": "Hvis du opfylder betingelserne og søger rettidigt, kan du få støtte tilbage fra den dag, du flyttede ind.",
+      "conditions": "Som udgangspunkt skal du bo fast i boligen og have eget køkken. Blandt andet husleje, boligens størrelse, indkomst, formue og antal beboere påvirker beløbet.",
+      "deadline": "Søg senest 30 dage efter indflytning for at bevare muligheden for støtte fra indflytningsdagen. En klage skal være hos Udbetaling Danmark senest fire uger efter, du modtog afgørelsen.",
+      "steps": [
+        "Meld flytning til folkeregistret.",
+        "Gør lejekontrakten klar, hvis du bor til privat leje.",
+        "Send ansøgningen på borger.dk og gem kvitteringen. Beregneren alene er ikke en ansøgning."
+      ],
+      "complaint": "Klag til Udbetaling Danmark. Beskriv, hvilken del af beregningen du mener er forkert, og vedlæg relevante bilag.",
+      "letter": "Jeg klager over afgørelsen om boligstøtte af [dato]. Jeg mener, at [oplysning] skal ændres til [korrekt oplysning]. Jeg vedlægger [bilag] og beder om en ny vurdering.",
+      "source": "https://www.borger.dk/bolig-og-flytning/boligstoette-oversigt/soeg-boligstoette",
+      "keywords": [
+        "boligsikring",
+        "flytning",
+        "husleje",
+        "boligstøtte",
+        "frist"
+      ],
+      "extraSources": [
+        "https://www.borger.dk/handlingsside?selfserviceId=ffc94933-6f6e-457d-9443-cac08817aa07"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "fly-forsinkelse",
+      "title": "Mit fly var forsinket",
+      "resourceId": "flypassager",
+      "who": "Du fløj fra en dansk lufthavn på en flyvning omfattet af EU-reglerne om flypassagerer.",
+      "what": "Ved mindst tre timers forsinkelse ved ankomst til slutdestinationen kan du have krav på økonomisk kompensation. Beløbet afhænger blandt andet af rejsens længde.",
+      "conditions": "Forsinkelse ved afgang er ikke nok i sig selv. Selskabet kan undgå kompensation, hvis det kan dokumentere usædvanlige omstændigheder, der ikke kunne undgås med rimelige foranstaltninger.",
+      "deadline": "Skriv snarest til det flyselskab, der udførte eller skulle have udført flyvningen. Selskabet har seks uger til at besvare klagen.",
+      "steps": [
+        "Gem booking og oplysninger om planlagt og faktisk ankomst.",
+        "Brug Trafikstyrelsens guide til at tjekke ruten og forsinkelsen.",
+        "Send kravet til flyselskabet, og gem en kopi og svaret."
+      ],
+      "complaint": "Ved en hændelse i Danmark kan du efter afslag eller manglende svar efter seks uger gå til Trafikstyrelsen. Behandlingen er gratis.",
+      "letter": "Jeg søger kompensation efter EU-reglerne for fly [nummer] fra [lufthavn] den [dato]. Planlagt ankomst var [tid], og faktisk ankomst til [slutdestination] var [tid]. Jeg vedlægger booking og beder om en begrundelse ved afslag.",
+      "source": "https://www.flypassager.dk/",
+      "keywords": [
+        "flyforsinkelse",
+        "forsinket fly",
+        "kompensation",
+        "EU261",
+        "flyrejse"
+      ],
+      "extraSources": [
+        "https://www.flypassager.dk/din-guide-til-at-klage-over-flyrejsen",
+        "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_da.htm"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "fly-aflysning",
+      "title": "Mit fly blev aflyst",
+      "resourceId": "flypassager",
+      "who": "Din flyvning fra en dansk lufthavn er aflyst og omfattet af EU-reglerne.",
+      "what": "Du kan vælge mellem tilbagebetaling og omlægning af rejsen. Der kan også være ret til kompensation.",
+      "conditions": "Ved varsel mindst to uger før afgang er der normalt ingen ekstra kompensation. Ved kortere varsel afhænger den blandt andet af den tilbudte alternative rejse og årsagen til aflysningen.",
+      "deadline": "Skriv snarest til det flyselskab, der udførte eller skulle have udført flyvningen. Selskabet har seks uger til at besvare klagen.",
+      "steps": [
+        "Gem beskeden om aflysningen med dato og tidspunkt.",
+        "Undersøg alternativerne, før du vælger refusion eller omlægning.",
+        "Send dit valg til selskabet, og bed særskilt om vurdering af kompensation."
+      ],
+      "complaint": "Ved en hændelse i Danmark kan du efter afslag eller manglende svar efter seks uger gå til Trafikstyrelsen. Behandlingen er gratis.",
+      "letter": "Fly [nummer] den [dato] fra [lufthavn] er aflyst. Jeg fik besked [dato og tid]. Jeg ønsker [refusion eller omlægning]. Jeg beder jer også vurdere min ret til kompensation.",
+      "source": "https://www.flypassager.dk/",
+      "keywords": [
+        "aflysning",
+        "aflyst fly",
+        "refusion",
+        "ombooking",
+        "EU261"
+      ],
+      "extraSources": [
+        "https://www.flypassager.dk/din-guide-til-at-klage-over-flyrejsen",
+        "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_da.htm"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tog-forsinkelse",
+      "title": "Mit DSB-tog kom for sent",
+      "resourceId": "dsb-rejsetidsgaranti",
+      "who": "Du har rejst med et DSB-fjern-, regional- eller S-tog i Danmark på en billet omfattet af Basis Rejsetidsgaranti.",
+      "what": "DSB’s kompensationstabel angiver 50 % fra 30 minutter, 75 % fra 60 minutter og 100 % fra 90 minutter. Du kan også vælge en ny billet efter ordningens regler.",
+      "conditions": "Det er DSB’s egen ordning. Tjek særregler ved pendlerkort, udenlandsrejser og flere trafikselskaber. DSB bruger både formuleringen over 30 minutter og 30 minutter eller mere. Ved præcis 30 minutter bør du søge og henvise til tabellen.",
+      "deadline": "Søg hurtigst muligt. DSB angiver en forældelsesfrist på tre år for kompensationen.",
+      "steps": [
+        "Find dit rejsebevis og notér faktisk ankomst.",
+        "Brug ansøgningen om Basis Rejsetidsgaranti og vedlæg dokumentation.",
+        "Vælg kompensationsform og gem svaret."
+      ],
+      "complaint": "Bed DSB om en skriftlig afgørelse. Er du uenig, kan Ankenævnet for Bus, Tog og Metro behandle relevante tvister mod et gebyr.",
+      "letter": "Jeg ønsker en vurdering efter Basis Rejsetidsgaranti for rejsen fra [station] til [station] den [dato]. Planlagt ankomst var [tid], faktisk ankomst [tid]. Rejsebevis er vedlagt.",
+      "source": "https://www.dsb.dk/alt-om-rejsen/efter-rejsen/rejsetidsgaranti/rejsetidsgaranti-basis",
+      "keywords": [
+        "togforsinkelse",
+        "rejsetidsgaranti",
+        "DSB",
+        "kompensation",
+        "togbillet"
+      ],
+      "extraSources": [
+        "https://www.abtm.dk/klagevejledning"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "gdpr-indsigt",
+      "title": "Hvad ved en virksomhed om mig?",
+      "resourceId": "datatilsynet",
+      "who": "Du vil vide, hvilke personoplysninger en virksomhed eller myndighed behandler om dig.",
+      "what": "Du kan bede om en kopi af dine personoplysninger og oplysninger om blandt andet formål, modtagere og opbevaringstid. Den første kopi er som udgangspunkt gratis.",
+      "conditions": "Du kan blive bedt om at bekræfte din identitet. Andres rettigheder kan begrænse, hvad du får udleveret. Retten vedrører dine oplysninger og giver ikke automatisk alle dokumenter.",
+      "deadline": "Svar uden unødig forsinkelse og normalt senest en måned efter modtagelse. Komplekse anmodninger kan kræve op til to måneder mere. Du skal have besked og en begrundelse inden for den første måned.",
+      "steps": [
+        "Find kontaktoplysninger til den dataansvarlige.",
+        "Beskriv, hvilken konto eller periode du spørger til. Brug en sikker kanal til følsomme oplysninger.",
+        "Gem anmodningen med dato, og tjek om svaret dækker hele spørgsmålet."
+      ],
+      "complaint": "Kontakt først den dataansvarlige. Hvis sagen ikke løses, kan du klage til Datatilsynet. Vedlæg din anmodning og et eventuelt svar.",
+      "letter": "Jeg beder om indsigt efter GDPR artikel 15 i de personoplysninger, I behandler om mig i forbindelse med [konto eller sag]. Send mig venligst en kopi samt oplysninger om formål, modtagere og opbevaringstid.",
+      "source": "https://www.datatilsynet.dk/borger/hvad-er-dine-rettigheder",
+      "keywords": [
+        "GDPR",
+        "indsigt",
+        "persondata",
+        "artikel 15",
+        "datakopi"
+      ],
+      "extraSources": [
+        "https://www.edpb.europa.eu/sme-data-protection-guide/respect-individuals-rights_en",
+        "https://www.datatilsynet.dk/borger/klage/saadan-klager-du/trin-for-trin-guide-saadan-klager-du"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "gdpr-rettelse",
+      "title": "Der står noget forkert om mig",
+      "resourceId": "datatilsynet",
+      "who": "Du har fundet forkerte eller ufuldstændige personoplysninger om dig hos en organisation.",
+      "what": "Du kan bede om rettelse af faktuelle fejl og supplering af manglende oplysninger.",
+      "conditions": "En subjektiv vurdering er ikke altid en faktuel fejl. Hvis I er uenige om rigtigheden, kan du bede om, at din uenighed bliver noteret.",
+      "deadline": "Svar uden unødig forsinkelse og normalt senest en måned efter modtagelse. Komplekse anmodninger kan kræve op til to måneder mere. Du skal have besked og en begrundelse inden for den første måned.",
+      "steps": [
+        "Udpeg den konkrete oplysning og hvor du fandt den.",
+        "Forklar, hvad der er korrekt, og vedlæg relevant dokumentation.",
+        "Bed om at få bekræftet ændringen eller at din uenighed er registreret."
+      ],
+      "complaint": "Kontakt først den dataansvarlige. Hvis sagen ikke løses, kan du klage til Datatilsynet. Vedlæg din anmodning og et eventuelt svar.",
+      "letter": "Jeg beder om berigtigelse efter GDPR artikel 16. I [sag eller profil] står [fejl]. Det korrekte er [oplysning], som fremgår af [bilag]. Bekræft venligst rettelsen eller notér min uenighed.",
+      "source": "https://www.datatilsynet.dk/borger/hvad-er-dine-rettigheder",
+      "keywords": [
+        "GDPR",
+        "berigtigelse",
+        "rettelse",
+        "fejl",
+        "personoplysninger"
+      ],
+      "extraSources": [
+        "https://www.edpb.europa.eu/sme-data-protection-guide/respect-individuals-rights_en",
+        "https://www.datatilsynet.dk/borger/klage/saadan-klager-du/trin-for-trin-guide-saadan-klager-du"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "gdpr-sletning",
+      "title": "Jeg vil have mine oplysninger slettet",
+      "resourceId": "datatilsynet",
+      "who": "En organisation opbevarer stadig oplysninger om dig, og du mener, at der er grundlag for sletning.",
+      "what": "Du kan blandt andet kræve sletning, hvis oplysningerne ikke længere er nødvendige, eller hvis et samtykke er trukket tilbage og var eneste behandlingsgrundlag.",
+      "conditions": "Retten gælder ikke ubetinget. En lovpligt til at opbevare oplysninger eller behovet for at gøre et retskrav gældende kan f.eks. begrunde fortsat opbevaring.",
+      "deadline": "Svar uden unødig forsinkelse og normalt senest en måned efter modtagelse. Komplekse anmodninger kan kræve op til to måneder mere. Du skal have besked og en begrundelse inden for den første måned.",
+      "steps": [
+        "Angiv konto og de oplysninger, du ønsker slettet.",
+        "Forklar, hvorfor du mener, betingelserne er opfyldt.",
+        "Bed om en begrundelse, hvis organisationen vil beholde noget."
+      ],
+      "complaint": "Kontakt først den dataansvarlige. Hvis sagen ikke løses, kan du klage til Datatilsynet. Vedlæg din anmodning og et eventuelt svar.",
+      "letter": "Jeg anmoder om sletning efter GDPR artikel 17 af [oplysninger], fordi [grund]. Hvis I fortsat skal gemme oplysninger, beder jeg jer oplyse hvilke, på hvilket grundlag og hvor længe.",
+      "source": "https://www.datatilsynet.dk/borger/hvad-er-dine-rettigheder",
+      "keywords": [
+        "GDPR",
+        "sletning",
+        "retten til at blive glemt",
+        "samtykke",
+        "privatliv"
+      ],
+      "extraSources": [
+        "https://www.edpb.europa.eu/sme-data-protection-guide/respect-individuals-rights_en",
+        "https://www.datatilsynet.dk/borger/klage/saadan-klager-du/trin-for-trin-guide-saadan-klager-du"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "gdpr-markedsfoering",
+      "title": "En virksomhed bruger mine data til reklamer",
+      "resourceId": "datatilsynet",
+      "who": "Du ønsker at stoppe en virksomheds brug af dine personoplysninger til direkte markedsføring.",
+      "what": "Du kan gøre indsigelse mod direkte markedsføring. Virksomheden skal stoppe brugen af dine data til det formål, når den modtager indsigelsen.",
+      "conditions": "Indsigelsen gælder den konkrete virksomhed og markedsføringsformålet. Andre nødvendige meddelelser om eksempelvis en aktiv aftale kan fortsætte.",
+      "deadline": "Markedsføring på det grundlag skal stoppe ved modtagelsen af indsigelsen. Den almindelige svarfrist er som udgangspunkt en måned.",
+      "steps": [
+        "Identificér afsenderen via dennes officielle kontaktoplysninger.",
+        "Send en tydelig indsigelse skriftligt, og gem en kopi.",
+        "Gem også eventuelle nye henvendelser med dato."
+      ],
+      "complaint": "Kontakt først den dataansvarlige. Hvis sagen ikke løses, kan du klage til Datatilsynet. Vedlæg din anmodning og et eventuelt svar.",
+      "letter": "Jeg gør efter GDPR artikel 21 indsigelse mod, at I bruger mine personoplysninger til direkte markedsføring. Stop denne brug af mine oplysninger, og bekræft venligst modtagelsen.",
+      "source": "https://www.datatilsynet.dk/borger/hvad-er-dine-rettigheder",
+      "keywords": [
+        "GDPR",
+        "indsigelse",
+        "reklame",
+        "markedsføring",
+        "profilering"
+      ],
+      "extraSources": [
+        "https://www.edpb.europa.eu/sme-data-protection-guide/respect-individuals-rights_en",
+        "https://www.datatilsynet.dk/borger/klage/saadan-klager-du/trin-for-trin-guide-saadan-klager-du"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "aktindsigt-dokumenter",
+      "title": "Jeg vil se dokumenter hos en myndighed",
+      "resourceId": "aktindsigt",
+      "who": "Du ønsker dokumenter fra en dansk offentlig myndighed efter offentlighedsloven.",
+      "what": "Alle kan som udgangspunkt bede om aktindsigt. Er du part i sagen, kan reglerne om partsaktindsigt give dig adgang til mere.",
+      "conditions": "Beskriv sagen, emnet og de ønskede dokumenter, så myndigheden kan finde dem. Der er undtagelser for blandt andet private oplysninger og visse interne dokumenter.",
+      "deadline": "Myndigheden skal som udgangspunkt færdigbehandle anmodningen inden syv arbejdsdage. Hvis det undtagelsesvis ikke er muligt, skal den forklare hvorfor og oplyse, hvornår svar forventes.",
+      "steps": [
+        "Find myndigheden med dokumenterne.",
+        "Beskriv emne og periode. Tilføj eventuelt et sagsnummer.",
+        "Bed om en begrundelse og klagevejledning ved helt eller delvist afslag."
+      ],
+      "complaint": "Følg klagevejledningen til den øverste administrative klageinstans for sagen. Efter 14 arbejdsdage uden færdigbehandling kan du klage særskilt over behandlingstiden, hvis der er en klageinstans.",
+      "letter": "Jeg anmoder efter offentlighedsloven om aktindsigt i [dokumenter] om [emne] i perioden [fra og til]. Sagsnummeret er [nummer hvis kendt]. Jeg vil gerne modtage materialet digitalt.",
+      "source": "https://www.borger.dk/samfund-og-rettigheder/Offentlighed-i-forvaltningen",
+      "keywords": [
+        "aktindsigt",
+        "kommune",
+        "dokumenter",
+        "offentlighedsloven",
+        "partsaktindsigt"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "ombudsmand-klage",
+      "title": "En myndighed har behandlet min sag forkert",
+      "resourceId": "ombudsmanden",
+      "who": "Du vil klage over en offentlig myndigheds afgørelse eller sagsbehandling.",
+      "what": "Du kan bede Folketingets Ombudsmand undersøge din sag. Ombudsmanden afgør selv, om sagen bliver undersøgt.",
+      "conditions": "Brug først de øvrige klagemuligheder. Ved lang sagsbehandling kan du klage før afgørelsen, når du har rykket for svar og brugt andre muligheder for at klage over ventetiden. Domstolssager falder udenfor.",
+      "deadline": "Klag inden ét år fra modtagelse af øverste klagemyndigheds afgørelse eller den hændelse, du klager over. En ny henvendelse til myndigheden starter normalt ikke fristen forfra.",
+      "steps": [
+        "Saml myndighedernes svar og dine eventuelle rykkere.",
+        "Skriv en kort tidslinje med datoer.",
+        "Send klagen og relevante bilag til Ombudsmanden."
+      ],
+      "complaint": "Ombudsmanden kan normalt først se på forhold, myndighederne selv har taget stilling til. En overskredet almindelig klagefrist kan ikke omgås ad denne vej.",
+      "letter": "Jeg beder Ombudsmanden se på [myndighed]s behandling af [sag]. Jeg klager over [konkret forhold]. Jeg har tidligere henvendt mig til [instanser] og vedlægger deres svar med datoer.",
+      "source": "https://www.ombudsmanden.dk/klage-til-ombudsmanden/foer-du-sender-din-klage",
+      "keywords": [
+        "ombudsmand",
+        "klagesag",
+        "sagsbehandlingstid",
+        "myndighed",
+        "rykker"
+      ],
+      "extraSources": [
+        "https://www.ombudsmanden.dk/klage-til-ombudsmanden"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jobrettet-dagpenge",
+      "title": "Kan jeg tage et kursus på dagpenge?",
+      "resourceId": "seks-ugers-uddannelse",
+      "who": "Du får dagpenge og er ufaglært, faglært eller har både en kort videregående uddannelse og en erhvervsfaglig uddannelse.",
+      "what": "Hvis du er i målgruppen, kan du få op til seks ugers jobrettet uddannelse fra den landsdækkende positivliste. A-kassen træffer afgørelsen.",
+      "conditions": "Kurserne skal ligge inden for samme erhvervsgruppe. Brug den aktuelle liste og afklar forløbet med a-kassen. Fleksjobvisiterede skal i stedet gå til kommunen.",
+      "deadline": "Retten opnås som udgangspunkt efter fem ugers ledighed. Er du under 25 år, skal du være færdig inden for de første seks måneders ledighed. Fra 25 år er grænsen ni måneder.",
+      "steps": [
+        "Find relevante kursusnumre på positivlisten.",
+        "Bed a-kassen tjekke uddannelsesbaggrund og tidsfrister.",
+        "Følg a-kassens anvisninger om ansøgningsblanketten AR 237."
+      ],
+      "complaint": "Klag til a-kassen senest fire uger efter, du modtog afgørelsen. Hvis den fastholder afslaget, sender den klagen videre til Center for Klager om Arbejdsløshedsforsikring.",
+      "letter": "Jeg ønsker at søge seks ugers jobrettet uddannelse med [kursusnumre] inden for [erhvervsgruppe]. Vil I bekræfte, om min uddannelse og ledighedsperiode opfylder betingelserne?",
+      "source": "https://www.star.dk/indsatser/job-og-uddannelse/uddannelsesordninger-for-ledige/6-ugers",
+      "keywords": [
+        "dagpenge",
+        "ledig",
+        "a-kasse",
+        "6 ugers uddannelse",
+        "positivliste",
+        "kursus"
+      ],
+      "extraSources": [
+        "https://www.borger.dk/arbejde-dagpenge-ferie/Dagpenge-kontanthjaelp-og-sygedagpenge/Arbejdsloeshedsdagpenge"
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "reparation-efter-slid",
+      "title": "Min vare er slidt op. Kan jeg få den repareret?",
+      "resourceId": "retten-til-reparation",
+      "who": "Du har købt en omfattet vare til privat brug hos en erhvervsdrivende, eksempelvis en vaskemaskine eller mobiltelefon.",
+      "what": "Fabrikanten eller den ansvarlige repræsentant kan have pligt til at tilbyde reparation, også ved slid eller efter reklamationsfristen. Der må kræves en rimelig pris.",
+      "conditions": "Reglerne gælder bestemte produkter i en afgrænset periode. Reparation kan afvises, hvis den er umulig. Undersøg først, om sælgeren hæfter for en oprindelig mangel.",
+      "deadline": "Perioden afhænger af varetypen. Du skal få vilkårene oplyst inden rimelig tid, og reparationen skal ske inden rimelig tid efter, at fabrikanten har fået varen.",
+      "steps": [
+        "Find modelnummer og tjek varegruppen.",
+        "Bed den ansvarlige om at oplyse pris, tid og vilkår.",
+        "Gem svaret, og bed om en begrundelse ved afslag."
+      ],
+      "complaint": "Undersøg, om tvisten kan gå til Mæglingsteamet for Forbrugerklager og siden Forbrugerklagenævnet. Forbrugerombudsmanden fører tilsyn med reglerne.",
+      "letter": "Jeg ønsker [model og varenummer] repareret på grund af [problem]. Oplys venligst pris, forventet tid og praktiske vilkår. Ved afslag beder jeg om en begrundelse.",
+      "source": "https://forbrug.dk/regler/retten-til-reparation",
+      "keywords": [
+        "lov om reparation",
+        "slid",
+        "fabrikant",
+        "reservedele",
+        "mobiltelefon",
+        "opvaskemaskine"
+      ],
+      "extraSources": [
+        "https://forbrug.dk/regler/opslagsvaerk-forbrugerleksikon/klagefrister"
+      ],
+      "verifiedAt": "2026-12-30"
+    }
+  ],
+  "tips": [
+    {
+      "id": "biblo-blaat-baand",
+      "title": "Se efter det blå bånd i Biblo",
+      "resourceId": "bla-titler",
+      "text": "Når du har brugt din normale lånekvote, kan du fortsat lede efter udvalgte titler med blåt bånd i Biblo og Biblo GO! De tæller som ekstra lån.",
+      "source": "https://detdigitalefolkebibliotek.atlassian.net/wiki/spaces/BA/pages/842170369/L%2Bn%2Bog%2Breservation%2B-%2BBiblo%2Bog%2BBiblo%2BGO",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "biblo-min-hylde",
+      "title": "Find din personlige lånekvote",
+      "resourceId": "biblo",
+      "text": "Åbn Min hylde i Biblo. Dit lokale bibliotek bestemmer antallet af lån. Bibliotekets samlede månedspulje kan også være brugt, selv om du har personlige lån tilbage.",
+      "source": "https://detdigitalefolkebibliotek.atlassian.net/wiki/spaces/BA/pages/842170369/L%2Bn%2Bog%2Breservation%2B-%2BBiblo%2Bog%2BBiblo%2BGO",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "film-point",
+      "title": "Tjek filmens pointpris før lån",
+      "resourceId": "filmstriben",
+      "text": "Københavns Biblioteker bruger månedlige point til Filmstriben. Find vilkårene i din egen bopælskommune, og brug dine sædvanlige biblioteksoplysninger ved login.",
+      "source": "https://bibliotek.kk.dk/medier/e-materialer/musik-og-film/filmstriben",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "sps-flytning",
+      "title": "Tag dit lånte hjælpemiddel med videre",
+      "resourceId": "sps",
+      "text": "Har du et hjælpemiddel i udlån gennem SPS, så kontakt den SPS-ansvarlige på den nye ungdomsuddannelse. Hjælpemidlet kan ofte overflyttes, og din tidligere ordblindetest kan bruges.",
+      "source": "https://spsu.dk/for-elever-og-studerende/uddannelsesomraader/sps-paa-ungdomsuddannelser/stoettemuligheder-og-hjaelpemidler/ordblindhed",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "ordblind-test",
+      "title": "Spørg om en gratis ordblindetest på VUC",
+      "resourceId": "ordblindeundervisning",
+      "text": "Er du fyldt 25 år og overvejer ordblindeundervisning, kan du kontakte dit lokale VUC om den gratis test. Den udføres af en uddannet ordblindelærer.",
+      "source": "https://www.borger.dk/handicap/uddannelse--job-og-handicap/undervisning-for-voksne-med-ordblindhed",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tilskud-kursus",
+      "title": "Tjek kompetencefonden før kursusstart",
+      "resourceId": "kompetencefonde",
+      "text": "På Kompetencefonde.dk skal der søges før kurset begynder. Hvis kurset kræver en særskilt vurdering, kan det tage op til fem uger. Tjek også, om du eller virksomheden skal søge.",
+      "source": "https://www.kompetencefonde.dk/refusion/soegrefusion/",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "via-pulje",
+      "title": "Spørg om puljen, før du tilmelder dig",
+      "resourceId": "omstillingsfonden",
+      "text": "På VIA kan midler fra Omstillingsfonden tidligst tildeles 120 dage før studiestart. Puljen fordeles efter først til mølle, så spørg om frister og egenbetaling i god tid.",
+      "source": "https://www.via.dk/efteruddannelse/studievejledning/uddannelsesstoette-omstillingsfonden",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "kursus-loen",
+      "title": "Hvem får VEU-godtgørelsen?",
+      "resourceId": "veu-godtgoerelse",
+      "text": "Får du løn under kurset, kan arbejdsgiveren få godtgørelsen. Hvis du mister løn, kan du selv være modtager, hvis alle betingelser er opfyldt. Afklar det, før I søger.",
+      "source": "https://www.borger.dk/oekonomi-skat-su/SU-og-oekonomi-under-uddannelse/Stoette-til-voksenuddannelse/VEU-godtgoerelse-til-erhvervsrettet-voksen-og-videreuddannelse",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "manglende-bon",
+      "title": "Tag et billede af bonen, før den falmer",
+      "resourceId": "bon-eller-kvittering",
+      "text": "Gem et tydeligt billede af hele bonen. En digital kopi er lige så brugbar som originalen, og et kontoudtog alene er sjældent nok, hvis du købte flere varer samtidig.",
+      "source": "https://forbrug.dk/regler/opslagsvaerk-forbrugerleksikon/bon-eller-kvittering",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "ombytning-dato",
+      "title": "Gem datoen, når du får en helt ny vare",
+      "resourceId": "klagefrister",
+      "text": "Bliver en defekt vare omleveret til en ny, begynder en ny toårig reklamationsfrist ved omleveringen. Ved reparation skal du i stedet gemme reparationssedlen som bevis på fejlen.",
+      "source": "https://forbrug.dk/regler/opslagsvaerk-forbrugerleksikon/klagefrister",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "klik-og-hent",
+      "title": "Hvornår betalte du for dit klik og hent-køb?",
+      "resourceId": "fortrydelsesret",
+      "text": "Bestilte og betalte du på nettet, har du normalt netkøbets fortrydelsesret. Reserverede du kun og betalte i butikken, så tjek butikkens egne returvilkår.",
+      "source": "https://forbrug.dk/regler/fortrydelsesret",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "fly-klage-gratis",
+      "title": "Klag selv over en flyforsinkelse",
+      "resourceId": "flypassager",
+      "text": "Klag først til flyselskabet. Hvis hændelsen er sket i Danmark, kan Trafikstyrelsen behandle din sag gratis efter et afslag eller seks uger uden svar.",
+      "source": "https://www.flypassager.dk/din-guide-til-at-klage-over-flyrejsen",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "bolig-foerste-maaned",
+      "title": "Søg boligstøtte, mens flyttekasserne står fremme",
+      "resourceId": "boligstoette",
+      "text": "Søger du senest 30 dage efter indflytning, kan støtten gælde fra indflytningsdagen, hvis du er berettiget. Husk at indsende ansøgningen og gemme kvitteringen.",
+      "source": "https://www.borger.dk/bolig-og-flytning/boligstoette-oversigt/soeg-boligstoette",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "friplads-maaned",
+      "title": "Tjek friplads igen, når din indkomst falder",
+      "resourceId": "friplads",
+      "text": "Kommunen regner husstandens månedsindkomst om til en årsindkomst. Derfor kan der være hjælp at hente i en måned med lav indkomst, selv hvis du har tjent mere tidligere på året.",
+      "source": "https://www.borger.dk/familie-og-boern/boernepasning/oekonomisk-fripladstilskud-soeskendetilskud-og-andre-tilskud",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "boern-lige-tid",
+      "title": "Hvem søger børnetilskud ved en 7/7-ordning?",
+      "resourceId": "boernetilskud",
+      "text": "Bor barnet lige meget hos jer, er det den forælder, barnet har folkeregisteradresse hos, der kan få børnetilskud til enlige, hvis de øvrige betingelser også er opfyldt.",
+      "source": "https://www.borger.dk/oekonomi-skat-su/kontante-ydelser/boernetilskud",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "familie-alene",
+      "title": "Tal med en børnesagkyndig på egen hånd",
+      "resourceId": "familieretshuset",
+      "text": "Familieretshusets rådgivning er tænkt til begge forældre efter et brud. Du kan også få hjælp alene. Skriv selv aftaler ned, hvis du vil bruge dem senere.",
+      "source": "https://familieretshuset.dk/forloeb-og-tilbud/boernesagkyndig-raadgivning/",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "pension-overslag",
+      "title": "Lav et pensionsbudget uden MitID",
+      "resourceId": "folkepension",
+      "text": "Brug den åbne beregner til et første overslag som ny pensionist. Hvis du allerede får pension og vil se konsekvensen af en ændring, henviser borger.dk til beregneren med MitID.",
+      "source": "https://www.borger.dk/Handlingsside?selfserviceId=08c7b16a-aba8-425d-94fc-79ad441e8f5c",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "digital-post-varighed",
+      "title": "Giv kun den adgang, du har brug for",
+      "resourceId": "digital-post",
+      "text": "Når du deler offentlig Digital Post med en pårørende, kan du sætte en udløbsdato og nøjes med læseadgang. Selv en skriveadgang erstatter ikke en fuldmagt.",
+      "source": "https://www.borger.dk/hjaelp-og-vejledning/hvad-har-du-brug-for-hjaelp-til/digital-post/laese-skrive-adgang-til-digital-post",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "fuldmagt-eget-login",
+      "title": "Hjælp med flytning med dit eget MitID",
+      "resourceId": "digital-fuldmagt",
+      "text": "En pårørende kan give dig fuldmagt til en bestemt offentlig opgave, for eksempel at melde flytning. Log selv ind med dit eget MitID, og kontrollér præcis hvad fuldmagten omfatter.",
+      "source": "https://www.borger.dk/samfund-og-rettigheder/fuldmagter/digital-fuldmagt",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "sikker-ring-op",
+      "title": "Ring selv tilbage på det officielle nummer",
+      "resourceId": "sikkerdigital",
+      "text": "Hvis en person, der udgiver sig for at være fra banken eller politiet, beder dig flytte penge, så afbryd samtalen. Find selv organisationens officielle telefonnummer, og ring dertil.",
+      "source": "https://www.sikkerdigital.dk/borger/nationale-raad",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "kreditadvarsel-frivillig",
+      "title": "Kend begrænsningen ved en kreditadvarsel",
+      "resourceId": "kreditadvarsel",
+      "text": "En markering kommer straks i CPR, men virksomheder kan være flere dage om at opdatere deres systemer. Det er frivilligt for dem at modtage advarslen, så den kan ikke stå alene.",
+      "source": "https://www.borger.dk/internet-og-sikkerhed/digitale-trusler/kreditadvarsel",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "stop-telefonsalg",
+      "title": "Frabed dig opkald direkte hos virksomheden",
+      "resourceId": "robinsonlisten",
+      "text": "Robinsonlisten kan være op til tre måneder om at virke. Du kan også skrive direkte til en virksomhed og frabede dig salgsopkald med det samme. Gem den skriftlige besked.",
+      "source": "https://www.borger.dk/samfund-og-rettigheder/folkeregister-og-cpr/robinsonlisten-markedsfoeringsbeskyttelse",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "advokat-besoeg",
+      "title": "Find åbningstiden før du går til Advokatvagten",
+      "resourceId": "advokatvagten",
+      "text": "Du får en gratis mundtlig vurdering ved personligt fremmøde. Skriv dit vigtigste spørgsmål ned, tag relevante papirer med, og tjek det lokale mødested.",
+      "source": "https://www.advokatsamfundet.dk/din-advokat/gratis-radgivning/advokatvagten/",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "repair-dele",
+      "title": "Spørg den lokale reparationscafé om reservedele",
+      "resourceId": "repair-cafe-danmark",
+      "text": "Frivilliges hjælp er gratis, mens du selv betaler for eventuelle reservedele. Tjek hvilke opgaver caféen tager imod, og hvornår den holder åbent.",
+      "source": "https://repaircafedanmark.dk/faq/",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "aarhus-kig-forbi",
+      "title": "Besøg en byttebørs uden at have noget med",
+      "resourceId": "aarhus-bytteboers",
+      "text": "På Folkestedet i Aarhus må du også kigge ind uden at tage ting med. Se de aktuelle tider i kommunens kalender, før du tager af sted.",
+      "source": "https://folkesundhed.aarhus.dk/folkestedet/kalender/bytteboers",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "ai-anonymt-eksempel",
+      "title": "Skriv et eksempel med opdigtede navne",
+      "resourceId": "ai-borgerguide",
+      "text": "Hvis du vil have hjælp til at formulere et brev, så brug et eksempel uden personlige oplysninger. Kontrollér også vedhæftede billeder for oplysninger, du ikke vil dele.",
+      "source": "https://digst.dk/kunstig-intelligens/guides-til-brug-af-kunstig-intelligens/guide-til-borgere/",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-unpaywall",
+      "resourceId": "unpaywall",
+      "title": "Find en åben udgave af en forskningsartikel",
+      "text": "Prøv Unpaywall i Firefox eller Chrome på artiklens side. Udvidelsen leder efter en lovligt delt version. Tjek årstal og udgave, inden du citerer den.",
+      "source": "https://unpaywall.org/products/extension",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-naps2",
+      "resourceId": "naps2",
+      "title": "Søg i en bunke scannede papirer",
+      "text": "Vælg OCR i NAPS2 og hent det relevante sprog. Gem som PDF og søg efter et sjældent ord for at tjekke tekstgenkendelsen.",
+      "source": "https://www.naps2.com/doc/ocr",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-zotero",
+      "resourceId": "zotero",
+      "title": "Lav dit eget lokale opslagsværk",
+      "text": "Lad synkronisering være slået fra. Tilføj en PDF med et tekstlag og vælg søgningen “Everything” for også at finde ord inde i filen.",
+      "source": "https://www.zotero.org/support/searching",
+      "verifiedAt": "2026-12-30",
+      "extraSources": [
+        "https://www.zotero.org/support/sync"
+      ]
+    },
+    {
+      "id": "tip-gimp",
+      "resourceId": "gimp",
+      "title": "Fjern kameradata fra et JPEG-billede",
+      "text": "Eksportér en kopi. Fravælg Exif, XMP og IPTC i JPEG-indstillingerne. Kontrollér kopiens egenskaber og synlige detaljer før deling. Bevar nødvendige krediteringer.",
+      "source": "https://docs.gimp.org/3.0/en/file-jpeg-export.html",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-ollama",
+      "resourceId": "ollama",
+      "title": "Slå skyfunktioner fra i Ollama",
+      "text": "Sæt miljøvariablen OLLAMA_NO_CLOUD=1 og genstart Ollama. Brug en hentet lokal model. Indstillingen deaktiverer også websøgning.",
+      "source": "https://docs.ollama.com/faq",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-whisper-local",
+      "resourceId": "whisper-local",
+      "title": "Lav en prøve på et minuts lyd",
+      "text": "Installér Whisper og FFmpeg lokalt. Brug en kort optagelse, du må behandle, og en flersproget model til dansk. Sammenhold personer, beløb og negationer med lyden.",
+      "source": "https://github.com/openai/whisper",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-digikam",
+      "resourceId": "digikam",
+      "title": "Sammenlign to næsten ens billeder",
+      "text": "Læg billederne på lysbordet i digiKam. Sammenlign skarphed og kameraindstillinger side om side før du vælger din favorit.",
+      "source": "https://docs.digikam.org/en/light_table/lighttable_advanced.html",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-danmark-set-fra-luften",
+      "resourceId": "danmark-set-fra-luften",
+      "title": "Find gården selv om vejen har skiftet navn",
+      "text": "Zoom ind på området i Det Kgl. Biblioteks kort. Brug vejkryds og kirker til at genkende stedet på ældre luftfotos.",
+      "source": "https://www.kb.dk/find-materiale/tjenester/danmark-set-fra-luften",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-github-pages",
+      "resourceId": "github-pages",
+      "title": "Vis et lille webprojekt uden et hostingabonnement",
+      "text": "Et offentligt kodeprojekt kan bruge GitHub Pages på GitHub Free inden for forbrugsgrænserne. Undgå hemmelige oplysninger og tjek begrænsningerne for forretning og webshops.",
+      "source": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-elpris",
+      "resourceId": "elpris",
+      "title": "Sammenlign el med samme årsforbrug",
+      "text": "Brug samme årsforbrug ved hvert opslag og noter faste gebyrer, introduktionspris og pris efter tilbuddet. Tjek leverandørens fulde vilkår.",
+      "source": "https://forsyningstilsynet.dk/forbrugerinformation/sammenlign-leverandoerernes-priser-og-vilkaar",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-statistikbanken",
+      "resourceId": "statistikbanken",
+      "title": "Gør det muligt at efterprøve en graf",
+      "text": "Gem tabelkoden og dine valg af år og område. Angiv Danmarks Statistik som kilde, og skriv om du selv har bearbejdet tallene.",
+      "source": "https://www.dst.dk/da/presse/kildeangivelse",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-cc-licenser",
+      "resourceId": "cc-licenser",
+      "title": "Gem licensen sammen med billedet",
+      "text": "Gem ophaver, filens adresse, licenslink og eventuelle ændringer. Se især efter NC ved kommerciel brug og ND hvis du vil dele en bearbejdet version.",
+      "source": "https://creativecommons.org/share-your-work/cclicenses/",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-unsplash",
+      "resourceId": "unsplash",
+      "title": "Skeln mellem gratis billeder og Plus",
+      "text": "Brug et billede under den almindelige Unsplash-licens og gem et link til dets side. Licensen tillader kommerciel brug med begrænsninger. Tjek særskilt rettigheder til genkendelige personer og mærker.",
+      "source": "https://unsplash.com/license",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tip-pexels",
+      "resourceId": "pexels",
+      "title": "Pas på hvad et reklamefoto signalerer",
+      "text": "Et billede på Pexels må ikke bruges til at antyde, at en afbildet person eller et mærke anbefaler dit produkt. Vælg et neutralt motiv.",
+      "source": "https://www.pexels.com/license/",
+      "verifiedAt": "2026-12-30"
+    }
+  ],
+  "tags": {
+    "gimp": [
+      "lokal",
+      "uden-tidsfrist",
+      "uden-vandmaerke"
+    ],
+    "naps2": [
+      "lokal",
+      "uden-tidsfrist"
+    ],
+    "digikam": [
+      "lokal",
+      "uden-tidsfrist"
+    ],
+    "zotero": [
+      "lokal",
+      "uden-tidsfrist"
+    ],
+    "github-student-developer-pack": [
+      "uddannelse"
+    ],
+    "wetransfer": [
+      "kvote"
+    ],
+    "statistikbanken": [
+      "kreditering",
+      "offentligt"
+    ],
+    "advokatvagten": [
+      "naer-dig"
+    ],
+    "forbruger-europa": [
+      "offentligt"
+    ],
+    "klagefrister": [
+      "offentligt"
+    ],
+    "bon-eller-kvittering": [
+      "offentligt"
+    ],
+    "fortrydelsesret": [
+      "offentligt"
+    ],
+    "flypassager": [
+      "offentligt"
+    ],
+    "datatilsynet": [
+      "offentligt"
+    ],
+    "aktindsigt": [
+      "offentligt"
+    ],
+    "ombudsmanden": [
+      "offentligt"
+    ],
+    "boligstoette": [
+      "offentligt"
+    ],
+    "huslejenaevn": [
+      "offentligt",
+      "naer-dig"
+    ],
+    "biblo": [
+      "bibliotek",
+      "naer-dig",
+      "kvote"
+    ],
+    "bla-titler": [
+      "bibliotek",
+      "naer-dig"
+    ],
+    "filmstriben": [
+      "bibliotek",
+      "naer-dig",
+      "kvote"
+    ],
+    "nota-service": [
+      "bibliotek",
+      "medlemskab"
+    ],
+    "sps": [
+      "offentligt",
+      "uddannelse"
+    ],
+    "su-handicaptillaeg": [
+      "offentligt",
+      "uddannelse"
+    ],
+    "studievalg": [
+      "offentligt",
+      "uddannelse"
+    ],
+    "e-vejledning": [
+      "offentligt",
+      "uddannelse"
+    ],
+    "fvu": [
+      "offentligt",
+      "uddannelse",
+      "naer-dig"
+    ],
+    "ordblindeundervisning": [
+      "offentligt",
+      "uddannelse",
+      "naer-dig"
+    ],
+    "omstillingsfonden": [
+      "uddannelse",
+      "kvote"
+    ],
+    "svu": [
+      "offentligt",
+      "uddannelse"
+    ],
+    "veu-godtgoerelse": [
+      "offentligt",
+      "uddannelse"
+    ],
+    "seks-ugers-uddannelse": [
+      "offentligt",
+      "uddannelse"
+    ],
+    "kompetencefonde": [
+      "uddannelse"
+    ],
+    "pendlertjek": [
+      "offentligt"
+    ],
+    "folkepension": [
+      "offentligt"
+    ],
+    "friplads": [
+      "offentligt",
+      "naer-dig"
+    ],
+    "boernetilskud": [
+      "offentligt"
+    ],
+    "familieretshuset": [
+      "offentligt"
+    ],
+    "sikkerdigital": [
+      "offentligt"
+    ],
+    "cyberhotline": [
+      "offentligt"
+    ],
+    "mitid-support": [
+      "offentligt"
+    ],
+    "kreditadvarsel": [
+      "offentligt"
+    ],
+    "robinsonlisten": [
+      "offentligt"
+    ],
+    "digital-fuldmagt": [
+      "offentligt"
+    ],
+    "digital-post": [
+      "offentligt"
+    ],
+    "erhvervshusene": [
+      "offentligt",
+      "naer-dig"
+    ],
+    "sparenergi": [
+      "offentligt"
+    ],
+    "hjaelpemiddelbasen": [
+      "offentligt"
+    ],
+    "retten-til-reparation": [
+      "offentligt"
+    ],
+    "repair-cafe-danmark": [
+      "naer-dig"
+    ],
+    "kbh-bytterum": [
+      "naer-dig",
+      "offentligt"
+    ],
+    "aarhus-bytteboers": [
+      "naer-dig",
+      "offentligt"
+    ],
+    "ai-borgerguide": [
+      "offentligt"
+    ],
+    "ollama": [
+      "lokal",
+      "uden-tidsfrist"
+    ],
+    "whisper-local": [
+      "lokal",
+      "uden-tidsfrist"
+    ],
+    "bbr-opslag": [
+      "offentligt"
+    ],
+    "historiske-kort": [
+      "offentligt"
+    ],
+    "elpris": [
+      "offentligt"
+    ],
+    "kommunefakta": [
+      "offentligt",
+      "kreditering"
+    ],
+    "otl-2064": [
+      "kreditering"
+    ],
+    "otl-2150": [
+      "kreditering"
+    ],
+    "otl-2151": [
+      "kreditering"
+    ],
+    "otl-2154": [
+      "kreditering"
+    ],
+    "otl-2155": [
+      "kreditering"
+    ],
+    "otl-2156": [
+      "kreditering"
+    ],
+    "otl-2157": [
+      "kreditering"
+    ],
+    "otl-1678": [
+      "kreditering"
+    ],
+    "otl-1773": [
+      "kreditering"
+    ],
+    "otl-995": [
+      "kreditering"
+    ],
+    "otl-1216": [
+      "kreditering"
+    ],
+    "otl-1507": [
+      "kreditering"
+    ],
+    "otl-1276": [
+      "kreditering"
+    ],
+    "otl-1092": [
+      "kreditering"
+    ],
+    "otl-1111": [
+      "kreditering"
+    ],
+    "otl-2028": [
+      "kreditering"
+    ],
+    "otl-761": [
+      "kreditering"
+    ],
+    "otl-71": [
+      "kreditering"
+    ],
+    "otl-264": [
+      "kreditering"
+    ],
+    "otl-123": [
+      "kreditering"
+    ],
+    "otl-202": [
+      "kreditering"
+    ],
+    "otl-124": [
+      "kreditering"
+    ],
+    "otl-128": [
+      "kreditering"
+    ],
+    "otl-136": [
+      "kreditering"
+    ],
+    "otl-140": [
+      "kreditering"
+    ],
+    "otl-271": [
+      "kreditering"
+    ],
+    "otl-272": [
+      "kreditering"
+    ],
+    "otl-275": [
+      "kreditering"
+    ],
+    "otl-2133": [
+      "kreditering"
+    ],
+    "otl-1411": [
+      "kreditering"
+    ],
+    "otl-1987": [
+      "kreditering"
+    ],
+    "otl-2002": [
+      "kreditering"
+    ],
+    "otl-2019": [
+      "kreditering"
+    ],
+    "otl-1269": [
+      "kreditering"
+    ],
+    "otl-1779": [
+      "kreditering"
+    ],
+    "otl-1912": [
+      "kreditering"
+    ],
+    "otl-1060": [
+      "kreditering"
+    ],
+    "otl-438": [
+      "kreditering"
+    ],
+    "otl-1914": [
+      "kreditering"
+    ],
+    "otl-632": [
+      "kreditering"
+    ],
+    "otl-493": [
+      "kreditering"
+    ],
+    "otl-495": [
+      "kreditering"
+    ],
+    "otl-528": [
+      "kreditering"
+    ],
+    "otl-539": [
+      "kreditering"
+    ],
+    "otl-223": [
+      "kreditering"
+    ],
+    "otl-125": [
+      "kreditering"
+    ],
+    "otl-130": [
+      "kreditering"
+    ],
+    "otl-142": [
+      "kreditering"
+    ],
+    "otl-39": [
+      "kreditering"
+    ],
+    "otl-37": [
+      "kreditering"
+    ],
+    "otl-1008": [
+      "kreditering"
+    ],
+    "otl-42": [
+      "kreditering"
+    ],
+    "otl-2103": [
+      "kreditering"
+    ],
+    "otl-1890": [
+      "kreditering"
+    ],
+    "otl-2020": [
+      "kreditering"
+    ],
+    "otl-1217": [
+      "kreditering"
+    ],
+    "otl-1437": [
+      "kreditering"
+    ],
+    "otl-1602": [
+      "kreditering"
+    ],
+    "otl-1606": [
+      "kreditering"
+    ],
+    "otl-1664": [
+      "kreditering"
+    ],
+    "otl-1215": [
+      "kreditering"
+    ],
+    "otl-1325": [
+      "kreditering"
+    ],
+    "otl-1148": [
+      "kreditering"
+    ],
+    "otl-2124": [
+      "kreditering"
+    ],
+    "otl-885": [
+      "kreditering"
+    ],
+    "otl-23": [
+      "kreditering"
+    ],
+    "otl-1815": [
+      "kreditering"
+    ],
+    "otl-509": [
+      "kreditering"
+    ],
+    "otl-2030": [
+      "kreditering"
+    ],
+    "otl-1659": [
+      "kreditering"
+    ],
+    "otl-898": [
+      "kreditering"
+    ],
+    "otl-695": [
+      "kreditering"
+    ],
+    "otl-496": [
+      "kreditering"
+    ],
+    "otl-29": [
+      "kreditering"
+    ],
+    "otl-432": [
+      "kreditering"
+    ],
+    "otl-2139": [
+      "kreditering"
+    ],
+    "otl-1608": [
+      "kreditering"
+    ],
+    "otl-694": [
+      "kreditering"
+    ],
+    "otl-2011": [
+      "kreditering"
+    ],
+    "otl-1094": [
+      "kreditering"
+    ],
+    "otl-1221": [
+      "kreditering"
+    ],
+    "otl-18": [
+      "kreditering"
+    ],
+    "otl-31": [
+      "kreditering"
+    ],
+    "otl-1928": [
+      "kreditering"
+    ],
+    "otl-1610": [
+      "kreditering"
+    ],
+    "otl-1551": [
+      "kreditering"
+    ],
+    "otl-1679": [
+      "kreditering"
+    ],
+    "otl-1852": [
+      "kreditering"
+    ],
+    "otl-945": [
+      "kreditering"
+    ],
+    "otl-82": [
+      "kreditering"
+    ],
+    "otl-442": [
+      "kreditering"
+    ],
+    "otl-1312": [
+      "kreditering"
+    ],
+    "otl-686": [
+      "kreditering"
+    ],
+    "otl-1877": [
+      "kreditering"
+    ],
+    "otl-1556": [
+      "kreditering"
+    ],
+    "otl-1601": [
+      "kreditering"
+    ],
+    "otl-954": [
+      "kreditering"
+    ],
+    "otl-721": [
+      "kreditering"
+    ],
+    "otl-781": [
+      "kreditering"
+    ],
+    "otl-65": [
+      "kreditering"
+    ],
+    "otl-2007": [
+      "kreditering"
+    ],
+    "otl-132": [
+      "kreditering"
+    ],
+    "otl-1409": [
+      "kreditering"
+    ],
+    "otl-1881": [
+      "kreditering"
+    ],
+    "otl-1884": [
+      "kreditering"
+    ],
+    "otl-1593": [
+      "kreditering"
+    ],
+    "otl-939": [
+      "kreditering"
+    ],
+    "otl-672": [
+      "kreditering"
+    ],
+    "otl-1049": [
+      "kreditering"
+    ],
+    "otl-2034": [
+      "kreditering"
+    ],
+    "otl-2102": [
+      "kreditering"
+    ],
+    "otl-565": [
+      "kreditering"
+    ],
+    "otl-2121": [
+      "kreditering"
+    ],
+    "otl-902": [
+      "kreditering"
+    ],
+    "otl-1267": [
+      "kreditering"
+    ],
+    "otl-76": [
+      "kreditering"
+    ],
+    "otl-2067": [
+      "kreditering"
+    ],
+    "otl-2078": [
+      "kreditering"
+    ],
+    "otl-2145": [
+      "kreditering"
+    ],
+    "otl-1805": [
+      "kreditering"
+    ],
+    "otl-1835": [
+      "kreditering"
+    ],
+    "otl-1557": [
+      "kreditering"
+    ],
+    "otl-1656": [
+      "kreditering"
+    ],
+    "otl-1689": [
+      "kreditering"
+    ],
+    "otl-1697": [
+      "kreditering"
+    ],
+    "otl-1720": [
+      "kreditering"
+    ],
+    "otl-644": [
+      "kreditering"
+    ],
+    "otl-2131": [
+      "kreditering"
+    ],
+    "otl-771": [
+      "kreditering"
+    ],
+    "otl-289": [
+      "kreditering"
+    ],
+    "otl-637": [
+      "kreditering"
+    ],
+    "otl-83": [
+      "kreditering"
+    ],
+    "otl-316": [
+      "kreditering"
+    ],
+    "otl-420": [
+      "kreditering"
+    ],
+    "otl-593": [
+      "kreditering"
+    ],
+    "otl-621": [
+      "kreditering"
+    ],
+    "otl-161": [
+      "kreditering"
+    ],
+    "otl-203": [
+      "kreditering"
+    ],
+    "otl-231": [
+      "kreditering"
+    ],
+    "otl-287": [
+      "kreditering"
+    ],
+    "otl-288": [
+      "kreditering"
+    ],
+    "otl-290": [
+      "kreditering"
+    ],
+    "otl-677": [
+      "kreditering"
+    ],
+    "otl-560": [
+      "kreditering"
+    ],
+    "otl-618": [
+      "kreditering"
+    ],
+    "otl-35": [
+      "kreditering"
+    ],
+    "otl-1381": [
+      "kreditering"
+    ],
+    "otl-1837": [
+      "kreditering"
+    ],
+    "otl-354": [
+      "kreditering"
+    ],
+    "otl-2118": [
+      "kreditering"
+    ],
+    "otl-1360": [
+      "kreditering"
+    ],
+    "otl-46": [
+      "kreditering"
+    ],
+    "otl-2110": [
+      "kreditering"
+    ],
+    "otl-453": [
+      "kreditering"
+    ],
+    "otl-1167": [
+      "kreditering"
+    ],
+    "otl-1396": [
+      "kreditering"
+    ],
+    "otl-907": [
+      "kreditering"
+    ],
+    "otl-218": [
+      "kreditering"
+    ],
+    "otl-336": [
+      "kreditering"
+    ],
+    "otl-144": [
+      "kreditering"
+    ],
+    "otl-620": [
+      "kreditering"
+    ],
+    "otl-925": [
+      "kreditering"
+    ],
+    "otl-1959": [
+      "kreditering"
+    ],
+    "otl-1479": [
+      "kreditering"
+    ],
+    "otl-1516": [
+      "kreditering"
+    ],
+    "otl-1977": [
+      "kreditering"
+    ],
+    "otl-867": [
+      "kreditering"
+    ],
+    "otl-678": [
+      "kreditering"
+    ],
+    "otl-680": [
+      "kreditering"
+    ],
+    "otl-679": [
+      "kreditering"
+    ],
+    "otl-1980": [
+      "kreditering"
+    ],
+    "otl-1288": [
+      "kreditering"
+    ],
+    "otl-1718": [
+      "kreditering"
+    ],
+    "otl-1808": [
+      "kreditering"
+    ],
+    "otl-1284": [
+      "kreditering"
+    ],
+    "otl-1079": [
+      "kreditering"
+    ],
+    "otl-783": [
+      "kreditering"
+    ],
+    "otl-238": [
+      "kreditering"
+    ],
+    "otl-651": [
+      "kreditering"
+    ],
+    "otl-2057": [
+      "kreditering"
+    ],
+    "otl-1007": [
+      "kreditering"
+    ],
+    "otl-1228": [
+      "kreditering"
+    ],
+    "otl-763": [
+      "kreditering"
+    ],
+    "otl-507": [
+      "kreditering"
+    ],
+    "otl-731": [
+      "kreditering"
+    ],
+    "otl-1093": [
+      "kreditering"
+    ],
+    "otl-1006": [
+      "kreditering"
+    ],
+    "otl-1892": [
+      "kreditering"
+    ],
+    "otl-652": [
+      "kreditering"
+    ],
+    "otl-1459": [
+      "kreditering"
+    ],
+    "otl-1204": [
+      "kreditering"
+    ],
+    "otl-1990": [
+      "kreditering"
+    ],
+    "otl-1555": [
+      "kreditering"
+    ],
+    "otl-963": [
+      "kreditering"
+    ],
+    "otl-964": [
+      "kreditering"
+    ],
+    "otl-905": [
+      "kreditering"
+    ],
+    "otl-903": [
+      "kreditering"
+    ],
+    "otl-454": [
+      "kreditering"
+    ],
+    "otl-450": [
+      "kreditering"
+    ],
+    "otl-1304": [
+      "kreditering"
+    ],
+    "otl-1638": [
+      "kreditering"
+    ],
+    "otl-1570": [
+      "kreditering"
+    ],
+    "otl-1978": [
+      "kreditering"
+    ],
+    "otl-2100": [
+      "kreditering"
+    ],
+    "otl-1803": [
+      "kreditering"
+    ],
+    "otl-1917": [
+      "kreditering"
+    ],
+    "otl-1637": [
+      "kreditering"
+    ],
+    "otl-1755": [
+      "kreditering"
+    ],
+    "otl-1898": [
+      "kreditering"
+    ],
+    "otl-1339": [
+      "kreditering"
+    ],
+    "otl-1503": [
+      "kreditering"
+    ],
+    "otl-1504": [
+      "kreditering"
+    ],
+    "otl-1660": [
+      "kreditering"
+    ],
+    "otl-1247": [
+      "kreditering"
+    ],
+    "otl-1559": [
+      "kreditering"
+    ],
+    "otl-1095": [
+      "kreditering"
+    ],
+    "otl-950": [
+      "kreditering"
+    ],
+    "otl-1051": [
+      "kreditering"
+    ],
+    "otl-1954": [
+      "kreditering"
+    ],
+    "otl-740": [
+      "kreditering"
+    ],
+    "otl-263": [
+      "kreditering"
+    ],
+    "otl-265": [
+      "kreditering"
+    ],
+    "otl-1775": [
+      "kreditering"
+    ],
+    "otl-1722": [
+      "kreditering"
+    ],
+    "otl-1633": [
+      "kreditering"
+    ],
+    "otl-1188": [
+      "kreditering"
+    ],
+    "otl-1249": [
+      "kreditering"
+    ],
+    "otl-1258": [
+      "kreditering"
+    ],
+    "otl-962": [
+      "kreditering"
+    ],
+    "otl-1136": [
+      "kreditering"
+    ],
+    "otl-1142": [
+      "kreditering"
+    ],
+    "otl-1155": [
+      "kreditering"
+    ],
+    "otl-782": [
+      "kreditering"
+    ],
+    "otl-946": [
+      "kreditering"
+    ],
+    "otl-955": [
+      "kreditering"
+    ],
+    "otl-421": [
+      "kreditering"
+    ],
+    "otl-1799": [
+      "kreditering"
+    ],
+    "otl-570": [
+      "kreditering"
+    ],
+    "otl-2163": [
+      "kreditering"
+    ],
+    "otl-2029": [
+      "kreditering"
+    ],
+    "otl-724": [
+      "kreditering"
+    ],
+    "otl-1868": [
+      "kreditering"
+    ],
+    "otl-1822": [
+      "kreditering"
+    ],
+    "otl-1592": [
+      "kreditering"
+    ],
+    "otl-1599": [
+      "kreditering"
+    ],
+    "otl-2120": [
+      "kreditering"
+    ],
+    "otl-914": [
+      "kreditering"
+    ],
+    "otl-1984": [
+      "kreditering"
+    ],
+    "otl-1985": [
+      "kreditering"
+    ],
+    "otl-2074": [
+      "kreditering"
+    ],
+    "otl-1939": [
+      "kreditering"
+    ],
+    "otl-1621": [
+      "kreditering"
+    ],
+    "otl-1630": [
+      "kreditering"
+    ],
+    "otl-1172": [
+      "kreditering"
+    ],
+    "otl-1358": [
+      "kreditering"
+    ],
+    "otl-1897": [
+      "kreditering"
+    ],
+    "otl-1906": [
+      "kreditering"
+    ],
+    "otl-2040": [
+      "kreditering"
+    ],
+    "otl-1210": [
+      "kreditering"
+    ],
+    "otl-283": [
+      "kreditering"
+    ],
+    "otl-1953": [
+      "kreditering"
+    ],
+    "otl-1464": [
+      "kreditering"
+    ],
+    "otl-1569": [
+      "kreditering"
+    ],
+    "otl-1848": [
+      "kreditering"
+    ],
+    "otl-1192": [
+      "kreditering"
+    ],
+    "otl-333": [
+      "kreditering"
+    ],
+    "otl-413": [
+      "kreditering"
+    ],
+    "otl-68": [
+      "kreditering"
+    ],
+    "otl-1433": [
+      "kreditering"
+    ],
+    "otl-1801": [
+      "kreditering"
+    ],
+    "otl-692": [
+      "kreditering"
+    ],
+    "otl-1956": [
+      "kreditering"
+    ],
+    "otl-2003": [
+      "kreditering"
+    ],
+    "otl-1190": [
+      "kreditering"
+    ],
+    "otl-451": [
+      "kreditering"
+    ],
+    "otl-190": [
+      "kreditering"
+    ],
+    "otl-1534": [
+      "kreditering"
+    ],
+    "otl-1874": [
+      "kreditering"
+    ],
+    "otl-1481": [
+      "kreditering"
+    ],
+    "otl-2068": [
+      "kreditering"
+    ],
+    "otl-1612": [
+      "kreditering"
+    ],
+    "otl-1573": [
+      "kreditering"
+    ],
+    "otl-1265": [
+      "kreditering"
+    ],
+    "otl-1811": [
+      "kreditering"
+    ],
+    "otl-1764": [
+      "kreditering"
+    ],
+    "otl-2166": [
+      "kreditering"
+    ],
+    "otl-2104": [
+      "kreditering"
+    ],
+    "otl-1762": [
+      "kreditering"
+    ],
+    "otl-1883": [
+      "kreditering"
+    ],
+    "otl-2105": [
+      "kreditering"
+    ],
+    "otl-1809": [
+      "kreditering"
+    ],
+    "otl-1572": [
+      "kreditering"
+    ],
+    "otl-1059": [
+      "kreditering"
+    ],
+    "otl-1109": [
+      "kreditering"
+    ],
+    "otl-804": [
+      "kreditering"
+    ],
+    "otl-468": [
+      "kreditering"
+    ],
+    "otl-344": [
+      "kreditering"
+    ],
+    "otl-1398": [
+      "kreditering"
+    ],
+    "otl-1347": [
+      "kreditering"
+    ],
+    "otl-1757": [
+      "kreditering"
+    ],
+    "otl-1231": [
+      "kreditering"
+    ],
+    "otl-1274": [
+      "kreditering"
+    ],
+    "otl-1307": [
+      "kreditering"
+    ],
+    "otl-1069": [
+      "kreditering"
+    ],
+    "otl-1126": [
+      "kreditering"
+    ],
+    "otl-983": [
+      "kreditering"
+    ],
+    "otl-984": [
+      "kreditering"
+    ],
+    "otl-1185": [
+      "kreditering"
+    ],
+    "otl-830": [
+      "kreditering"
+    ],
+    "otl-831": [
+      "kreditering"
+    ],
+    "otl-833": [
+      "kreditering"
+    ],
+    "otl-834": [
+      "kreditering"
+    ],
+    "otl-835": [
+      "kreditering"
+    ],
+    "otl-836": [
+      "kreditering"
+    ],
+    "otl-868": [
+      "kreditering"
+    ],
+    "otl-650": [
+      "kreditering"
+    ],
+    "otl-1090": [
+      "kreditering"
+    ],
+    "otl-1170": [
+      "kreditering"
+    ],
+    "otl-374": [
+      "kreditering"
+    ],
+    "otl-1254": [
+      "kreditering"
+    ],
+    "otl-1446": [
+      "kreditering"
+    ],
+    "otl-857": [
+      "kreditering"
+    ],
+    "otl-1067": [
+      "kreditering"
+    ],
+    "otl-821": [
+      "kreditering"
+    ],
+    "otl-879": [
+      "kreditering"
+    ],
+    "otl-968": [
+      "kreditering"
+    ],
+    "otl-1045": [
+      "kreditering"
+    ],
+    "otl-582": [
+      "kreditering"
+    ],
+    "otl-583": [
+      "kreditering"
+    ],
+    "otl-587": [
+      "kreditering"
+    ],
+    "otl-1988": [
+      "kreditering"
+    ],
+    "otl-1750": [
+      "kreditering"
+    ],
+    "otl-1319": [
+      "kreditering"
+    ],
+    "otl-1436": [
+      "kreditering"
+    ],
+    "otl-1447": [
+      "kreditering"
+    ],
+    "otl-1293": [
+      "kreditering"
+    ],
+    "otl-1050": [
+      "kreditering"
+    ],
+    "otl-1904": [
+      "kreditering"
+    ],
+    "otl-1905": [
+      "kreditering"
+    ],
+    "otl-1918": [
+      "kreditering"
+    ],
+    "otl-2004": [
+      "kreditering"
+    ],
+    "otl-1629": [
+      "kreditering"
+    ],
+    "otl-1731": [
+      "kreditering"
+    ],
+    "otl-1753": [
+      "kreditering"
+    ],
+    "otl-1765": [
+      "kreditering"
+    ],
+    "otl-1941": [
+      "kreditering"
+    ],
+    "otl-1539": [
+      "kreditering"
+    ],
+    "otl-1571": [
+      "kreditering"
+    ],
+    "otl-1574": [
+      "kreditering"
+    ],
+    "otl-1665": [
+      "kreditering"
+    ],
+    "otl-2087": [
+      "kreditering"
+    ],
+    "otl-2170": [
+      "kreditering"
+    ],
+    "otl-599": [
+      "kreditering"
+    ],
+    "otl-1143": [
+      "kreditering"
+    ],
+    "otl-1195": [
+      "kreditering"
+    ],
+    "otl-1275": [
+      "kreditering"
+    ],
+    "otl-1297": [
+      "kreditering"
+    ],
+    "otl-1298": [
+      "kreditering"
+    ],
+    "otl-1301": [
+      "kreditering"
+    ],
+    "otl-1323": [
+      "kreditering"
+    ],
+    "otl-1324": [
+      "kreditering"
+    ],
+    "otl-1666": [
+      "kreditering"
+    ],
+    "otl-1667": [
+      "kreditering"
+    ],
+    "otl-1668": [
+      "kreditering"
+    ],
+    "otl-1669": [
+      "kreditering"
+    ],
+    "otl-1670": [
+      "kreditering"
+    ],
+    "otl-1675": [
+      "kreditering"
+    ],
+    "otl-1002": [
+      "kreditering"
+    ],
+    "otl-1003": [
+      "kreditering"
+    ],
+    "otl-1074": [
+      "kreditering"
+    ],
+    "otl-1688": [
+      "kreditering"
+    ],
+    "otl-764": [
+      "kreditering"
+    ],
+    "otl-566": [
+      "kreditering"
+    ],
+    "otl-568": [
+      "kreditering"
+    ],
+    "otl-609": [
+      "kreditering"
+    ],
+    "otl-717": [
+      "kreditering"
+    ],
+    "otl-422": [
+      "kreditering"
+    ],
+    "otl-520": [
+      "kreditering"
+    ],
+    "otl-426": [
+      "kreditering"
+    ],
+    "otl-466": [
+      "kreditering"
+    ],
+    "otl-492": [
+      "kreditering"
+    ],
+    "otl-254": [
+      "kreditering"
+    ],
+    "otl-255": [
+      "kreditering"
+    ],
+    "otl-1100": [
+      "kreditering"
+    ],
+    "otl-2111": [
+      "kreditering"
+    ],
+    "otl-2113": [
+      "kreditering"
+    ],
+    "otl-1798": [
+      "kreditering"
+    ],
+    "otl-1692": [
+      "kreditering"
+    ],
+    "otl-829": [
+      "kreditering"
+    ],
+    "otl-1597": [
+      "kreditering"
+    ],
+    "otl-794": [
+      "kreditering"
+    ],
+    "otl-1483": [
+      "kreditering"
+    ],
+    "otl-2077": [
+      "kreditering"
+    ],
+    "otl-1388": [
+      "kreditering"
+    ],
+    "otl-1451": [
+      "kreditering"
+    ],
+    "otl-1112": [
+      "kreditering"
+    ],
+    "otl-1125": [
+      "kreditering"
+    ],
+    "otl-991": [
+      "kreditering"
+    ],
+    "otl-712": [
+      "kreditering"
+    ],
+    "otl-796": [
+      "kreditering"
+    ],
+    "otl-541": [
+      "kreditering"
+    ],
+    "otl-410": [
+      "kreditering"
+    ],
+    "otl-409": [
+      "kreditering"
+    ],
+    "otl-363": [
+      "kreditering"
+    ],
+    "otl-1686": [
+      "kreditering"
+    ],
+    "otl-2060": [
+      "kreditering"
+    ],
+    "otl-2136": [
+      "kreditering"
+    ],
+    "otl-1721": [
+      "kreditering"
+    ],
+    "otl-1580": [
+      "kreditering"
+    ],
+    "otl-1976": [
+      "kreditering"
+    ],
+    "otl-1225": [
+      "kreditering"
+    ],
+    "otl-819": [
+      "kreditering"
+    ],
+    "otl-762": [
+      "kreditering"
+    ],
+    "otl-625": [
+      "kreditering"
+    ],
+    "otl-639": [
+      "kreditering"
+    ],
+    "otl-929": [
+      "kreditering"
+    ],
+    "otl-1277": [
+      "kreditering"
+    ],
+    "otl-1782": [
+      "kreditering"
+    ],
+    "otl-1851": [
+      "kreditering"
+    ],
+    "otl-1983": [
+      "kreditering"
+    ],
+    "otl-1246": [
+      "kreditering"
+    ],
+    "otl-1116": [
+      "kreditering"
+    ],
+    "otl-932": [
+      "kreditering"
+    ],
+    "otl-661": [
+      "kreditering"
+    ],
+    "otl-776": [
+      "kreditering"
+    ],
+    "otl-791": [
+      "kreditering"
+    ],
+    "otl-797": [
+      "kreditering"
+    ],
+    "otl-405": [
+      "kreditering"
+    ],
+    "otl-397": [
+      "kreditering"
+    ],
+    "otl-1076": [
+      "kreditering"
+    ],
+    "otl-1500": [
+      "kreditering"
+    ],
+    "otl-1971": [
+      "kreditering"
+    ],
+    "otl-1979": [
+      "kreditering"
+    ],
+    "otl-2042": [
+      "kreditering"
+    ],
+    "otl-2058": [
+      "kreditering"
+    ],
+    "otl-1871": [
+      "kreditering"
+    ],
+    "otl-1948": [
+      "kreditering"
+    ],
+    "otl-1554": [
+      "kreditering"
+    ],
+    "otl-1674": [
+      "kreditering"
+    ],
+    "otl-960": [
+      "kreditering"
+    ],
+    "otl-1120": [
+      "kreditering"
+    ],
+    "otl-1596": [
+      "kreditering"
+    ],
+    "otl-892": [
+      "kreditering"
+    ],
+    "otl-1708": [
+      "kreditering"
+    ],
+    "otl-647": [
+      "kreditering"
+    ],
+    "otl-1707": [
+      "kreditering"
+    ],
+    "otl-1252": [
+      "kreditering"
+    ],
+    "otl-1982": [
+      "kreditering"
+    ],
+    "otl-2109": [
+      "kreditering"
+    ],
+    "otl-2012": [
+      "kreditering"
+    ],
+    "otl-1611": [
+      "kreditering"
+    ],
+    "otl-1724": [
+      "kreditering"
+    ],
+    "otl-1726": [
+      "kreditering"
+    ],
+    "otl-1082": [
+      "kreditering"
+    ],
+    "otl-612": [
+      "kreditering"
+    ],
+    "otl-973": [
+      "kreditering"
+    ],
+    "otl-1064": [
+      "kreditering"
+    ],
+    "otl-1728": [
+      "kreditering"
+    ],
+    "otl-1497": [
+      "kreditering"
+    ],
+    "otl-1542": [
+      "kreditering"
+    ],
+    "otl-535": [
+      "kreditering"
+    ],
+    "otl-534": [
+      "kreditering"
+    ],
+    "otl-2088": [
+      "kreditering"
+    ],
+    "otl-1544": [
+      "kreditering"
+    ],
+    "otl-1650": [
+      "kreditering"
+    ],
+    "otl-1654": [
+      "kreditering"
+    ],
+    "otl-986": [
+      "kreditering"
+    ],
+    "otl-1047": [
+      "kreditering"
+    ],
+    "otl-990": [
+      "kreditering"
+    ],
+    "otl-1250": [
+      "kreditering"
+    ],
+    "otl-2125": [
+      "kreditering"
+    ],
+    "otl-2127": [
+      "kreditering"
+    ],
+    "otl-1963": [
+      "kreditering"
+    ],
+    "otl-2160": [
+      "kreditering"
+    ],
+    "otl-775": [
+      "kreditering"
+    ],
+    "otl-802": [
+      "kreditering"
+    ],
+    "otl-549": [
+      "kreditering"
+    ],
+    "otl-959": [
+      "kreditering"
+    ],
+    "otl-1153": [
+      "kreditering"
+    ],
+    "otl-1078": [
+      "kreditering"
+    ],
+    "otl-552": [
+      "kreditering"
+    ],
+    "otl-559": [
+      "kreditering"
+    ],
+    "otl-746": [
+      "kreditering"
+    ],
+    "otl-944": [
+      "kreditering"
+    ],
+    "otl-339": [
+      "kreditering"
+    ],
+    "otl-447": [
+      "kreditering"
+    ],
+    "otl-1529": [
+      "kreditering"
+    ],
+    "otl-1785": [
+      "kreditering"
+    ],
+    "otl-1814": [
+      "kreditering"
+    ],
+    "otl-1588": [
+      "kreditering"
+    ],
+    "otl-1625": [
+      "kreditering"
+    ],
+    "otl-2018": [
+      "kreditering"
+    ],
+    "otl-2062": [
+      "kreditering"
+    ],
+    "otl-2135": [
+      "kreditering"
+    ],
+    "otl-1206": [
+      "kreditering"
+    ],
+    "otl-1932": [
+      "kreditering"
+    ],
+    "otl-2026": [
+      "kreditering"
+    ],
+    "otl-1137": [
+      "kreditering"
+    ],
+    "otl-1440": [
+      "kreditering"
+    ],
+    "otl-1714": [
+      "kreditering"
+    ],
+    "otl-1735": [
+      "kreditering"
+    ],
+    "otl-1163": [
+      "kreditering"
+    ],
+    "otl-969": [
+      "kreditering"
+    ],
+    "otl-980": [
+      "kreditering"
+    ],
+    "otl-1000": [
+      "kreditering"
+    ],
+    "otl-1124": [
+      "kreditering"
+    ],
+    "otl-1942": [
+      "kreditering"
+    ],
+    "otl-874": [
+      "kreditering"
+    ],
+    "otl-899": [
+      "kreditering"
+    ],
+    "otl-904": [
+      "kreditering"
+    ],
+    "otl-926": [
+      "kreditering"
+    ],
+    "otl-732": [
+      "kreditering"
+    ],
+    "otl-878": [
+      "kreditering"
+    ],
+    "otl-860": [
+      "kreditering"
+    ],
+    "otl-78": [
+      "kreditering"
+    ],
+    "otl-2161": [
+      "kreditering"
+    ],
+    "otl-1800": [
+      "kreditering"
+    ],
+    "otl-982": [
+      "kreditering"
+    ],
+    "otl-703": [
+      "kreditering"
+    ],
+    "otl-953": [
+      "kreditering"
+    ],
+    "otl-1025": [
+      "kreditering"
+    ],
+    "otl-1716": [
+      "kreditering"
+    ],
+    "otl-1314": [
+      "kreditering"
+    ],
+    "otl-1532": [
+      "kreditering"
+    ],
+    "otl-1169": [
+      "kreditering"
+    ],
+    "otl-838": [
+      "kreditering"
+    ],
+    "otl-2059": [
+      "kreditering"
+    ],
+    "otl-2162": [
+      "kreditering"
+    ],
+    "otl-1057": [
+      "kreditering"
+    ],
+    "otl-191": [
+      "kreditering"
+    ],
+    "otl-739": [
+      "kreditering"
+    ],
+    "otl-1894": [
+      "kreditering"
+    ],
+    "otl-192": [
+      "kreditering"
+    ],
+    "otl-458": [
+      "kreditering"
+    ],
+    "otl-193": [
+      "kreditering"
+    ],
+    "otl-19": [
+      "kreditering"
+    ],
+    "otl-1348": [
+      "kreditering"
+    ],
+    "otl-2149": [
+      "kreditering"
+    ],
+    "otl-2021": [
+      "kreditering"
+    ],
+    "otl-1646": [
+      "kreditering"
+    ],
+    "otl-1653": [
+      "kreditering"
+    ],
+    "otl-1696": [
+      "kreditering"
+    ],
+    "otl-1505": [
+      "kreditering"
+    ],
+    "otl-1520": [
+      "kreditering"
+    ],
+    "otl-1518": [
+      "kreditering"
+    ],
+    "otl-1519": [
+      "kreditering"
+    ],
+    "otl-1512": [
+      "kreditering"
+    ],
+    "otl-1657": [
+      "kreditering"
+    ],
+    "otl-2017": [
+      "kreditering"
+    ],
+    "otl-2107": [
+      "kreditering"
+    ],
+    "otl-906": [
+      "kreditering"
+    ],
+    "otl-1734": [
+      "kreditering"
+    ],
+    "otl-1492": [
+      "kreditering"
+    ],
+    "otl-1149": [
+      "kreditering"
+    ],
+    "otl-1198": [
+      "kreditering"
+    ],
+    "otl-1604": [
+      "kreditering"
+    ],
+    "otl-813": [
+      "kreditering"
+    ],
+    "otl-75": [
+      "kreditering"
+    ],
+    "otl-393": [
+      "kreditering"
+    ],
+    "otl-556": [
+      "kreditering"
+    ],
+    "phet-acid-base-solutions": [
+      "kreditering"
+    ],
+    "phet-balancing-chemical-equations": [
+      "kreditering"
+    ],
+    "phet-beers-law-lab": [
+      "kreditering"
+    ],
+    "phet-build-a-molecule": [
+      "kreditering"
+    ],
+    "phet-concentration": [
+      "kreditering"
+    ],
+    "phet-diffusion": [
+      "kreditering"
+    ],
+    "phet-gas-properties": [
+      "kreditering"
+    ],
+    "phet-isotopes-and-atomic-mass": [
+      "kreditering"
+    ],
+    "phet-molarity": [
+      "kreditering"
+    ],
+    "phet-molecule-polarity": [
+      "kreditering"
+    ],
+    "phet-molecule-shapes": [
+      "kreditering"
+    ],
+    "phet-molecules-and-light": [
+      "kreditering"
+    ],
+    "phet-ph-scale": [
+      "kreditering"
+    ],
+    "phet-reactants-products-and-leftovers": [
+      "kreditering"
+    ],
+    "phet-states-of-matter": [
+      "kreditering"
+    ],
+    "phet-area-builder": [
+      "kreditering"
+    ],
+    "phet-area-model-algebra": [
+      "kreditering"
+    ],
+    "phet-area-model-decimals": [
+      "kreditering"
+    ],
+    "phet-area-model-multiplication": [
+      "kreditering"
+    ],
+    "phet-arithmetic": [
+      "kreditering"
+    ],
+    "phet-build-a-fraction": [
+      "kreditering"
+    ],
+    "phet-calculus-grapher": [
+      "kreditering"
+    ],
+    "phet-equality-explorer": [
+      "kreditering"
+    ],
+    "phet-equality-explorer-two-variables": [
+      "kreditering"
+    ],
+    "phet-expression-exchange": [
+      "kreditering"
+    ],
+    "phet-fraction-matcher": [
+      "kreditering"
+    ],
+    "phet-fractions-equality": [
+      "kreditering"
+    ],
+    "phet-fractions-mixed-numbers": [
+      "kreditering"
+    ],
+    "phet-function-builder": [
+      "kreditering"
+    ],
+    "phet-graphing-lines": [
+      "kreditering"
+    ],
+    "phet-graphing-quadratics": [
+      "kreditering"
+    ],
+    "phet-make-a-ten": [
+      "kreditering"
+    ],
+    "phet-number-compare": [
+      "kreditering"
+    ],
+    "phet-number-line-distance": [
+      "kreditering"
+    ],
+    "phet-number-line-integers": [
+      "kreditering"
+    ],
+    "phet-number-line-operations": [
+      "kreditering"
+    ],
+    "phet-number-pairs": [
+      "kreditering"
+    ],
+    "phet-number-play": [
+      "kreditering"
+    ],
+    "phet-proportion-playground": [
+      "kreditering"
+    ],
+    "phet-quadrilateral": [
+      "kreditering"
+    ],
+    "phet-ratio-and-proportion": [
+      "kreditering"
+    ],
+    "phet-trig-tour": [
+      "kreditering"
+    ],
+    "phet-unit-rates": [
+      "kreditering"
+    ],
+    "phet-vector-addition": [
+      "kreditering"
+    ],
+    "phet-vector-addition-equations": [
+      "kreditering"
+    ],
+    "phet-center-and-variability": [
+      "kreditering"
+    ],
+    "phet-curve-fitting": [
+      "kreditering"
+    ],
+    "phet-least-squares-regression": [
+      "kreditering"
+    ],
+    "phet-mean-share-and-balance": [
+      "kreditering"
+    ],
+    "phet-plinko-probability": [
+      "kreditering"
+    ],
+    "phet-projectile-data-lab": [
+      "kreditering"
+    ],
+    "phet-projectile-sampling-distributions": [
+      "kreditering"
+    ],
+    "phet-atomic-interactions": [
+      "kreditering"
+    ],
+    "phet-balancing-act": [
+      "kreditering"
+    ],
+    "phet-balloons-and-static-electricity": [
+      "kreditering"
+    ],
+    "phet-bending-light": [
+      "kreditering"
+    ],
+    "phet-blackbody-spectrum": [
+      "kreditering"
+    ],
+    "phet-buoyancy": [
+      "kreditering"
+    ],
+    "phet-capacitor-lab-basics": [
+      "kreditering"
+    ],
+    "phet-charges-and-fields": [
+      "kreditering"
+    ],
+    "phet-circuit-construction-kit-ac": [
+      "kreditering"
+    ],
+    "phet-circuit-construction-kit-dc": [
+      "kreditering"
+    ],
+    "phet-collision-lab": [
+      "kreditering"
+    ],
+    "phet-color-vision": [
+      "kreditering"
+    ],
+    "phet-coulombs-law": [
+      "kreditering"
+    ],
+    "phet-density": [
+      "kreditering"
+    ],
+    "phet-energy-forms-and-changes": [
+      "kreditering"
+    ],
+    "phet-energy-skate-park": [
+      "kreditering"
+    ],
+    "phet-faradays-electromagnetic-lab": [
+      "kreditering"
+    ],
+    "phet-faradays-law": [
+      "kreditering"
+    ],
+    "phet-forces-and-motion-basics": [
+      "kreditering"
+    ],
+    "phet-fourier-making-waves": [
+      "kreditering"
+    ],
+    "phet-friction": [
+      "kreditering"
+    ],
+    "phet-generator": [
+      "kreditering"
+    ],
+    "phet-geometric-optics": [
+      "kreditering"
+    ],
+    "phet-gravity-and-orbits": [
+      "kreditering"
+    ],
+    "phet-gravity-force-lab": [
+      "kreditering"
+    ],
+    "phet-greenhouse-effect": [
+      "kreditering"
+    ],
+    "phet-hookes-law": [
+      "kreditering"
+    ],
+    "phet-john-travoltage": [
+      "kreditering"
+    ],
+    "phet-keplers-laws": [
+      "kreditering"
+    ],
+    "phet-magnet-and-compass": [
+      "kreditering"
+    ],
+    "phet-magnets-and-electromagnets": [
+      "kreditering"
+    ],
+    "phet-masses-and-springs": [
+      "kreditering"
+    ],
+    "phet-my-solar-system": [
+      "kreditering"
+    ],
+    "phet-ohms-law": [
+      "kreditering"
+    ],
+    "phet-pendulum-lab": [
+      "kreditering"
+    ],
+    "phet-projectile-motion": [
+      "kreditering"
+    ],
+    "phet-resistance-in-a-wire": [
+      "kreditering"
+    ],
+    "phet-under-pressure": [
+      "kreditering"
+    ],
+    "phet-wave-interference": [
+      "kreditering"
+    ],
+    "phet-wave-on-a-string": [
+      "kreditering"
+    ],
+    "phet-waves-intro": [
+      "kreditering"
+    ],
+    "phet-alpha-decay": [
+      "kreditering"
+    ],
+    "phet-band-structure": [
+      "kreditering"
+    ],
+    "phet-beta-decay": [
+      "kreditering"
+    ],
+    "phet-bound-state-superposition": [
+      "kreditering"
+    ],
+    "phet-build-a-nucleus": [
+      "kreditering"
+    ],
+    "phet-build-an-atom": [
+      "kreditering"
+    ],
+    "phet-double-wells-and-covalent-bonds": [
+      "kreditering"
+    ],
+    "phet-models-of-the-hydrogen-atom": [
+      "kreditering"
+    ],
+    "phet-particle-in-a-box": [
+      "kreditering"
+    ],
+    "phet-photoelectric-effect": [
+      "kreditering"
+    ],
+    "phet-quantum-bound-states": [
+      "kreditering"
+    ],
+    "phet-quantum-coin-toss": [
+      "kreditering"
+    ],
+    "phet-quantum-measurement": [
+      "kreditering"
+    ],
+    "phet-quantum-wave-interference": [
+      "kreditering"
+    ],
+    "phet-rutherford-scattering": [
+      "kreditering"
+    ],
+    "phet-gene-expression-essentials": [
+      "kreditering"
+    ],
+    "phet-membrane-transport": [
+      "kreditering"
+    ],
+    "phet-natural-selection": [
+      "kreditering"
+    ],
+    "phet-neuron": [
+      "kreditering"
+    ],
+    "borger-boerne-ungeydelse": [
+      "offentligt"
+    ],
+    "borger-indskrivning-til-skolestart": [
+      "offentligt"
+    ],
+    "borger-flytning-i-danmark": [
+      "offentligt"
+    ],
+    "borger-hjaelpemidler-og-forbrugsgoder": [
+      "offentligt"
+    ],
+    "borger-aflastning-ved-pasning-af-syge-paaroerende": [
+      "offentligt"
+    ],
+    "borger-book-aktiviteter-i-naturen": [
+      "offentligt"
+    ],
+    "borger-udenlandske-statsborgere": [
+      "offentligt"
+    ],
+    "borger-lav-et-staerkt-kodeord": [
+      "offentligt"
+    ],
+    "borger-affaldsordninger": [
+      "offentligt"
+    ],
+    "borger-boerne-ungeydelse-nedsaettelse": [
+      "offentligt"
+    ],
+    "borger-udrejse-fra-danmark-i-mere-end-6-maaneder": [
+      "offentligt"
+    ],
+    "borger-loenmodtager-og-ferie": [
+      "offentligt"
+    ],
+    "borger-transport-for-personer-med-handicap": [
+      "offentligt"
+    ],
+    "borger-forebyggende-indsatser-maalrettet-aeldre": [
+      "offentligt"
+    ],
+    "borger-til-dig-med-su-laan": [
+      "offentligt"
+    ],
+    "borger-fisketegn": [
+      "offentligt"
+    ],
+    "borger-tidligere-danske-statsborgere": [
+      "offentligt"
+    ],
+    "borger-foer-du-gaar-paa-folkepension": [
+      "offentligt"
+    ],
+    "borger-opdat-r-dine-programmer": [
+      "offentligt"
+    ],
+    "borger-afgifter-paa-biler": [
+      "offentligt"
+    ],
+    "borger-byggeaffald": [
+      "offentligt"
+    ],
+    "borger-rammer-for-folkeskolen": [
+      "offentligt"
+    ],
+    "borger-flyt-til-danmark": [
+      "offentligt"
+    ],
+    "borger-ferie-du-ikke-har-holdt": [
+      "offentligt"
+    ],
+    "borger-stoette-til-handicapbil": [
+      "offentligt"
+    ],
+    "borger-faa-plejevederlag-naar-du-passer-en-doeende": [
+      "offentligt"
+    ],
+    "borger-naar-du-har-faaet-for-meget-su": [
+      "offentligt"
+    ],
+    "borger-jagttegn": [
+      "offentligt"
+    ],
+    "borger-nordiske-statsborgere": [
+      "offentligt"
+    ],
+    "borger-betingelser-for-folke-og-foertidspension": [
+      "offentligt"
+    ],
+    "borger-undgaa-virus-paa-din-computer-telefon-og-tablet": [
+      "offentligt"
+    ],
+    "borger-bilforsikringer": [
+      "offentligt"
+    ],
+    "borger-farligt-affald": [
+      "offentligt"
+    ],
+    "borger-familieydelser-udlaending-flygtning": [
+      "offentligt"
+    ],
+    "borger-hvis-du-er-utilfreds-eller-vil-klage-feriepenge": [
+      "offentligt"
+    ],
+    "borger-hoereapparat": [
+      "offentligt"
+    ],
+    "borger-helhedspleje": [
+      "offentligt"
+    ],
+    "borger-gaeldssanering": [
+      "offentligt"
+    ],
+    "borger-vaabentilladelse": [
+      "offentligt"
+    ],
+    "borger-danske-statsborgere": [
+      "offentligt"
+    ],
+    "borger-folkepension-beregn": [
+      "offentligt"
+    ],
+    "borger-tag-sikkerhedskopier": [
+      "offentligt"
+    ],
+    "borger-bilsyn": [
+      "offentligt"
+    ],
+    "borger-groen-affaldssortering": [
+      "offentligt"
+    ],
+    "borger-familieydelser-udstationering": [
+      "offentligt"
+    ],
+    "borger-ledsageordning": [
+      "offentligt"
+    ],
+    "borger-naar-du-har-gaeld": [
+      "offentligt"
+    ],
+    "borger-almennyttigt-lotteri": [
+      "offentligt"
+    ],
+    "borger-folkepension-grundbeloeb-pensionstillaeg": [
+      "offentligt"
+    ],
+    "borger-brug-traadloese-netvaerk-sikkert": [
+      "offentligt"
+    ],
+    "borger-faerdselsloven-og-fartgraenser": [
+      "offentligt"
+    ],
+    "borger-papir-glas-og-daaser": [
+      "offentligt"
+    ],
+    "borger-familieydelser-faq": [
+      "offentligt"
+    ],
+    "borger-test-og-meddelelsesbog": [
+      "offentligt"
+    ],
+    "borger-international-sygesikring-sygesikringsland-oplysninger": [
+      "offentligt"
+    ],
+    "borger-forhindret-i-at-holde-ferie": [
+      "offentligt"
+    ],
+    "borger-livstestamente": [
+      "offentligt"
+    ],
+    "borger-arkiver-i-danmark": [
+      "offentligt"
+    ],
+    "borger-det-centrale-personregister-cpr": [
+      "offentligt"
+    ],
+    "borger-folkepension-klager": [
+      "offentligt"
+    ],
+    "borger-pas-paa-mitid": [
+      "offentligt"
+    ],
+    "borger-koeb-og-salg-af-biler": [
+      "offentligt"
+    ],
+    "borger-privat-afbraending": [
+      "offentligt"
+    ],
+    "borger-familieydelser-klage": [
+      "offentligt"
+    ],
+    "borger-syvtrinsskalaen": [
+      "offentligt"
+    ],
+    "borger-har-du-ikke-mitid": [
+      "offentligt"
+    ],
+    "borger-madlevering-og-madordning": [
+      "offentligt"
+    ],
+    "borger-medlemskab-af-folkekirken": [
+      "offentligt"
+    ],
+    "borger-pensionistbevis-og-legitimationskort-af-plastik": [
+      "offentligt"
+    ],
+    "borger-naar-du-er-paa-folkepension": [
+      "offentligt"
+    ],
+    "borger-cyberhotline-for-digital-sikkerhed": [
+      "offentligt"
+    ],
+    "borger-nummerplader": [
+      "offentligt"
+    ],
+    "borger-fravaer-fra-skolen": [
+      "offentligt"
+    ],
+    "borger-navne-og-adressebeskyttelse": [
+      "offentligt"
+    ],
+    "borger-hvem-har-ellers-ret-til-feriepenge": [
+      "offentligt"
+    ],
+    "borger-plejetestamente": [
+      "offentligt"
+    ],
+    "borger-tilladelse-til-indsamling": [
+      "offentligt"
+    ],
+    "borger-registerindsigt": [
+      "offentligt"
+    ],
+    "borger-parkering": [
+      "offentligt"
+    ],
+    "borger-elforbrug-og-elpriser": [
+      "offentligt"
+    ],
+    "borger-boernebidrag": [
+      "offentligt"
+    ],
+    "borger-skolebestyrelsen": [
+      "offentligt"
+    ],
+    "borger-uenig-med-arbejdsgiver": [
+      "offentligt"
+    ],
+    "borger-hjaelp-til-daekning-af-kompensationsberettigende-udgifter-for-voksne": [
+      "offentligt"
+    ],
+    "borger-traening-og-socialpaedagogisk-bistand": [
+      "offentligt"
+    ],
+    "borger-soeg-su": [
+      "offentligt"
+    ],
+    "borger-lejlighedstilladelse-til-udskaenkning-af-alkohol-ved-et-offentligt-arrangement": [
+      "offentligt"
+    ],
+    "borger-registrering-af-forbrugeroplysninger": [
+      "offentligt"
+    ],
+    "borger-oplys-indkomster-fra-arbejde-med-fordrevne-fra-ukraine": [
+      "offentligt"
+    ],
+    "borger-spot-en-fupbutik": [
+      "offentligt"
+    ],
+    "borger-parkeringslicens": [
+      "offentligt"
+    ],
+    "borger-indefrysning-af-energiudgifter": [
+      "offentligt"
+    ],
+    "borger-bidrag-ved-foedsel-og-navngivning": [
+      "offentligt"
+    ],
+    "borger-skole-hjem-samarbejde": [
+      "offentligt"
+    ],
+    "borger-boligstoette-giv-besked-om-aendringer": [
+      "offentligt"
+    ],
+    "borger-jobskifte-og-ferie": [
+      "offentligt"
+    ],
+    "borger-omsorgsorlov": [
+      "offentligt"
+    ],
+    "borger-su-til-foraeldre": [
+      "offentligt"
+    ],
+    "borger-folkebiblioteker": [
+      "offentligt"
+    ],
+    "borger-registrering-af-saerlige-oplysninger": [
+      "offentligt"
+    ],
+    "borger-oplys-indkomster-fra-corona-relateret-arbejde": [
+      "offentligt"
+    ],
+    "borger-vaelg-en-sikker-betalingsform": [
+      "offentligt"
+    ],
+    "borger-paakoersel-af-dyr": [
+      "offentligt"
+    ],
+    "borger-maerkning-af-boliger-og-hvidevarer": [
+      "offentligt"
+    ],
+    "borger-konfirmations-og-beklaedningsbidrag": [
+      "offentligt"
+    ],
+    "borger-skolekoersel": [
+      "offentligt"
+    ],
+    "borger-boligstoette-forstaa-dit-brev": [
+      "offentligt"
+    ],
+    "borger-sygdom-og-ferie": [
+      "offentligt"
+    ],
+    "borger-befordringstilskud-til-arbejdsmarkedsuddannelser": [
+      "offentligt"
+    ],
+    "borger-foreninger": [
+      "offentligt"
+    ],
+    "borger-regler-for-registrering": [
+      "offentligt"
+    ],
+    "borger-pension-oplys-aendringer": [
+      "offentligt"
+    ],
+    "borger-vaer-varsom-ved-online-handel-med-private": [
+      "offentligt"
+    ],
+    "borger-registrering-afmelding-ejerskifte": [
+      "offentligt"
+    ],
+    "borger-miljoevenlig-opvarmning": [
+      "offentligt"
+    ],
+    "borger-uddannelsesbidrag": [
+      "offentligt"
+    ],
+    "borger-juniormesterlaere-i-folkeskolen": [
+      "offentligt"
+    ],
+    "borger-stop-din-boligstoette": [
+      "offentligt"
+    ],
+    "borger-offentlige-ydelser-og-ferie": [
+      "offentligt"
+    ],
+    "borger-stoette-til-at-passe-naertstaaende-med-handicap-eller-alvorlig-sygdom": [
+      "offentligt"
+    ],
+    "borger-bolig-til-aeldre": [
+      "offentligt"
+    ],
+    "borger-stoette-til-foreninger": [
+      "offentligt"
+    ],
+    "borger-aarsbrev-til-pensionister": [
+      "offentligt"
+    ],
+    "borger-sikkerhed-i-bilen": [
+      "offentligt"
+    ],
+    "borger-olietanke": [
+      "offentligt"
+    ],
+    "borger-aegtefaellebidrag": [
+      "offentligt"
+    ],
+    "borger-privatskoler-og-friskoler": [
+      "offentligt"
+    ],
+    "borger-barsel-adoption-og-ferie": [
+      "offentligt"
+    ],
+    "borger-borgerstyret-personlig-assistance": [
+      "offentligt"
+    ],
+    "borger-post-til-doeren": [
+      "offentligt"
+    ],
+    "borger-lokaler-og-baner-for-foreninger-og-borgere": [
+      "offentligt"
+    ],
+    "borger-folkepension-aendringer-omregning": [
+      "offentligt"
+    ],
+    "borger-hvad-er-identitetstyveri": [
+      "offentligt"
+    ],
+    "borger-skrotpraemie-for-bil": [
+      "offentligt"
+    ],
+    "borger-vedvarende-energi": [
+      "offentligt"
+    ],
+    "borger-familieydelser-eu-eoes": [
+      "offentligt"
+    ],
+    "borger-skolefritidsordning-og-fritidshjem": [
+      "offentligt"
+    ],
+    "borger-boligstoette-saerligt-for-dig-der-er-pensionist": [
+      "offentligt"
+    ],
+    "borger-fritidsjob-og-ferie": [
+      "offentligt"
+    ],
+    "borger-engangsbeloeb-ved-su-handicaptillaeg-og-su-enlig-forsoerger-tillaeg-2023": [
+      "offentligt"
+    ],
+    "borger-fyrvaerkeri": [
+      "offentligt"
+    ],
+    "borger-navneregler": [
+      "offentligt"
+    ],
+    "borger-folkepension-aktiv-passiv": [
+      "offentligt"
+    ],
+    "borger-offer-for-identitetstyveri": [
+      "offentligt"
+    ],
+    "borger-sommertid": [
+      "offentligt"
+    ],
+    "borger-efterskoler": [
+      "offentligt"
+    ],
+    "borger-boligstoette-saerligt-for-dig-der-er-studerende": [
+      "offentligt"
+    ],
+    "borger-pension-efterloen-og-ferie": [
+      "offentligt"
+    ],
+    "borger-tolkning-for-personer-med-hoerehandicap": [
+      "offentligt"
+    ],
+    "borger-engangsbeloeb-ved-su-handicaptillaeg-og-su-enlig-forsoerger-tillaeg-2022": [
+      "offentligt"
+    ],
+    "borger-spilafhaengighed": [
+      "offentligt"
+    ],
+    "borger-foedselsregistrering": [
+      "offentligt"
+    ],
+    "borger-folkepension-doedsfald-efterlevelsespension": [
+      "offentligt"
+    ],
+    "borger-spot-falske-e-mails-beskeder-og-opkald": [
+      "offentligt"
+    ],
+    "borger-dagpleje-vuggestue-boernehave-og-privat-pasning": [
+      "offentligt"
+    ],
+    "borger-specialundervisning": [
+      "offentligt"
+    ],
+    "borger-boligstoette-saerligt-for-dig-der-modtager-kontanthjaelp": [
+      "offentligt"
+    ],
+    "borger-webtilgaengelighed": [
+      "offentligt"
+    ],
+    "borger-foedevarecheck": [
+      "offentligt"
+    ],
+    "borger-koerekort-til-bil": [
+      "offentligt"
+    ],
+    "borger-forurenet-jord": [
+      "offentligt"
+    ],
+    "borger-regler-for-dagtilbud": [
+      "offentligt"
+    ],
+    "borger-boligstoette-saerligt-for-dig-der-bor-i-anvist-bolig": [
+      "offentligt"
+    ],
+    "borger-tilbud-naar-du-faar-dagpenge": [
+      "offentligt"
+    ],
+    "borger-raad-og-tilsyn-paa-aeldreomraadet": [
+      "offentligt"
+    ],
+    "borger-dokumentation-for-din-uddannelse-og-eksamen": [
+      "offentligt"
+    ],
+    "borger-pension-faq": [
+      "offentligt"
+    ],
+    "borger-koerekort-til-bil-som-17-aarig": [
+      "offentligt"
+    ],
+    "borger-tilskud-laan-garanti-personoplysninger": [
+      "offentligt"
+    ],
+    "borger-feriedagpenge": [
+      "offentligt"
+    ],
+    "borger-fortrinsadgang-til-job-hvis-du-har-handicap": [
+      "offentligt"
+    ],
+    "borger-laer-mere-om-it-og-digitalisering": [
+      "offentligt"
+    ],
+    "borger-engangsbeloeb-til-modtagere-af-overfoerselsindkomst-der-har-forladt-arbejdsmarkedet": [
+      "offentligt"
+    ],
+    "borger-boerne-og-anbringelsessager-i-arkiverne": [
+      "offentligt"
+    ],
+    "borger-folkepension-forskudsopgoerelse": [
+      "offentligt"
+    ],
+    "borger-privatliv-paa-sociale-medier": [
+      "offentligt"
+    ],
+    "borger-koerekort-til-knallert": [
+      "offentligt"
+    ],
+    "borger-industri-og-forurening": [
+      "offentligt"
+    ],
+    "borger-eud-erhvervsuddannelser": [
+      "offentligt"
+    ],
+    "borger-find-et-job": [
+      "offentligt"
+    ],
+    "borger-hjaelpemidler-til-job-hvis-du-har-handicap": [
+      "offentligt"
+    ],
+    "borger-kontrol-sociale-ydelser-anmeld": [
+      "offentligt"
+    ],
+    "borger-find-dit-foedselstidspunkt": [
+      "offentligt"
+    ],
+    "borger-folkepension-opgoerelse-pension": [
+      "offentligt"
+    ],
+    "borger-misbrug-af-billeder": [
+      "offentligt"
+    ],
+    "borger-koerekort-til-traktor": [
+      "offentligt"
+    ],
+    "borger-landbrug-og-forurening": [
+      "offentligt"
+    ],
+    "borger-fritids-og-ungdomsklubber": [
+      "offentligt"
+    ],
+    "borger-gymnasiet": [
+      "offentligt"
+    ],
+    "borger-koeb-af-ejerbolig": [
+      "offentligt"
+    ],
+    "borger-meld-dig-ledig": [
+      "offentligt"
+    ],
+    "borger-loentilskud-til-nyuddannede-med-handicap-isbryderordningen": [
+      "offentligt"
+    ],
+    "borger-kontrol-sociale-ydelser-blevet-anmeldt": [
+      "offentligt"
+    ],
+    "borger-din-adoptionssag-i-arkiverne": [
+      "offentligt"
+    ],
+    "borger-udskudt-pension": [
+      "offentligt"
+    ],
+    "borger-klag-over-en-digital-tjeneste": [
+      "offentligt"
+    ],
+    "borger-koerekort-til-motorcykel": [
+      "offentligt"
+    ],
+    "borger-luftforurening": [
+      "offentligt"
+    ],
+    "borger-barsel-loenmodtagere-ny-orlovsmodel": [
+      "offentligt"
+    ],
+    "borger-handelsgymnasiet": [
+      "offentligt"
+    ],
+    "borger-salg-af-ejerbolig": [
+      "offentligt"
+    ],
+    "borger-arbejdsloeshedsdagpenge": [
+      "offentligt"
+    ],
+    "borger-mentorstoette-til-job-og-uddannelse-hvis-du-har-handicap": [
+      "offentligt"
+    ],
+    "borger-kontrol-klager": [
+      "offentligt"
+    ],
+    "borger-faderskabssager-i-arkiverne": [
+      "offentligt"
+    ],
+    "borger-seniorpraemie": [
+      "offentligt"
+    ],
+    "borger-klag-over-overtraedelse-af-cookiereglerne": [
+      "offentligt"
+    ],
+    "borger-koerekort-til-lastbil": [
+      "offentligt"
+    ],
+    "borger-nabostoej": [
+      "offentligt"
+    ],
+    "borger-barsel-loenmodtagere": [
+      "offentligt"
+    ],
+    "borger-hf": [
+      "offentligt"
+    ],
+    "borger-tinglysning": [
+      "offentligt"
+    ],
+    "dst-pris01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-lons30": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-formue12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkf107": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pskat4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligelb1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aindk1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkp105": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ejdsk1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkp107": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aindk2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pskat": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkp106": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aindk3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkf101": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkf111": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nrs": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkf122": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkf132": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ej56": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bib6": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkf102": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkf11a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-eskat": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nrhp": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ej99": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-budkc": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-budk100": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkp222": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sdg07021": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nrbp10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fu13": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkp111": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sktryk": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku320a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrfu12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atyp071": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-penfor20": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nahc1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-offres20": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pris04": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2mk1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-silc10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2nyh1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skat": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2pc1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kunst6b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-laby12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2mk5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ejdfoe1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fu11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2lit1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2sc1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atyp083": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2bk1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm05": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pskat3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nahc12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-dnvpsp": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2sp1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ene3h": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligeab7": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-hus1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vhus2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2lit2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2fs1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2sm1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2sm4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-enebr": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sblon10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nahc011": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-selsk2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2mo1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkp201": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-foubud": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-selsk3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-silc80": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indkf201": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2hoved": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skovrg06": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atyp081": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pris4221": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-joek1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-scene08a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2sm3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2fr6": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-lbesk103": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-lbesk46": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ifor33": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-laby11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-edp6": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-silc20": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bib2b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrfac01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kuiv2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-udvstd02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-res88": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kuerh2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bib8": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-musik3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrfor01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kvotien": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kubs02b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrakt01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bib3a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sbs1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-musik4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrfin01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-musik2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kubs04b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrfin02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bib5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kubs09b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrakt02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kubs10b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bib4e": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-dagtil4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pboern2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pboern1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-boern61": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-akv11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-inst10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bio5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bogs01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bog02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2mus1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2mks1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-special1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-uddakt10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-inst17": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrvan9a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm02b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrvan1a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-uoe1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nak1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2kar1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bog04": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bio4ta": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm04b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-musik1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-musik5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aes1a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bog06": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm03": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2mus5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm06": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fstrib1a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2bib1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm07": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bevil01b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fohoj01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm08": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-statusu1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-filmind1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kuarb1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-special3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-inst18": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-akregn1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fsbib1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2bib3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-filmfin1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm04a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrres01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrvan12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2ahov": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-uddakt20": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-genmf10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm02a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bia02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrvan04": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-statusv1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-silc90": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-forlob10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm09": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idroeko1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-idrudd01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kuerh3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2kar4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-cvts1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-veuhoj11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-veuhoj21": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skolm10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bol101": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bygb12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bost63": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-van2aar": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ejen77": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-van1uge": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kfred1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bol201": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vandind": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vandud": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-indoph1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bygb34": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ejen99": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vandrer": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fly33": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bygb70": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-van2kvt": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bygb40": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bygb50": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-van1kvt": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil710": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skov55a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-rst3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed07": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bygv33": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed16": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skovrg04": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-flydag": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-mms1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bolrd": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pkm1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-affald": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-van8a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil56": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-laby24": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fly": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bane31": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ej131": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil18": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bane32": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skib32": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-tema9005": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil52": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skib31": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ror11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-affald04": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nvg1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bane1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skib96": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fly55": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fly66": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-silc1b": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil55": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-tema9007": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-mreg22": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vogrg": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-tema9013": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ras211": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-flyv36": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ivg41": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ene2ho": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bane21": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vg2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skib41": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-laby25": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ene2ht": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-van2mu1n": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bane5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-laby51": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-byg33": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vg3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bane401": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ene2mu1n": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-skovrg03": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-laby46": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil15": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-flyung1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil16": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ejeneu1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-energi4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-mbu": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-gasrg": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ras206": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vandrg2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-uvg1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bane3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vandrg3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nvg23": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-energi3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vandrg1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ras316": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku221k": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-erhv5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-auf02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aulk04": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pen114": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-pen113": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku120k": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ky045": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aus08": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ky24": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fra026": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fra027": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fra028": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-penindb1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku121k": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bdf307": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-auf01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aup02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nrbb10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligeai9a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligeai10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kas200": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ras200": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-regn80": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ras400": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aup01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-amr1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aup03": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligeai2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligefi1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-barlov3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-barsel25": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sygedp01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aulk09": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-inst16": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-lsk11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-demo11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-dnmuvs": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-serv2503": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fra034a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-serv2507": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kv2fr1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku520k": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-abst1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku550k": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-np23": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-erhv2a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-serv2501": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aulaar": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-naio5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligeab11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-off14a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ky21": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atr216": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-viv": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nahb": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-besmul1n": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku510k": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku540a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atr110": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-serv2509": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku280k": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ras500": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kys01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atyp001": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aul02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-serv2512": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atr122": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aulk07": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kas500": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-byg1a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kbs01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-etillid": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aku240k": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aulk02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-dnmuf1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-penfor12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-lsk15": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-spoo1m": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligeab12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atf1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-spop2m": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kubesk22": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-atyp013": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nabb69": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nyrvi1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-regnla4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ras512": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligeai21": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nabb117": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nabb19": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nabb36": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-folk1a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-brn13": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nrhb": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligefb1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fodie": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sygsik": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-turist": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fam111n": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fvkom": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-hand01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fam44n": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fam55n": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-akva3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-regk4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-brn11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-evkom1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-befolk3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ferieh3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bev107": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fam44ba": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligeab2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-hotel4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kas201": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed01": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-hisbr": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed022": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kvres": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-hand07": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-folk1am": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-lyst1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-eb3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ras201": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-nglk": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-handbil1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-camp1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligehb6": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-handbil2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed06": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil600": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-boern5": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sygk2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vh33": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed02": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-regk11": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-regk31": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-paaroe51": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sygu1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed021": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ferieh6": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bil800": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-hotel1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-mus3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fvpandel": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-afg207": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed10a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed023": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-hand06": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bev22": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-evpandel": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-regkc": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-regk100": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sygks1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bts101": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sygus2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-turist4": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-brn16": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sygps1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-kvstem2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-fvstem2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-barsel04": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-paaroe50": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bu04a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ligehi6": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed21": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed12": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed012": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-brn15": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-barsel05": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-barsel06": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bu43": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-brn10": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-laby04": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-barsel24": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-aed14": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-boern2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-vie7": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-sygudd": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-ff2": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-esspros1": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-bev3a": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-laby26": [
+      "kreditering",
+      "offentligt"
+    ],
+    "dst-neet3": [
+      "kreditering",
+      "offentligt"
+    ],
+    "v-dem": [
+      "kreditering"
+    ],
+    "kommunale-noegletal": [
+      "offentligt",
+      "kreditering"
+    ]
+  },
+  "profiles": {
+    "lejer": [
+      "advokatvagten",
+      "boligstoette",
+      "huslejenaevn",
+      "sparenergi",
+      "repair-cafe-danmark",
+      "kbh-bytterum",
+      "aarhus-bytteboers",
+      "bbr-opslag",
+      "elpris",
+      "kommunefakta"
+    ],
+    "foraelder": [
+      "advokatvagten",
+      "taenk-gaeld",
+      "bon-eller-kvittering",
+      "fortrydelsesret",
+      "flypassager",
+      "datatilsynet",
+      "aktindsigt",
+      "ombudsmanden",
+      "boligstoette",
+      "biblo",
+      "bla-titler",
+      "filmstriben",
+      "nota-service",
+      "sps",
+      "studievalg",
+      "e-vejledning",
+      "friplads",
+      "boernetilskud",
+      "familieretshuset",
+      "sikkerdigital",
+      "cyberhotline",
+      "mitid-support",
+      "digital-fuldmagt",
+      "digital-post",
+      "sparenergi",
+      "hjaelpemiddelbasen",
+      "retten-til-reparation",
+      "repair-cafe-danmark",
+      "kbh-bytterum",
+      "aarhus-bytteboers",
+      "ai-borgerguide",
+      "elpris",
+      "kommunefakta"
+    ],
+    "pensionist": [
+      "advokatvagten",
+      "taenk-gaeld",
+      "forbruger-europa",
+      "klagefrister",
+      "bon-eller-kvittering",
+      "fortrydelsesret",
+      "flypassager",
+      "ombudsmanden",
+      "boligstoette",
+      "huslejenaevn",
+      "biblo",
+      "bla-titler",
+      "filmstriben",
+      "nota-service",
+      "folkepension",
+      "sikkerdigital",
+      "cyberhotline",
+      "mitid-support",
+      "kreditadvarsel",
+      "robinsonlisten",
+      "digital-fuldmagt",
+      "digital-post",
+      "dsb-rejsetidsgaranti",
+      "sparenergi",
+      "hjaelpemiddelbasen",
+      "retten-til-reparation",
+      "repair-cafe-danmark",
+      "kbh-bytterum",
+      "aarhus-bytteboers",
+      "ai-borgerguide",
+      "elpris"
+    ],
+    "studerende": [
+      "taenk-gaeld",
+      "forbruger-europa",
+      "klagefrister",
+      "bon-eller-kvittering",
+      "fortrydelsesret",
+      "flypassager",
+      "datatilsynet",
+      "aktindsigt",
+      "boligstoette",
+      "huslejenaevn",
+      "biblo",
+      "bla-titler",
+      "filmstriben",
+      "nota-service",
+      "sps",
+      "su-handicaptillaeg",
+      "studievalg",
+      "e-vejledning",
+      "friplads",
+      "boernetilskud",
+      "sikkerdigital",
+      "cyberhotline",
+      "mitid-support",
+      "kreditadvarsel",
+      "robinsonlisten",
+      "dsb-rejsetidsgaranti",
+      "retten-til-reparation",
+      "repair-cafe-danmark",
+      "kbh-bytterum",
+      "aarhus-bytteboers",
+      "ai-borgerguide",
+      "ollama",
+      "whisper-local",
+      "historiske-kort",
+      "cc-licenser",
+      "github-student-developer-pack",
+      "zotero",
+      "unpaywall",
+      "openstax"
+    ],
+    "ledig": [
+      "taenk-gaeld",
+      "aktindsigt",
+      "ombudsmanden",
+      "boligstoette",
+      "studievalg",
+      "e-vejledning",
+      "fvu",
+      "ordblindeundervisning",
+      "seks-ugers-uddannelse",
+      "friplads",
+      "europass-cv",
+      "eures"
+    ],
+    "loenmodtager": [
+      "forbruger-europa",
+      "klagefrister",
+      "flypassager",
+      "datatilsynet",
+      "studievalg",
+      "e-vejledning",
+      "fvu",
+      "ordblindeundervisning",
+      "omstillingsfonden",
+      "svu",
+      "veu-godtgoerelse",
+      "kompetencefonde",
+      "pendlertjek",
+      "folkepension",
+      "mitid-support",
+      "kreditadvarsel",
+      "robinsonlisten",
+      "dsb-rejsetidsgaranti",
+      "ai-borgerguide"
+    ],
+    "selvstaendig": [
+      "datatilsynet",
+      "veu-godtgoerelse",
+      "cyberhotline",
+      "early-warning",
+      "erhvervshusene",
+      "ai-borgerguide",
+      "ollama",
+      "cc-licenser",
+      "gimp",
+      "unsplash",
+      "libreoffice"
+    ],
+    "fagforening": [
+      "aktindsigt",
+      "ombudsmanden",
+      "fvu",
+      "ordblindeundervisning",
+      "omstillingsfonden",
+      "svu",
+      "veu-godtgoerelse",
+      "seks-ugers-uddannelse",
+      "kompetencefonde",
+      "pendlertjek"
+    ],
+    "bibliotek": [
+      "biblo",
+      "bla-titler",
+      "filmstriben",
+      "nota-service",
+      "bibliotek-dk"
+    ],
+    "ordblind": [
+      "biblo",
+      "bla-titler",
+      "nota-service",
+      "sps",
+      "fvu",
+      "ordblindeundervisning",
+      "digital-fuldmagt",
+      "digital-post",
+      "hjaelpemiddelbasen",
+      "whisper-local",
+      "naps2"
+    ],
+    "underviser": [
+      "biblo",
+      "bla-titler",
+      "nota-service",
+      "sps",
+      "su-handicaptillaeg",
+      "studievalg",
+      "e-vejledning",
+      "fvu",
+      "ordblindeundervisning",
+      "omstillingsfonden",
+      "svu",
+      "kompetencefonde",
+      "sikkerdigital",
+      "hjaelpemiddelbasen",
+      "ai-borgerguide",
+      "ollama",
+      "whisper-local",
+      "historiske-kort",
+      "kommunefakta",
+      "cc-licenser",
+      "phet",
+      "openstax",
+      "oer-commons"
+    ]
+  },
+  "municipalities": [
+    {
+      "code": "165",
+      "name": "Albertslund",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=165",
+      "branches": 1
+    },
+    {
+      "code": "201",
+      "name": "Allerød",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=201",
+      "branches": 2
+    },
+    {
+      "code": "151",
+      "name": "Ballerup",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=151",
+      "branches": 3
+    },
+    {
+      "code": "400",
+      "name": "Bornholm",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=400",
+      "branches": 8
+    },
+    {
+      "code": "153",
+      "name": "Brøndby",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=153",
+      "branches": 3
+    },
+    {
+      "code": "155",
+      "name": "Dragør",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=155",
+      "branches": 1
+    },
+    {
+      "code": "240",
+      "name": "Egedal",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=240",
+      "branches": 4
+    },
+    {
+      "code": "210",
+      "name": "Fredensborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=210",
+      "branches": 4
+    },
+    {
+      "code": "147",
+      "name": "Frederiksberg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=147",
+      "branches": 5
+    },
+    {
+      "code": "250",
+      "name": "Frederikssund",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=250",
+      "branches": 4
+    },
+    {
+      "code": "190",
+      "name": "Furesø",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=190",
+      "branches": 4
+    },
+    {
+      "code": "157",
+      "name": "Gentofte",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=157",
+      "branches": 6
+    },
+    {
+      "code": "159",
+      "name": "Gladsaxe",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=159",
+      "branches": 5
+    },
+    {
+      "code": "161",
+      "name": "Glostrup",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=161",
+      "branches": 1
+    },
+    {
+      "code": "270",
+      "name": "Gribskov",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=270",
+      "branches": 4
+    },
+    {
+      "code": "260",
+      "name": "Halsnæs",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=260",
+      "branches": 2
+    },
+    {
+      "code": "217",
+      "name": "Helsingør",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=217",
+      "branches": 4
+    },
+    {
+      "code": "163",
+      "name": "Herlev",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=163",
+      "branches": 2
+    },
+    {
+      "code": "219",
+      "name": "Hillerød",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=219",
+      "branches": 3
+    },
+    {
+      "code": "167",
+      "name": "Hvidovre",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=167",
+      "branches": 2
+    },
+    {
+      "code": "169",
+      "name": "Høje-Taastrup",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=169",
+      "branches": 2
+    },
+    {
+      "code": "223",
+      "name": "Hørsholm",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=223",
+      "branches": 1
+    },
+    {
+      "code": "183",
+      "name": "Ishøj",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=183",
+      "branches": 2
+    },
+    {
+      "code": "101",
+      "name": "København",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=101",
+      "branches": 21
+    },
+    {
+      "code": "173",
+      "name": "Lyngby-Taarbæk",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=173",
+      "branches": 4
+    },
+    {
+      "code": "230",
+      "name": "Rudersdal",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=230",
+      "branches": 4
+    },
+    {
+      "code": "175",
+      "name": "Rødovre",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=175",
+      "branches": 3
+    },
+    {
+      "code": "185",
+      "name": "Tårnby",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=185",
+      "branches": 2
+    },
+    {
+      "code": "187",
+      "name": "Vallensbæk",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=187",
+      "branches": 2
+    },
+    {
+      "code": "320",
+      "name": "Faxe",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=320",
+      "branches": 2
+    },
+    {
+      "code": "253",
+      "name": "Greve",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=253",
+      "branches": 2
+    },
+    {
+      "code": "376",
+      "name": "Guldborgsund",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=376",
+      "branches": 8
+    },
+    {
+      "code": "316",
+      "name": "Holbæk",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=316",
+      "branches": 5
+    },
+    {
+      "code": "326",
+      "name": "Kalundborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=326",
+      "branches": 7
+    },
+    {
+      "code": "259",
+      "name": "Køge",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=259",
+      "branches": 7
+    },
+    {
+      "code": "350",
+      "name": "Lejre",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=350",
+      "branches": 5
+    },
+    {
+      "code": "360",
+      "name": "Lolland",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=360",
+      "branches": 10
+    },
+    {
+      "code": "370",
+      "name": "Næstved",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=370",
+      "branches": 7
+    },
+    {
+      "code": "306",
+      "name": "Odsherred",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=306",
+      "branches": 7
+    },
+    {
+      "code": "329",
+      "name": "Ringsted",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=329",
+      "branches": 5
+    },
+    {
+      "code": "265",
+      "name": "Roskilde",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=265",
+      "branches": 7
+    },
+    {
+      "code": "330",
+      "name": "Slagelse",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=330",
+      "branches": 9
+    },
+    {
+      "code": "269",
+      "name": "Solrød",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=269",
+      "branches": 3
+    },
+    {
+      "code": "340",
+      "name": "Sorø",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=340",
+      "branches": 4
+    },
+    {
+      "code": "336",
+      "name": "Stevns",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=336",
+      "branches": 3
+    },
+    {
+      "code": "390",
+      "name": "Vordingborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=390",
+      "branches": 5
+    },
+    {
+      "code": "420",
+      "name": "Assens",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=420",
+      "branches": 6
+    },
+    {
+      "code": "530",
+      "name": "Billund",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=530",
+      "branches": 4
+    },
+    {
+      "code": "561",
+      "name": "Esbjerg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=561",
+      "branches": 23
+    },
+    {
+      "code": "563",
+      "name": "Fanø",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=563",
+      "branches": null
+    },
+    {
+      "code": "607",
+      "name": "Fredericia",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=607",
+      "branches": 6
+    },
+    {
+      "code": "430",
+      "name": "Faaborg-Midtfyn",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=430",
+      "branches": 4
+    },
+    {
+      "code": "510",
+      "name": "Haderslev",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=510",
+      "branches": 3
+    },
+    {
+      "code": "440",
+      "name": "Kerteminde",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=440",
+      "branches": 3
+    },
+    {
+      "code": "621",
+      "name": "Kolding",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=621",
+      "branches": 9
+    },
+    {
+      "code": "482",
+      "name": "Langeland",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=482",
+      "branches": 2
+    },
+    {
+      "code": "410",
+      "name": "Middelfart",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=410",
+      "branches": 4
+    },
+    {
+      "code": "480",
+      "name": "Nordfyns",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=480",
+      "branches": 3
+    },
+    {
+      "code": "450",
+      "name": "Nyborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=450",
+      "branches": 4
+    },
+    {
+      "code": "461",
+      "name": "Odense",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=461",
+      "branches": 9
+    },
+    {
+      "code": "479",
+      "name": "Svendborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=479",
+      "branches": 9
+    },
+    {
+      "code": "540",
+      "name": "Sønderborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=540",
+      "branches": 9
+    },
+    {
+      "code": "550",
+      "name": "Tønder",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=550",
+      "branches": 6
+    },
+    {
+      "code": "573",
+      "name": "Varde",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=573",
+      "branches": 6
+    },
+    {
+      "code": "575",
+      "name": "Vejen",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=575",
+      "branches": 20
+    },
+    {
+      "code": "630",
+      "name": "Vejle",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=630",
+      "branches": 10
+    },
+    {
+      "code": "492",
+      "name": "Ærø",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=492",
+      "branches": 2
+    },
+    {
+      "code": "580",
+      "name": "Aabenraa",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=580",
+      "branches": 6
+    },
+    {
+      "code": "710",
+      "name": "Favrskov",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=710",
+      "branches": 4
+    },
+    {
+      "code": "766",
+      "name": "Hedensted",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=766",
+      "branches": 5
+    },
+    {
+      "code": "657",
+      "name": "Herning",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=657",
+      "branches": 26
+    },
+    {
+      "code": "661",
+      "name": "Holstebro",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=661",
+      "branches": 3
+    },
+    {
+      "code": "615",
+      "name": "Horsens",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=615",
+      "branches": 10
+    },
+    {
+      "code": "756",
+      "name": "Ikast-Brande",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=756",
+      "branches": 6
+    },
+    {
+      "code": "665",
+      "name": "Lemvig",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=665",
+      "branches": 2
+    },
+    {
+      "code": "707",
+      "name": "Norddjurs",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=707",
+      "branches": 6
+    },
+    {
+      "code": "727",
+      "name": "Odder",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=727",
+      "branches": 2
+    },
+    {
+      "code": "730",
+      "name": "Randers",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=730",
+      "branches": 5
+    },
+    {
+      "code": "760",
+      "name": "Ringkøbing-Skjern",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=760",
+      "branches": 5
+    },
+    {
+      "code": "741",
+      "name": "Samsø",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=741",
+      "branches": 2
+    },
+    {
+      "code": "740",
+      "name": "Silkeborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=740",
+      "branches": 13
+    },
+    {
+      "code": "746",
+      "name": "Skanderborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=746",
+      "branches": 4
+    },
+    {
+      "code": "779",
+      "name": "Skive",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=779",
+      "branches": 4
+    },
+    {
+      "code": "671",
+      "name": "Struer",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=671",
+      "branches": 2
+    },
+    {
+      "code": "706",
+      "name": "Syddjurs",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=706",
+      "branches": 18
+    },
+    {
+      "code": "791",
+      "name": "Viborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=791",
+      "branches": 14
+    },
+    {
+      "code": "751",
+      "name": "Aarhus",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=751",
+      "branches": 18
+    },
+    {
+      "code": "810",
+      "name": "Brønderslev",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=810",
+      "branches": 4
+    },
+    {
+      "code": "813",
+      "name": "Frederikshavn",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=813",
+      "branches": 8
+    },
+    {
+      "code": "860",
+      "name": "Hjørring",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=860",
+      "branches": 11
+    },
+    {
+      "code": "849",
+      "name": "Jammerbugt",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=849",
+      "branches": 5
+    },
+    {
+      "code": "825",
+      "name": "Læsø",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=825",
+      "branches": 2
+    },
+    {
+      "code": "846",
+      "name": "Mariagerfjord",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=846",
+      "branches": 4
+    },
+    {
+      "code": "773",
+      "name": "Morsø",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=773",
+      "branches": 1
+    },
+    {
+      "code": "840",
+      "name": "Rebild",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=840",
+      "branches": 5
+    },
+    {
+      "code": "787",
+      "name": "Thisted",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=787",
+      "branches": 4
+    },
+    {
+      "code": "820",
+      "name": "Vesthimmerlands",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=820",
+      "branches": 7
+    },
+    {
+      "code": "851",
+      "name": "Aalborg",
+      "url": "https://www.dst.dk/da/Statistik/kommunekort/kommunefakta/kommune.aspx?kom=851",
+      "branches": 19
+    }
+  ]
+}

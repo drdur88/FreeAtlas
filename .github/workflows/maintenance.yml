@@ -1,0 +1,88 @@
+name: Redaktionelle kontroller
+
+'on':
+  schedule:
+    - cron: '17 4 * * 2'
+    - cron: '27 5 2 * *'
+    - cron: '37 5 3 * *'
+    - cron: '47 5 4 1,4,7,10 *'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Vælg kontrol
+        type: choice
+        options: [links, discover, terms, review]
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: freeatlas-maintenance
+  cancel-in-progress: false
+
+jobs:
+  report:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python tools/test_maintenance.py
+      - name: Find forrige kontrol på standardgrenen
+        id: previous
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          previous=$(gh run list --workflow maintenance.yml --branch "$BRANCH" --status success \
+            --json databaseId,event --limit 10 \
+            --jq '[.[] | select(.event == "schedule" or .event == "workflow_dispatch")][0].databaseId // empty')
+          if [[ -n "$previous" ]]; then
+            present=$(gh api "repos/{owner}/{repo}/actions/runs/$previous/artifacts" \
+              --jq '.artifacts[] | select(.name == "maintenance" and .expired == false) | .id')
+            if [[ -n "$present" ]]; then
+              echo "run=$previous" >> "$GITHUB_OUTPUT"
+            else
+              echo "::warning::Historik mangler eller er udløbet. Næste kontrol etablerer et nyt grundlag."
+            fi
+          fi
+      - name: Hent tidligere observationer
+        if: steps.previous.outputs.run != ''
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: maintenance
+          path: reports
+          run-id: ${{ steps.previous.outputs.run }}
+          github-token: ${{ github.token }}
+      - name: Kør kontrol og vis seneste status
+        env:
+          TASK: ${{ inputs.task }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          case "$SCHEDULE" in
+            '17 4 * * 2') TASK=links ;;
+            '27 5 2 * *') TASK=discover ;;
+            '37 5 3 * *') TASK=terms ;;
+            '47 5 4 1,4,7,10 *') TASK=review ;;
+          esac
+          python tools/maintenance.py "$TASK" --live
+          {
+            echo '### Seneste observationer · UTC'
+            echo '| Job | Sidst vurderet | Status |'
+            echo '|---|---|---|'
+            jq -r 'to_entries[] | [.key, (.value.lastSuccess // "Ingen"), (if .value.stale then "Forældet" else "Aktuel" end)] | "| " + join(" | ") + " |"' reports/status.json
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Gem rapporter uden at ændre kataloget
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: maintenance
+          path: reports/*.json
+          if-no-files-found: error
+          retention-days: 60
