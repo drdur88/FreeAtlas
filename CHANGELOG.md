@@ -1,6 +1,6 @@
 # Ændringslog
 
-## 30. december 2026 · klargøring til første udgivelse
+## 30. december 2026 · første udgivelse
 
 ### Søgning og brug
 
@@ -13,6 +13,7 @@
 
 - Nyt kompas, kystlandskab, typografi, emneikoner og farvepaletter til begge temaer. Illustrationer og skrifter leveres lokalt.
 - Ændrede skærmbredder, tastaturfokus, zoom, reduceret bevægelse og mobile tabeller er dækket af lokale browserprøver.
+- Dialoger åbner med fuld kontrast gennem hele animationen. Mobilfiltre har plads til fokusrammen efter lukning.
 
 ### Data og drift
 

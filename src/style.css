@@ -290,7 +290,7 @@ label:has(#municipality) .select{margin-top:5px}
 .primary,.basic,.square,.card,.step,.link,.shortcuts .icon,#saved,select{transition:background-color var(--ease),color var(--ease),border-color var(--ease),transform var(--ease),box-shadow var(--ease)}
 .primary:active,.basic:active,.square:active{transform:translateY(1px)}
 dialog[open]{animation:appear var(--ease)}
-@keyframes appear{from{opacity:0;transform:translateY(5px)}}
+@keyframes appear{from{transform:translateY(5px)}}
 #notice [role=alert]{border-left:4px solid var(--danger)}
 #catalog>p[role=status]{padding:28px 0;font-weight:650}
 #catalog>p[role=status]:before{display:inline-block;content:'';border:3px solid var(--line);border-top-color:var(--action);height:16px;width:16px;margin-right:10px;border-radius:50%;vertical-align:middle;animation:rotate .8s linear infinite}

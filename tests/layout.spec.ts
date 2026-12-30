@@ -61,6 +61,14 @@ for(const mode of ['light','dark'] as const){
     ]){
       await page.goto('./'+route)
       await page.locator(ready).first().waitFor()
+      // Text and controls must stay legible throughout the entrance animation.
+      if(route.startsWith('?r=')||route.startsWith('?compare=')){
+        const opaque=await page.locator('dialog[open]').evaluate(dialog=>
+          getComputedStyle(dialog).opacity==='1'&&dialog.getAnimations().every(animation=>
+            !(animation.effect instanceof KeyframeEffect)||animation.effect.getKeyframes().every(frame=>
+              frame.opacity===undefined||Number(frame.opacity)===1)))
+        expect(opaque).toBe(true)
+      }
       if(route.startsWith('?q'))await page.locator('#expand').click()
       const audit=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze()
       for(const rule of audit.violations)errors.push([route,rule.id,rule.nodes.slice(0,2).map(n=>[n.target,n.failureSummary])])

@@ -13,9 +13,11 @@ Disse kontroller er udført på den lokale udgivelseskandidat til [FreeAtlas](ht
 | Visuel kontrol | 176 af 176 | 16 visninger i 11 bredder. Der er desuden 24 observationer af browserrejser. |
 | Browsermotorer | 6 af 6 | Chrome 159, Firefox 162 og WebKit 27.2 ved 390 × 844 samt 1.280 × 800 |
 | Statisk server | 124 af 124 | 122 filer under projektstien samt forsiden og et direkte link til QGIS |
-| Ydelse | 5 af 6 lokale mål | Tre størrelsesgrænser, LCP og CLS bestået. Performance under 95. Feltmåling af INP mangler. |
+| Ydelse | 6 af 6 i seneste lokale serie | Tre størrelsesgrænser, LCP og CLS bestået. Performance varierede fra 82 til 97 i median. Feltmåling af INP mangler. |
 
 Ved første gennemløb bestod 36 af 37 browserprøver. På den smalleste skærm var den fokuserede knap 99,75 % synlig efter lukning af filtrene. En CSS-rullemargin på 12 px gjorde også fokusrammen synlig. Samme prøve kræver stadig 100 % og bestod ved gentagelse. Den lokale optælling kombinerer de uændrede prøver med gentagelsen af de berørte prøver. Den offentlige arbejdsgang kræver hele suiten i én kørsel.
+
+[Den første kørsel i GitHub Actions](https://github.com/drdur88/FreeAtlas/actions/runs/52752051222) stoppede før publicering. Under åbning af detaljer og sammenligning gav delvist gennemsigtige dialoger for lav tekstkontrast. Bevægelsen er bevaret med fuld opacitet, og layouttesten kontrollerer også animationens mellemtrin. Den normale axe-kontrol kører fortsat.
 
 Den fulde Chrome-suite består af fire gennemløb af indhold, fem prøver af funktionerne til hverdagsopgaver, otte brugerrejser, tre layout- og axe-prøver samt 17 prøver af bl.a. fejltilstande. Hvert ressourcekort og alle detaljer gennemgås ved 360 px med kontrol af ID, tekst, linkmål og layout. Der gennemløbes også 29 samlinger og 486 guidetrin. De automatiske prøvegrupper overlapper og bør ikke summeres til et antal unikke brugeropgaver.
 
